@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29T03:23:31.424Z",
+  "asOf": "2026-11-29T04:23:57.639Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -20,11 +20,11 @@
     },
     "KRW=X": {
       "price": 1333.9,
-      "prev": 1333.9000244140625,
+      "prev": 1333.9,
       "chg": 0,
       "prevDay": "2026-11-28",
-      "basis": "prev-close-bar",
-      "time": "2026-11-28T03:30:31.000Z"
+      "basis": "prev-close-memo",
+      "time": "2026-11-29T03:30:51.000Z"
     },
     "^GSPC": {
       "price": 7297.49,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWW8Hers"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWajbMum"
   },
   "stocks": {
     "kr": {
@@ -379,6 +379,39 @@
         "by": "rules"
       },
       {
+        "title": "[속보] 시총 미달해도 일정 이익 충족시 상폐 면한다…퇴출기준 완화",
+        "link": "https://www.hankyung.com/article/2026112967977",
+        "source": "한국경제",
+        "date": "Sun, 29 Nov 2026 12:08:53 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "12월 미국 FOMC, 금리 인상만 보면 놓친다ㅣ월가는 이렇게 읽는다(4화) [매플 인뎁스]",
+        "link": "https://www.mk.co.kr/news/stock/12220886",
+        "source": "매일경제",
+        "date": "Sun, 29 Nov 2026 13:07:01 +09:00",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "한은 \"반도체 호황이 더한 576조원…내년부터 내수 뒷받침\"",
+        "link": "https://www.yna.co.kr/view/AKR20261127144900002",
+        "source": "연합뉴스",
+        "date": "Sun, 29 Nov 2026 12:00:08 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
         "title": "PER 3배의 반도체… \"메모리 사이클은 더 가파르고 더 길다\" [2027년 대전망]",
         "link": "https://www.hankyung.com/article/202611274833i",
         "source": "한국경제",
@@ -394,39 +427,6 @@
         "link": "https://www.mk.co.kr/news/stock/12220750",
         "source": "매일경제",
         "date": "Sat, 28 Nov 2026 18:51:42 +09:00",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "[속보] 시총 미달해도 일정 이익 충족시 상폐 면한다…퇴출기준 완화",
-        "link": "https://www.yna.co.kr/view/AKR20261129026700008",
-        "source": "연합뉴스",
-        "date": "Sun, 29 Nov 2026 12:02:13 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "\"집 살 돈까지 주식에\"…미국서 벌어진 사상 초유의 일",
-        "link": "https://www.hankyung.com/article/2026112964527",
-        "source": "한국경제",
-        "date": "Sun, 29 Nov 2026 08:23:40 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수",
-        "link": "https://www.mk.co.kr/news/stock/12220735",
-        "source": "매일경제",
-        "date": "Sat, 28 Nov 2026 17:39:46 +09:00",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWW8HersKWYBza1gh5x3\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWW8J8dcDAd6LFawed7B\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWW8JWhPJVTpzkPA3fAZ\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWajbMum1v2uts88sLX8\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWajbphao7rLhjP5Pd3H\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWajcAHd66qaq9gB2fE6\"}"
   ]
 }
