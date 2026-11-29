@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29T01:22:49.928Z",
+  "asOf": "2026-11-29T02:23:10.532Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWLvVeHt"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWRXNuBw"
   },
   "stocks": {
     "kr": {
@@ -368,10 +368,10 @@
   "news": {
     "kr": [
       {
-        "title": "부산시, 건축물 관리제도 이행 우수기관 2년 연속 선정",
-        "link": "https://www.yna.co.kr/view/AKR20261129007500051",
+        "title": "전남광주시 통합지원금 투자기관 설립 추진…2028년 출범 가능",
+        "link": "https://www.yna.co.kr/view/AKR20261127144100054",
         "source": "연합뉴스",
-        "date": "Sun, 29 Nov 2026 07:14:21 +0900",
+        "date": "Sun, 29 Nov 2026 11:05:00 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -401,7 +401,18 @@
         "by": "rules"
       },
       {
-        "title": "\"집 살 돈까지 증시로\"…美 가계 금융자산 내 주식 비중 최고",
+        "title": "태백시, 외국인 계절근로자 395명 출국…내년 513명 확대",
+        "link": "https://www.yna.co.kr/view/AKR20261127139400062",
+        "source": "연합뉴스",
+        "date": "Sun, 29 Nov 2026 11:01:00 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "\"집 살 돈까지 주식에\"…미국서 벌어진 사상 초유의 일",
         "link": "https://www.hankyung.com/article/2026112964527",
         "source": "한국경제",
         "date": "Sun, 29 Nov 2026 08:23:40 +0900",
@@ -416,17 +427,6 @@
         "link": "https://www.mk.co.kr/news/stock/12220735",
         "source": "매일경제",
         "date": "Sat, 28 Nov 2026 17:39:46 +09:00",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
-        "link": "https://www.hankyung.com/article/2026112964327",
-        "source": "한국경제",
-        "date": "Sun, 29 Nov 2026 07:35:41 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWLvVeHt9vvaQpG2aVpf\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWLvVtg4PDSCN7uaq6DU\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWLvW6qaLw7SzWQs9Gqk\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWRXNuBwJuMjfM9evEpJ\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWRXPLELkbwJMg4dPC6L\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWRXPepktKcnBmo28CCK\"}"
   ]
 }
