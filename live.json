@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29T11:42:01.314Z",
+  "asOf": "2026-11-29T12:42:24.900Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXA95tPP"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXEkByh6"
   },
   "stocks": {
     "kr": {
@@ -448,14 +448,14 @@
         "by": "rules"
       },
       {
-        "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-        "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+        "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+        "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Sat, 28 Nov 2026 22:15:00 GMT",
-        "ko": "저는 시장 붕괴가 너무나 두렵습니다. 1백만 달러의 은퇴 저축 중 40만 달러를 연금에 넣어야 할까요?",
+        "date": "Sun, 29 Nov 2026 12:26:00 GMT",
+        "ko": "Salesforce의 실적은 소프트웨어 주식이 AI 혼란에 어떻게 대처하고 있는지에 대한 현황을 보여줄 것입니다.",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -468,6 +468,18 @@
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+        "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "date": "Sat, 28 Nov 2026 22:15:00 GMT",
+        "ko": "저는 시장 붕괴가 너무나 두렵습니다. 1백만 달러의 은퇴 저축 중 40만 달러를 연금에 넣어야 할까요?",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -494,24 +506,11 @@
         "scope": "market",
         "why": "제목에 규제·판결·인수처럼 구조를 바꿀 수 있는 낱말이 있습니다. 보유 종목과 관련 있는지만 확인하세요.",
         "by": "rules"
-      },
-      {
-        "title": "Record diesel prices drive UK inflation to 1-year high of 3.6%",
-        "link": "https://www.cnbc.com/2026/11/18/uk-inflation-cpi-fuel-prices.html",
-        "source": "CNBC",
-        "date": "Wed, 18 Nov 2026 07:57:37 GMT",
-        "ko": "경유 가격이 사상 최고치를 기록하며 영국 인플레이션이 1년 만에 3.6%로 최고치를 기록했습니다.",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
       }
     ]
   },
   "newsBy": "rules",
   "trCache": {
-    "The S&P 500’s most reliable dividend stocks are beating the market. Here’s how to play them.": "S&P 500의 가장 신뢰할 수 있는 배당주가 시장을 앞서고 있습니다. 게임 방법은 다음과 같습니다.",
     "Why Democrats should use their new power to embrace Trump’s tariffs": "민주당이 트럼프의 관세를 수용하기 위해 새로운 힘을 사용해야 하는 이유",
     "U.S. economy added 165,000 jobs in October, way more than expected; unemployment rate at 4.1%": "미국 경제는 10월에 예상보다 훨씬 많은 165,000개의 일자리를 추가했습니다. 실업률은 4.1% 입니다.",
     "U.S. economy added 165,000 jobs in October, way more than expected; unemployment rate slips to 4.1%": "미국 경제는 10월에 예상보다 훨씬 많은 165,000개의 일자리를 추가했습니다. 실업률은 4.1% 로 떨어졌습니다.",
@@ -810,7 +809,8 @@
     "Nvidia’s stock has tumbled 28% over one chaotic month. The next big test lies in the week ahead": "Nvidia의 주가는 혼돈의 한 달 동안 28% 하락했습니다. 다음 큰 시험은 다음 주에 있습니다.",
     "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia": "황 CEO의 엔비디아 복귀가 두드러졌던 격동의 한 주 동안 가장 크게 상승한 주식들",
     "The warnings behind this week’s stock-market rally": "이번 주 주식 시장 랠리 이면의 경고",
-    "These tech stocks may let you play defense without giving up on AI": "이러한 기술주를 통해 AI를 포기하지 않고 방어적으로 투자할 수 있습니다."
+    "These tech stocks may let you play defense without giving up on AI": "이러한 기술주를 통해 AI를 포기하지 않고 방어적으로 투자할 수 있습니다.",
+    "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil": "Salesforce의 실적은 소프트웨어 주식이 AI 혼란에 어떻게 대처하고 있는지에 대한 현황을 보여줄 것입니다."
   },
   "nvCache": {
     "https://www.mk.co.kr/news/economy/12175134": {
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXA95tPPYpp3WCByYYcS\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXA967H8NxzkHRcxeuTo\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXA96Fxz4Ma4taewgzfp\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXEkByh6me39m46qRhz8\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXEkCK3K8ZhU9C689oyF\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXEkCau3B7fKydcyGnMo\"}"
   ]
 }
