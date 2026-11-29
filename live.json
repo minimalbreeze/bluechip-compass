@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29T22:46:05.564Z",
+  "asOf": "2026-11-29T23:46:28.408Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-11-27T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1333.04,
+      "price": 1333.55,
       "prev": 1333.9,
-      "chg": -0.06,
+      "chg": -0.03,
       "prevDay": "2026-11-28",
       "basis": "prev-close-memo",
-      "time": "2026-11-29T22:44:52.000Z"
+      "time": "2026-11-29T23:46:20.000Z"
     },
     "^GSPC": {
       "price": 7297.49,
@@ -62,7 +62,7 @@
   "fx": {
     "low52": 1321.76,
     "high52": 1554.48,
-    "pct": 0.048
+    "pct": 0.051
   },
   "hist": {
     "^KS11": {
@@ -80,11 +80,11 @@
       "chg3m": -15.36
     },
     "KRW=X": {
-      "last": 1333.04,
+      "last": 1333.55,
       "low52": 1321.76,
       "high52": 1554.48,
-      "pct52": 0.048,
-      "chg3m": -1.87
+      "pct52": 0.051,
+      "chg3m": -1.83
     },
     "^GSPC": {
       "last": 7297.49,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY2nAp9Z"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY7PE541"
   },
   "stocks": {
     "kr": {
@@ -368,10 +368,43 @@
   "news": {
     "kr": [
       {
-        "title": "중기대출보다 비싼 주담대…금리 역전폭 역대 최대 수준",
-        "link": "https://www.yna.co.kr/view/AKR20261129026800002",
+        "title": "'반도체·자동차 주춤'…10월 생산 1년 만에 최대 폭 감소(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261129058852002",
         "source": "연합뉴스",
-        "date": "Mon, 30 Nov 2026 06:13:01 +0900",
+        "date": "Mon, 30 Nov 2026 08:35:55 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "[마켓라이브]11월 30일 증시",
+        "link": "https://www.hankyung.com/article/202611307731i",
+        "source": "한국경제",
+        "date": "Mon, 30 Nov 2026 08:03:36 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "IBK투자증권 “현대그린푸드, 1500억 메디굿파트너스 인수 합리적”",
+        "link": "https://www.mk.co.kr/news/stock/12221294",
+        "source": "매일경제",
+        "date": "Mon, 30 Nov 2026 08:36:11 +09:00",
+        "act": "watch",
+        "lasting": "structural",
+        "scope": null,
+        "why": "제목에 규제·판결·인수처럼 구조를 바꿀 수 있는 낱말이 있습니다. 보유 종목과 관련 있는지만 확인하세요.",
+        "by": "rules"
+      },
+      {
+        "title": "\"코스닥 거래대금, 코로나19 이후 최저…지수 바닥권 형성 중\"",
+        "link": "https://www.yna.co.kr/view/AKR20261130021400008",
+        "source": "연합뉴스",
+        "date": "Mon, 30 Nov 2026 08:34:32 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -379,32 +412,10 @@
         "by": "rules"
       },
       {
-        "title": "\"이미 떨어졌는데 이제 와서?\"…증권사 목표주가의 민낯 [한경우의 돈 되는 데이터]",
-        "link": "https://www.hankyung.com/article/2026112858366",
+        "title": "\"코스피, 고점 대비 46% 하락…연말 작은 호재에도 급등 가능\"-상상인",
+        "link": "https://www.hankyung.com/article/2026113077216",
         "source": "한국경제",
-        "date": "Mon, 30 Nov 2026 06:30:01 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "“구조대는 옵니다” 낙관한 대신증권…내년 증시 ‘상고하저’라는데",
-        "link": "https://www.mk.co.kr/news/stock/12221246",
-        "source": "매일경제",
-        "date": "Mon, 30 Nov 2026 05:58:46 +09:00",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "성평등고용 우수기업·기관 11곳 정부포상…국토연구원 총리표창",
-        "link": "https://www.yna.co.kr/view/AKR20261127157000530",
-        "source": "연합뉴스",
-        "date": "Mon, 30 Nov 2026 06:00:12 +0900",
+        "date": "Mon, 30 Nov 2026 07:47:15 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -412,24 +423,13 @@
         "by": "rules"
       },
       {
-        "title": "'지금 담아야 돈 번다' 기관 싹쓸이…개미는 미련 없이 던졌다 [한경우의 돈 되는 데이터]",
-        "link": "https://www.hankyung.com/article/2026112751716",
-        "source": "한국경제",
-        "date": "Sun, 29 Nov 2026 20:00:04 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "\"내년 상반기는 성장주, 3분기엔 배당주\"",
-        "link": "https://www.mk.co.kr/news/stock/12221118",
+        "title": "“코스피 5000선 다시 뚫을까”…젠슨 황 청문회·증안펀드에 쏠린 눈",
+        "link": "https://www.mk.co.kr/news/stock/12221277",
         "source": "매일경제",
-        "date": "Sun, 29 Nov 2026 17:20:02 +09:00",
+        "date": "Mon, 30 Nov 2026 08:05:24 +09:00",
         "act": "none",
         "lasting": "temporary",
-        "scope": "company",
+        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       }
@@ -2955,7 +2955,7 @@
       "2026-11-26": 1344.47,
       "2026-11-27": 1333,
       "2026-11-28": 1333.9,
-      "2026-11-29": 1333.04
+      "2026-11-29": 1333.55
     },
     "^GSPC": {
       "2026-11-18": 7323.63,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY2nAp9ZmTiyV2KymidK\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY2nBBUUsPUg24HtsSp9\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY2nBTbhovVpmmuRYwYZ\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY7PE5418Z8Xx7TRWAaW\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY7PERP5cFEWA3wVrzok\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY7PEjza1eNCEtkDkKJm\"}"
   ]
 }
