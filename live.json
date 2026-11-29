@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29T20:45:21.629Z",
+  "asOf": "2026-11-29T21:45:43.857Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXUZQCjG"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXxBCC44"
   },
   "stocks": {
     "kr": {
@@ -368,13 +368,13 @@
   "news": {
     "kr": [
       {
-        "title": "미래에셋, '회사채 토큰증권' 내년 2월 발행…토큰증권 본격화하나",
-        "link": "https://www.yna.co.kr/view/AKR20261129054300008",
+        "title": "중기대출보다 비싼 주담대…금리 역전폭 역대 최대 수준",
+        "link": "https://www.yna.co.kr/view/AKR20261129026800002",
         "source": "연합뉴스",
-        "date": "Sun, 29 Nov 2026 20:02:36 +0900",
+        "date": "Mon, 30 Nov 2026 06:13:01 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -390,24 +390,24 @@
         "by": "rules"
       },
       {
-        "title": "\"내년 상반기는 성장주, 3분기엔 배당주\"",
-        "link": "https://www.mk.co.kr/news/stock/12221118",
+        "title": "“구조대는 옵니다” 낙관한 대신증권…내년 증시 ‘상고하저’라는데",
+        "link": "https://www.mk.co.kr/news/stock/12221246",
         "source": "매일경제",
-        "date": "Sun, 29 Nov 2026 17:20:02 +09:00",
+        "date": "Mon, 30 Nov 2026 05:58:46 +09:00",
         "act": "none",
         "lasting": "temporary",
-        "scope": "company",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
       {
-        "title": "건설매출 작년 7.3% 감소…매출채권 회수기간 5년째 증가",
-        "link": "https://www.yna.co.kr/view/AKR20261129033500003",
+        "title": "성평등고용 우수기업·기관 11곳 정부포상…국토연구원 총리표창",
+        "link": "https://www.yna.co.kr/view/AKR20261127157000530",
         "source": "연합뉴스",
-        "date": "Sun, 29 Nov 2026 14:27:24 +0900",
+        "date": "Mon, 30 Nov 2026 06:00:12 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": "company",
+        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -423,13 +423,13 @@
         "by": "rules"
       },
       {
-        "title": "시총 미달해도 … 이익 내면 상폐 면제",
-        "link": "https://www.mk.co.kr/news/stock/12221116",
+        "title": "\"내년 상반기는 성장주, 3분기엔 배당주\"",
+        "link": "https://www.mk.co.kr/news/stock/12221118",
         "source": "매일경제",
-        "date": "Sun, 29 Nov 2026 17:20:00 +09:00",
+        "date": "Sun, 29 Nov 2026 17:20:02 +09:00",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "company",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       }
@@ -3387,7 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXsaCA8mFQ6wRKr1edAh\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXsaCYCa2mKRKGnsCnFM\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXxBCC44hyQdsyqEEygq\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXxBChpezjCymMMNjHzy\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChXxBD5t6J8Uk38KNAhPJ\"}"
   ]
 }
