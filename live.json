@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29T05:24:15.734Z",
+  "asOf": "2026-11-29T06:24:36.355Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -44,18 +44,18 @@
     },
     "^VIX": {
       "price": 23.81,
-      "prev": 23.809999465942383,
+      "prev": 23.81,
       "chg": 0,
-      "prevDay": "2026-11-27",
-      "basis": "prev-close-bar",
+      "prevDay": "2026-11-28",
+      "basis": "prev-close-memo",
       "time": "2026-11-27T18:15:00.000Z"
     },
     "^TNX": {
       "price": 4.936,
-      "prev": 4.935999870300293,
+      "prev": 4.936,
       "chg": 0,
-      "prevDay": "2026-11-27",
-      "basis": "prev-close-bar",
+      "prevDay": "2026-11-28",
+      "basis": "prev-close-memo",
       "time": "2026-11-27T19:59:54.000Z"
     }
   },
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWfLJLum"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWjwBmyP"
   },
   "stocks": {
     "kr": {
@@ -368,6 +368,39 @@
   "news": {
     "kr": [
       {
+        "title": "건설매출 작년 7.3% 감소…매출채권 회수기간 5년째 증가",
+        "link": "https://www.yna.co.kr/view/AKR20261129033500003",
+        "source": "연합뉴스",
+        "date": "Sun, 29 Nov 2026 14:27:24 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "company",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "석 달 새 12조원 줄었다...증시 추락에 퇴직연금도 '비명'",
+        "link": "https://www.hankyung.com/article/202611274351i",
+        "source": "한국경제",
+        "date": "Sun, 29 Nov 2026 15:00:02 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "12월 미국 FOMC, 금리 인상만 보면 놓친다 [매플 인뎁스]",
+        "link": "https://www.mk.co.kr/news/stock/12220886",
+        "source": "매일경제",
+        "date": "Sun, 29 Nov 2026 13:07:01 +09:00",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
         "title": "시총 미달해도 일정 이익 충족시 상폐 면한다…퇴출기준 완화(종합)",
         "link": "https://www.yna.co.kr/view/AKR20261129026251008",
         "source": "연합뉴스",
@@ -379,43 +412,10 @@
         "by": "rules"
       },
       {
-        "title": "'연금개미 픽' 바뀌었다...상반기엔 반도체, 하반기엔 대표지수",
-        "link": "https://www.hankyung.com/article/202611274027i",
+        "title": "항공사는 날고 빙그레는 녹았다…엇갈린 4분기 실적 전망치",
+        "link": "https://www.hankyung.com/article/202611296950i",
         "source": "한국경제",
-        "date": "Sun, 29 Nov 2026 13:23:02 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "12월 미국 FOMC, 금리 인상만 보면 놓친다ㅣ월가는 이렇게 읽는다(4화) [매플 인뎁스]",
-        "link": "https://www.mk.co.kr/news/stock/12220886",
-        "source": "매일경제",
-        "date": "Sun, 29 Nov 2026 13:07:01 +09:00",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "시총 미달해도 일정 이익 충족시 상폐 면한다…퇴출기준 완화",
-        "link": "https://www.yna.co.kr/view/AKR20261129026200008",
-        "source": "연합뉴스",
-        "date": "Sun, 29 Nov 2026 12:10:41 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "\"하닉 대박에 배당금만 6조 쥔다\"…주가 2배 더 올라야 한다는 이 회사 [노정동의 어쩌다 투자자]",
-        "link": "https://www.hankyung.com/article/2026112748796",
-        "source": "한국경제",
-        "date": "Sun, 29 Nov 2026 13:00:03 +0900",
+        "date": "Sun, 29 Nov 2026 14:13:52 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": "company",
@@ -2986,7 +2986,6 @@
       "2026-11-29": 24129.5
     },
     "^VIX": {
-      "2026-11-17": 25.46,
       "2026-11-18": 24.56,
       "2026-11-19": 28.44,
       "2026-11-20": 35.89,
@@ -2997,10 +2996,10 @@
       "2026-11-25": 28.29,
       "2026-11-26": 26.8,
       "2026-11-27": 23.81,
-      "2026-11-28": 23.81
+      "2026-11-28": 23.81,
+      "2026-11-29": 23.81
     },
     "^TNX": {
-      "2026-11-17": 5.103,
       "2026-11-18": 5.066,
       "2026-11-19": 5.052,
       "2026-11-20": 4.912,
@@ -3011,7 +3010,8 @@
       "2026-11-25": 4.848,
       "2026-11-26": 4.848,
       "2026-11-27": 4.936,
-      "2026-11-28": 4.936
+      "2026-11-28": 4.936,
+      "2026-11-29": 4.936
     },
     "105560.KS": {
       "2026-11-18": 156400,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWfLJLumfAKhT18KBp2u\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWfLJjyrFkb82xsBNWXw\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWfLK5a7apVyWkHRR1Fd\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWjwBmyPpuS4tYmMRXes\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWjwCJi7qSoeU1tDTKsU\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWjwCmFbe9r8LuqLizh1\"}"
   ]
 }
