@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29T00:32:15.964Z",
+  "asOf": "2026-11-29T01:22:49.928Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWH4rFny"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWLvVeHt"
   },
   "stocks": {
     "kr": {
@@ -401,17 +401,6 @@
         "by": "rules"
       },
       {
-        "title": "금리부담에도 다시 후순위채 찍는 보험사…연말 자본확충 잰걸음",
-        "link": "https://www.yna.co.kr/view/AKR20261128031000008",
-        "source": "연합뉴스",
-        "date": "Sun, 29 Nov 2026 06:25:00 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
         "title": "\"집 살 돈까지 증시로\"…美 가계 금융자산 내 주식 비중 최고",
         "link": "https://www.hankyung.com/article/2026112964527",
         "source": "한국경제",
@@ -427,6 +416,17 @@
         "link": "https://www.mk.co.kr/news/stock/12220735",
         "source": "매일경제",
         "date": "Sat, 28 Nov 2026 17:39:46 +09:00",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
+        "link": "https://www.hankyung.com/article/2026112964327",
+        "source": "한국경제",
+        "date": "Sun, 29 Nov 2026 07:35:41 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWH4rFny1WWNLEmGb2jX\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWH4rVgZDSdX8n6D1Y51\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWH4rdNDSsvYJeDh94bQ\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWLvVeHt9vvaQpG2aVpf\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWLvVtg4PDSCN7uaq6DU\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChWLvW6qaLw7SzWQs9Gqk\"}"
   ]
 }
