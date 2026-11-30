@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-30T21:19:48.101Z",
+  "asOf": "2026-11-30T22:09:37.355Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-11-30T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1325.44,
+      "price": 1324.77,
       "prev": 1333.55,
-      "chg": -0.61,
+      "chg": -0.66,
       "prevDay": "2026-11-29",
       "basis": "prev-close-memo",
-      "time": "2026-11-30T20:58:36.000Z"
+      "time": "2026-11-30T22:09:19.000Z"
     },
     "^GSPC": {
       "price": 7344.73,
@@ -32,7 +32,7 @@
       "chg": 0.65,
       "prevDay": "2026-11-29",
       "basis": "prev-close-memo",
-      "time": "2026-11-30T21:19:38.000Z"
+      "time": "2026-11-30T21:41:30.000Z"
     },
     "^IXIC": {
       "price": 24479.207,
@@ -40,15 +40,15 @@
       "chg": 1.45,
       "prevDay": "2026-11-29",
       "basis": "prev-close-memo",
-      "time": "2026-11-30T21:19:36.000Z"
+      "time": "2026-11-30T22:09:24.000Z"
     },
     "^VIX": {
-      "price": 22.03,
+      "price": 21.96,
       "prev": 23.81,
-      "chg": -7.48,
+      "chg": -7.77,
       "prevDay": "2026-11-29",
       "basis": "prev-close-memo",
-      "time": "2026-11-30T21:04:31.000Z"
+      "time": "2026-11-30T21:15:01.000Z"
     },
     "^TNX": {
       "price": 4.923,
@@ -62,7 +62,7 @@
   "fx": {
     "low52": 1321.76,
     "high52": 1554.48,
-    "pct": 0.016
+    "pct": 0.013
   },
   "hist": {
     "^KS11": {
@@ -80,11 +80,11 @@
       "chg3m": -15.36
     },
     "KRW=X": {
-      "last": 1325.44,
+      "last": 1324.77,
       "low52": 1321.76,
       "high52": 1554.48,
-      "pct52": 0.016,
-      "chg3m": -2.43
+      "pct52": 0.013,
+      "chg3m": -2.47
     },
     "^GSPC": {
       "last": 7344.73,
@@ -101,11 +101,11 @@
       "chg3m": -6.21
     },
     "^VIX": {
-      "last": 22.05,
+      "last": 21.96,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.383,
-      "chg3m": 53.98
+      "pct52": 0.379,
+      "chg3m": 53.35
     },
     "^TNX": {
       "last": 4.92,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZPRd93S"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZsomzV8"
   },
   "stocks": {
     "kr": {
@@ -158,7 +158,7 @@
         "prev": 145400,
         "chg": 0,
         "prevDay": "2026-11-30",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-11-30T06:30:16.000Z"
       },
       "207940": {
@@ -166,7 +166,7 @@
         "prev": 1340000,
         "chg": 0,
         "prevDay": "2026-11-30",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-11-30T06:30:04.000Z"
       },
       "005930": {
@@ -174,7 +174,7 @@
         "prev": 191700,
         "chg": 0,
         "prevDay": "2026-11-30",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-11-30T06:32:29.000Z"
       },
       "000660": {
@@ -182,7 +182,7 @@
         "prev": 1237000,
         "chg": 0,
         "prevDay": "2026-11-30",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-11-30T06:32:30.000Z"
       },
       "005380": {
@@ -190,7 +190,7 @@
         "prev": 282000,
         "chg": 0,
         "prevDay": "2026-11-30",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-11-30T06:30:03.000Z"
       },
       "055550": {
@@ -198,7 +198,7 @@
         "prev": 85400,
         "chg": 0,
         "prevDay": "2026-11-30",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-11-30T06:30:14.000Z"
       },
       "000810": {
@@ -206,7 +206,7 @@
         "prev": 555000,
         "chg": 0,
         "prevDay": "2026-11-30",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-11-30T06:30:01.000Z"
       },
       "033780": {
@@ -214,7 +214,7 @@
         "prev": 173900,
         "chg": 0,
         "prevDay": "2026-11-30",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-11-30T06:30:15.000Z"
       },
       "035420": {
@@ -222,7 +222,7 @@
         "prev": 164200,
         "chg": 0,
         "prevDay": "2026-11-30",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-11-30T06:30:01.000Z"
       },
       "005490": {
@@ -230,7 +230,7 @@
         "prev": 259500,
         "chg": 0,
         "prevDay": "2026-11-30",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-11-30T06:30:25.000Z"
       },
       "028260": {
@@ -238,7 +238,7 @@
         "prev": 276000,
         "chg": 0,
         "prevDay": "2026-11-30",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-11-30T06:30:10.000Z"
       },
       "012450": {
@@ -246,7 +246,7 @@
         "prev": 679000,
         "chg": 0,
         "prevDay": "2026-11-30",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-11-30T06:30:28.000Z"
       },
       "017670": {
@@ -254,7 +254,7 @@
         "prev": 67400,
         "chg": 0,
         "prevDay": "2026-11-30",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-11-30T06:30:21.000Z"
       }
     },
@@ -379,10 +379,10 @@
         "by": "rules"
       },
       {
-        "title": "MSCI 변경에 코스피200 급등…파생상품 투자자 '501배 잭팟'",
-        "link": "https://www.hankyung.com/article/2026113002411",
+        "title": "\"로봇이 끌고 정책이 밀고\"…'반토막 코스닥' 바닥론 고개 [분석+]",
+        "link": "https://www.hankyung.com/article/2026113095616",
         "source": "한국경제",
-        "date": "Mon, 30 Nov 2026 23:26:42 +0900",
+        "date": "Tue, 01 Dec 2026 06:30:08 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -412,13 +412,13 @@
         "by": "rules"
       },
       {
-        "title": "테슬라 목표주가 400→520달러…나스닥 상승세 [월가 업&다운]",
-        "link": "https://www.hankyung.com/article/202611300248i",
+        "title": "MSCI 변경에 코스피200 급등…파생상품 투자자 '501배 잭팟'",
+        "link": "https://www.hankyung.com/article/2026113002411",
         "source": "한국경제",
-        "date": "Mon, 30 Nov 2026 23:05:15 +0900",
+        "date": "Mon, 30 Nov 2026 23:26:42 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -448,11 +448,11 @@
         "by": "rules"
       },
       {
-        "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
-        "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+        "title": "These were the worst-performing stocks during a November marked by market mood swings",
+        "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Mon, 30 Nov 2026 21:10:00 GMT",
-        "ko": "이 바이오테크 기업의 주가가 Merck의 키트루다를 능가하는 폐암 치료제 출시 후 92% 급등했습니다.",
+        "date": "Mon, 30 Nov 2026 21:56:00 GMT",
+        "ko": "이들 종목은 시장 심리가 급변했던 11월에 가장 저조한 성과를 보인 종목이었습니다.",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -472,14 +472,14 @@
         "by": "rules"
       },
       {
-        "title": "Bond traders are betting on more Fed rate hikes beyond December",
-        "link": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories",
+        "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
+        "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Mon, 30 Nov 2026 20:03:00 GMT",
-        "ko": "채권 트레이더들은 12월 이후에도 연준의 금리 인상이 더 있을 것으로 예상하고 있습니다.",
+        "date": "Mon, 30 Nov 2026 21:50:00 GMT",
+        "ko": "AI가 디지털 암호화를 해독했나요? 사이버 보안 관련 주식이 급등하고 있지만, 상황은 그렇게 명확하지 않습니다.",
         "act": "none",
         "lasting": "temporary",
-        "scope": "market",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -496,14 +496,14 @@
         "by": "rules"
       },
       {
-        "title": "Bloom Energy’s stock could more than double from here, this analyst says",
-        "link": "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f?mod=mw_rss_topstories",
+        "title": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
+        "link": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Mon, 30 Nov 2026 18:24:00 GMT",
-        "ko": "이 분석가는 Bloom Energy의 주가가 지금보다 두 배 이상 오를 수 있다고 말합니다.",
+        "date": "Mon, 30 Nov 2026 21:48:00 GMT",
+        "ko": "S&P 500의 200일 이동평균선은 과거에 하락장을 예측하는 데 사용되었습니다. 이제는 그렇지 않습니다. 그 이유를 알아보겠습니다.",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       }
@@ -511,8 +511,6 @@
   },
   "newsBy": "rules",
   "trCache": {
-    "Corporate America’s profit numbers are just barely beating Wall Street’s expectations": "기업 미국의 이익 수치는 월스트리트의 기대치를 거의 상회하지 않습니다.",
-    "I’m second-guessing my adviser: Is an annuity the right move in this market?": "두 번째로 어드바이저를 추측하고 있습니다. 이 시장에서 연금이 올바른 움직임입니까?",
     "China wholesale inflation hits over four-year high as consumer measure slows": "소비자 측정이 둔화됨에 따라 중국 도매 인플레이션이 4년 동안 최고치를 기록했습니다.",
     "China wholesale inflation hits highest in more than four years as consumer measure slows": "소비자 측정이 둔화됨에 따라 중국 도매 인플레이션이 4년 이상 최고를 기록했습니다.",
     "How Wall Street is reacting to the news of Nvidia’s Jensen Huang investigation into spy claims": "월스트리트가 스파이 주장에 대한 엔비디아의 젠슨 황 (Jensen Huang) 조사 소식에 어떻게 반응하고 있는지",
@@ -810,7 +808,9 @@
     "Bloom Energy’s stock could more than double from here, this analyst says": "이 분석가는 Bloom Energy의 주가가 지금보다 두 배 이상 오를 수 있다고 말합니다.",
     "This biotech’s stock rocketed 86% after lung-cancer drug outperforms Merck’s Keytruda": "이 바이오테크 기업의 주가가 Merck의 키트루다를 능가하는 폐암 치료제 덕분에 86% 급등했습니다.",
     "Bond traders are betting on more Fed rate hikes beyond December": "채권 트레이더들은 12월 이후에도 연준의 금리 인상이 더 있을 것으로 예상하고 있습니다.",
-    "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda": "이 바이오테크 기업의 주가가 Merck의 키트루다를 능가하는 폐암 치료제 출시 후 92% 급등했습니다."
+    "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda": "이 바이오테크 기업의 주가가 Merck의 키트루다를 능가하는 폐암 치료제 출시 후 92% 급등했습니다.",
+    "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.": "AI가 디지털 암호화를 해독했나요? 사이버 보안 관련 주식이 급등하고 있지만, 상황은 그렇게 명확하지 않습니다.",
+    "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.": "S&P 500의 200일 이동평균선은 과거에 하락장을 예측하는 데 사용되었습니다. 이제는 그렇지 않습니다. 그 이유를 알아보겠습니다."
   },
   "nvCache": {
     "https://www.mk.co.kr/news/economy/12175134": {
@@ -2955,7 +2955,7 @@
       "2026-11-27": 1333,
       "2026-11-28": 1333.9,
       "2026-11-29": 1333.55,
-      "2026-11-30": 1325.44
+      "2026-11-30": 1324.77
     },
     "^GSPC": {
       "2026-11-19": 7175.83,
@@ -2997,7 +2997,7 @@
       "2026-11-27": 23.81,
       "2026-11-28": 23.81,
       "2026-11-29": 23.81,
-      "2026-11-30": 22.03
+      "2026-11-30": 21.96
     },
     "^TNX": {
       "2026-11-19": 5.052,
@@ -3387,7 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZp1SNdnnVyirg6vQ7Ze\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZp1SiUy4oZC8YNwxZb5\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZsomzV85cMjfGdoMsrt\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZsoncgDU1NC6RNchzyy\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZsoo1VQhjfN3pn1LiiY\"}"
   ]
 }
