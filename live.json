@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-30T09:04:29.975Z",
+  "asOf": "2026-11-30T10:04:52.774Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-11-30T06:32:50.000Z"
     },
     "KRW=X": {
-      "price": 1326.18,
+      "price": 1328.24,
       "prev": 1333.55,
-      "chg": -0.55,
+      "chg": -0.4,
       "prevDay": "2026-11-29",
       "basis": "prev-close-memo",
-      "time": "2026-11-30T09:04:20.000Z"
+      "time": "2026-11-30T10:04:29.000Z"
     },
     "^GSPC": {
       "price": 7297.49,
@@ -43,12 +43,12 @@
       "time": "2026-11-27T19:15:59.000Z"
     },
     "^VIX": {
-      "price": 23.26,
+      "price": 23.46,
       "prev": 23.81,
-      "chg": -2.31,
+      "chg": -1.47,
       "prevDay": "2026-11-29",
       "basis": "prev-close-memo",
-      "time": "2026-11-30T08:49:16.000Z"
+      "time": "2026-11-30T09:49:46.000Z"
     },
     "^TNX": {
       "price": 4.936,
@@ -62,7 +62,7 @@
   "fx": {
     "low52": 1321.76,
     "high52": 1554.48,
-    "pct": 0.019
+    "pct": 0.028
   },
   "hist": {
     "^KS11": {
@@ -80,11 +80,11 @@
       "chg3m": -12.15
     },
     "KRW=X": {
-      "last": 1326.18,
+      "last": 1328.24,
       "low52": 1321.76,
       "high52": 1554.48,
-      "pct52": 0.019,
-      "chg3m": -2.37
+      "pct52": 0.028,
+      "chg3m": -2.22
     },
     "^GSPC": {
       "last": 7297.49,
@@ -101,11 +101,11 @@
       "chg3m": -8.5
     },
     "^VIX": {
-      "last": 23.26,
+      "last": 23.46,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.437,
-      "chg3m": 62.43
+      "pct52": 0.446,
+      "chg3m": 63.83
     },
     "^TNX": {
       "last": 4.94,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChYqwHpZT"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChYvYM9Av"
   },
   "stocks": {
     "kr": {
@@ -368,6 +368,28 @@
   "news": {
     "kr": [
       {
+        "title": "1주택 종부세, 공시가 14억까진 안 낸다…넘으면 거주 따라 차등(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261130153251002",
+        "source": "연합뉴스",
+        "date": "Mon, 30 Nov 2026 18:41:35 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "“반토막 났지만 이틀은 웃었네요”…20조 증안펀드 기대감에 증권주 부활",
+        "link": "https://www.mk.co.kr/news/stock/12222010",
+        "source": "매일경제",
+        "date": "Mon, 30 Nov 2026 18:56:05 +09:00",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
         "title": "케이위더스, 외국인 인재 취업·정착 돕는 '코리아드림' 개최",
         "link": "https://www.yna.co.kr/view/AKR20261130155100371",
         "source": "연합뉴스",
@@ -376,17 +398,6 @@
         "lasting": "temporary",
         "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "[단독] 숨돌린 중소형 증권사…새 유동성 규제 '점진 적용' 가닥",
-        "link": "https://www.hankyung.com/article/2026113098101",
-        "source": "한국경제",
-        "date": "Mon, 30 Nov 2026 17:28:36 +0900",
-        "act": "watch",
-        "lasting": "structural",
-        "scope": null,
-        "why": "제목에 규제·판결·인수처럼 구조를 바꿀 수 있는 낱말이 있습니다. 보유 종목과 관련 있는지만 확인하세요.",
         "by": "rules"
       },
       {
@@ -405,17 +416,6 @@
         "link": "https://www.yna.co.kr/view/AKR20261130153200002",
         "source": "연합뉴스",
         "date": "Mon, 30 Nov 2026 17:22:46 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "시총 100억 회사가 '상한가 13번' 찍더니…논란 폭발한 이유",
-        "link": "https://www.hankyung.com/article/2026113098121",
-        "source": "한국경제",
-        "date": "Mon, 30 Nov 2026 17:27:00 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -2955,7 +2955,7 @@
       "2026-11-27": 1333,
       "2026-11-28": 1333.9,
       "2026-11-29": 1333.55,
-      "2026-11-30": 1326.18
+      "2026-11-30": 1328.24
     },
     "^GSPC": {
       "2026-11-19": 7175.83,
@@ -2997,7 +2997,7 @@
       "2026-11-27": 23.81,
       "2026-11-28": 23.81,
       "2026-11-29": 23.81,
-      "2026-11-30": 23.26
+      "2026-11-30": 23.46
     },
     "^TNX": {
       "2026-11-19": 5.052,
@@ -3386,9 +3386,10 @@
     }
   },
   "failed": [
+    "news/kr/한국경제: HTTP 403",
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChYqwHpZTZt8zCGQm7b7J\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChYqwJK5Qv7xQ5fG1B1GB\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChYqwJhe2mm1PCFSJnvYR\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChYvYM9AvEmt5q6PxHaM1\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChYvYMW13cXthGKGyckWj\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChYvYMnsTt5f3WuJrwLr4\"}"
   ]
 }
