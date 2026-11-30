@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-30T14:44:37.960Z",
+  "asOf": "2026-11-30T14:55:02.936Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,50 +19,50 @@
       "time": "2026-11-30T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1328.91,
+      "price": 1327.88,
       "prev": 1333.55,
-      "chg": -0.35,
+      "chg": -0.43,
       "prevDay": "2026-11-29",
       "basis": "prev-close-memo",
-      "time": "2026-11-30T14:44:26.000Z"
+      "time": "2026-11-30T14:54:52.000Z"
     },
     "^GSPC": {
-      "price": 7331.82,
+      "price": 7339.59,
       "prev": 7297.49,
-      "chg": 0.47,
+      "chg": 0.58,
       "prevDay": "2026-11-29",
       "basis": "prev-close-memo",
-      "time": "2026-11-30T14:44:28.000Z"
+      "time": "2026-11-30T14:54:52.000Z"
     },
     "^IXIC": {
-      "price": 24312.256,
+      "price": 24348.273,
       "prev": 24129.5,
-      "chg": 0.76,
+      "chg": 0.91,
       "prevDay": "2026-11-29",
       "basis": "prev-close-memo",
-      "time": "2026-11-30T14:44:24.000Z"
+      "time": "2026-11-30T14:54:52.000Z"
     },
     "^VIX": {
-      "price": 23.6,
+      "price": 23.61,
       "prev": 23.81,
-      "chg": -0.88,
+      "chg": -0.84,
       "prevDay": "2026-11-29",
       "basis": "prev-close-memo",
-      "time": "2026-11-30T14:25:01.000Z"
+      "time": "2026-11-30T14:39:46.000Z"
     },
     "^TNX": {
-      "price": 4.946,
+      "price": 4.947,
       "prev": 4.936,
-      "chg": 0.2,
+      "chg": 0.22,
       "prevDay": "2026-11-29",
       "basis": "prev-close-memo",
-      "time": "2026-11-30T14:29:23.000Z"
+      "time": "2026-11-30T14:39:43.000Z"
     }
   },
   "fx": {
     "low52": 1321.76,
     "high52": 1554.48,
-    "pct": 0.031
+    "pct": 0.026
   },
   "hist": {
     "^KS11": {
@@ -80,39 +80,39 @@
       "chg3m": -12.15
     },
     "KRW=X": {
-      "last": 1328.91,
+      "last": 1327.88,
       "low52": 1321.76,
       "high52": 1554.48,
-      "pct52": 0.031,
-      "chg3m": -2.17
+      "pct52": 0.026,
+      "chg3m": -2.25
     },
     "^GSPC": {
-      "last": 7331.68,
+      "last": 7339.75,
       "low52": 6343.72,
       "high52": 7818.93,
-      "pct52": 0.67,
-      "chg3m": -3.93
+      "pct52": 0.675,
+      "chg3m": -3.82
     },
     "^IXIC": {
-      "last": 24312.26,
+      "last": 24348.27,
       "low52": 20794.64,
       "high52": 27599.79,
-      "pct52": 0.517,
-      "chg3m": -6.85
+      "pct52": 0.522,
+      "chg3m": -6.71
     },
     "^VIX": {
-      "last": 23.6,
+      "last": 23.61,
       "low52": 13.47,
       "high52": 35.89,
       "pct52": 0.452,
-      "chg3m": 64.8
+      "chg3m": 64.87
     },
     "^TNX": {
       "last": 4.95,
       "low52": 3.96,
       "high52": 5.31,
-      "pct52": 0.729,
-      "chg3m": 3.13
+      "pct52": 0.73,
+      "chg3m": 3.15
     }
   },
   "regime": {
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZHseujm"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZJfj1qD"
   },
   "stocks": {
     "kr": {
@@ -260,44 +260,44 @@
     },
     "us": {
       "MSFT": {
-        "price": 493.03,
+        "price": 493.62,
         "prev": 492.85,
-        "chg": 0.04,
+        "chg": 0.16,
         "prevDay": "2026-11-29",
         "basis": "prev-close-memo",
-        "time": "2026-11-30T14:44:35.000Z"
+        "time": "2026-11-30T14:55:00.000Z"
       },
       "AAPL": {
-        "price": 358.023,
+        "price": 357.81,
         "prev": 358.54,
-        "chg": -0.14,
-        "prevDay": "2026-11-29",
-        "basis": "prev-close-memo",
-        "time": "2026-11-30T14:44:34.000Z"
-      },
-      "GOOGL": {
-        "price": 282.9,
-        "prev": 274.96,
-        "chg": 2.89,
-        "prevDay": "2026-11-29",
-        "basis": "prev-close-memo",
-        "time": "2026-11-30T14:44:35.000Z"
-      },
-      "BRK.B": {
-        "price": 581.27,
-        "prev": 580.79,
-        "chg": 0.08,
-        "prevDay": "2026-11-29",
-        "basis": "prev-close-memo",
-        "time": "2026-11-30T14:44:36.000Z"
-      },
-      "V": {
-        "price": 428.695,
-        "prev": 429.56,
         "chg": -0.2,
         "prevDay": "2026-11-29",
         "basis": "prev-close-memo",
-        "time": "2026-11-30T14:44:33.000Z"
+        "time": "2026-11-30T14:55:00.000Z"
+      },
+      "GOOGL": {
+        "price": 282.797,
+        "prev": 274.96,
+        "chg": 2.85,
+        "prevDay": "2026-11-29",
+        "basis": "prev-close-memo",
+        "time": "2026-11-30T14:55:01.000Z"
+      },
+      "BRK.B": {
+        "price": 580.025,
+        "prev": 580.79,
+        "chg": -0.13,
+        "prevDay": "2026-11-29",
+        "basis": "prev-close-memo",
+        "time": "2026-11-30T14:54:59.000Z"
+      },
+      "V": {
+        "price": 427.435,
+        "prev": 429.56,
+        "chg": -0.49,
+        "prevDay": "2026-11-29",
+        "basis": "prev-close-memo",
+        "time": "2026-11-30T14:55:01.000Z"
       },
       "JNJ": {
         "price": 273.68,
@@ -305,63 +305,63 @@
         "chg": -0.66,
         "prevDay": "2026-11-29",
         "basis": "prev-close-memo",
-        "time": "2026-11-30T14:44:28.000Z"
+        "time": "2026-11-30T14:55:01.000Z"
       },
       "PG": {
-        "price": 173.23,
+        "price": 173.11,
         "prev": 172.86,
-        "chg": 0.21,
+        "chg": 0.14,
         "prevDay": "2026-11-29",
         "basis": "prev-close-memo",
-        "time": "2026-11-30T14:44:15.000Z"
+        "time": "2026-11-30T14:54:57.000Z"
       },
       "KO": {
-        "price": 96.45,
+        "price": 96.49,
         "prev": 97.4,
-        "chg": -0.98,
-        "prevDay": "2026-11-29",
-        "basis": "prev-close-memo",
-        "time": "2026-11-30T14:44:34.000Z"
-      },
-      "COST": {
-        "price": 1087.59,
-        "prev": 1097.81,
         "chg": -0.93,
         "prevDay": "2026-11-29",
         "basis": "prev-close-memo",
-        "time": "2026-11-30T14:44:36.000Z"
+        "time": "2026-11-30T14:54:55.000Z"
+      },
+      "COST": {
+        "price": 1087.96,
+        "prev": 1097.81,
+        "chg": -0.9,
+        "prevDay": "2026-11-29",
+        "basis": "prev-close-memo",
+        "time": "2026-11-30T14:55:00.000Z"
       },
       "WM": {
-        "price": 244.49,
+        "price": 244.105,
         "prev": 246.49,
-        "chg": -0.81,
+        "chg": -0.97,
         "prevDay": "2026-11-29",
         "basis": "prev-close-memo",
-        "time": "2026-11-30T14:44:36.000Z"
+        "time": "2026-11-30T14:54:15.000Z"
       },
       "LIN": {
-        "price": 530.71,
+        "price": 529.26,
         "prev": 532.61,
-        "chg": -0.36,
+        "chg": -0.63,
         "prevDay": "2026-11-29",
         "basis": "prev-close-memo",
-        "time": "2026-11-30T14:44:32.000Z"
+        "time": "2026-11-30T14:54:59.000Z"
       },
       "XOM": {
-        "price": 162.98,
+        "price": 163.09,
         "prev": 160.18,
-        "chg": 1.75,
+        "chg": 1.82,
         "prevDay": "2026-11-29",
         "basis": "prev-close-memo",
-        "time": "2026-11-30T14:44:36.000Z"
+        "time": "2026-11-30T14:54:49.000Z"
       },
       "NVDA": {
-        "price": 148.158,
+        "price": 148.72,
         "prev": 150.49,
-        "chg": -1.55,
+        "chg": -1.18,
         "prevDay": "2026-11-29",
         "basis": "prev-close-memo",
-        "time": "2026-11-30T14:44:36.000Z"
+        "time": "2026-11-30T14:55:01.000Z"
       }
     }
   },
@@ -448,11 +448,11 @@
         "by": "rules"
       },
       {
-        "title": "This biotech’s stock rocketed 68% after lung-cancer drug outperforms Merck’s Keytruda",
+        "title": "This biotech’s stock rocketed 69% after lung-cancer drug outperforms Merck’s Keytruda",
         "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Mon, 30 Nov 2026 13:59:00 GMT",
-        "ko": "이 바이오텍 기업의 주가는 Merck의 키트루다를 능가하는 폐암 치료제가 출시된 후 68% 급등했습니다.",
+        "date": "Mon, 30 Nov 2026 14:51:00 GMT",
+        "ko": "이 바이오테크 기업의 주가가 Merck의 키트루다를 능가하는 폐암 치료제 덕분에 69% 급등했습니다.",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -511,7 +511,6 @@
   },
   "newsBy": "rules",
   "trCache": {
-    "Nvidia, AMD and other chip stocks rebound — but is relief from the ‘violent’ selloff only temporary?": "엔비디아, AMD 및 기타 칩 주가가 반등하지만 ‘폭력적인‘ 매도에서 벗어난 것은 일시적입니까?",
     "DraftKings’ expensive bet on prediction markets is crushing its stock": "예측 시장에 대한 DraftKings의 비싼 베팅이 주가를 압도하고 있습니다",
     "My adviser recommended an annuity. Is it the right move in this market environment?": "제 어드바이저가 연금을 추천했습니다. 이러한 시장 환경에서 올바른 움직임일까요?",
     "Micron’s stock is dirt cheap — and that’s igniting a fierce online debate": "마이크론의 주식은 흙이 싸다 — 그리고 그것은 치열한 온라인 논쟁에 불을 붙이고 있다",
@@ -810,7 +809,8 @@
     "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.": "강세장의 다음 단계가 곧 시작될 예정입니다. 모건 스탠리의 마이크 윌슨에 따르면, 다음과 같은 자산을 매수해야 합니다.",
     "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.": "주식 시장은 방금 2008년 이후 최고의 추수감사절 주간을 보냈습니다. 당시 S&P 500 지수는 사이버 먼데이에 급락했습니다.",
     "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom": "여름에 파산 직전까지 갔던 이 AI 헤지펀드는 Anthropic을 지원하고 2027년 호황을 위해 이 주식에 베팅하고 있습니다.",
-    "This biotech’s stock rocketed 68% after lung-cancer drug outperforms Merck’s Keytruda": "이 바이오텍 기업의 주가는 Merck의 키트루다를 능가하는 폐암 치료제가 출시된 후 68% 급등했습니다."
+    "This biotech’s stock rocketed 68% after lung-cancer drug outperforms Merck’s Keytruda": "이 바이오텍 기업의 주가는 Merck의 키트루다를 능가하는 폐암 치료제가 출시된 후 68% 급등했습니다.",
+    "This biotech’s stock rocketed 69% after lung-cancer drug outperforms Merck’s Keytruda": "이 바이오테크 기업의 주가가 Merck의 키트루다를 능가하는 폐암 치료제 덕분에 69% 급등했습니다."
   },
   "nvCache": {
     "https://www.mk.co.kr/news/economy/12175134": {
@@ -2955,7 +2955,7 @@
       "2026-11-27": 1333,
       "2026-11-28": 1333.9,
       "2026-11-29": 1333.55,
-      "2026-11-30": 1328.91
+      "2026-11-30": 1327.88
     },
     "^GSPC": {
       "2026-11-19": 7175.83,
@@ -2969,7 +2969,7 @@
       "2026-11-27": 7297.49,
       "2026-11-28": 7297.49,
       "2026-11-29": 7297.49,
-      "2026-11-30": 7331.82
+      "2026-11-30": 7339.59
     },
     "^IXIC": {
       "2026-11-19": 23879.2,
@@ -2983,7 +2983,7 @@
       "2026-11-27": 24129.5,
       "2026-11-28": 24129.5,
       "2026-11-29": 24129.5,
-      "2026-11-30": 24312.256
+      "2026-11-30": 24348.273
     },
     "^VIX": {
       "2026-11-19": 28.44,
@@ -2997,7 +2997,7 @@
       "2026-11-27": 23.81,
       "2026-11-28": 23.81,
       "2026-11-29": 23.81,
-      "2026-11-30": 23.6
+      "2026-11-30": 23.61
     },
     "^TNX": {
       "2026-11-19": 5.052,
@@ -3011,7 +3011,7 @@
       "2026-11-27": 4.936,
       "2026-11-28": 4.936,
       "2026-11-29": 4.936,
-      "2026-11-30": 4.946
+      "2026-11-30": 4.947
     },
     "105560.KS": {
       "2026-11-19": 152900,
@@ -3207,7 +3207,7 @@
       "2026-11-27": 492.85,
       "2026-11-28": 492.85,
       "2026-11-29": 492.85,
-      "2026-11-30": 493.03
+      "2026-11-30": 493.62
     },
     "AAPL": {
       "2026-11-19": 349.21,
@@ -3221,7 +3221,7 @@
       "2026-11-27": 358.54,
       "2026-11-28": 358.54,
       "2026-11-29": 358.54,
-      "2026-11-30": 358.023
+      "2026-11-30": 357.81
     },
     "GOOGL": {
       "2026-11-19": 272.66,
@@ -3235,7 +3235,7 @@
       "2026-11-27": 274.96,
       "2026-11-28": 274.96,
       "2026-11-29": 274.96,
-      "2026-11-30": 282.9
+      "2026-11-30": 282.797
     },
     "BRK.B": {
       "2026-08-29": 505,
@@ -3256,7 +3256,7 @@
       "2026-11-27": 429.56,
       "2026-11-28": 429.56,
       "2026-11-29": 429.56,
-      "2026-11-30": 428.695
+      "2026-11-30": 427.435
     },
     "JNJ": {
       "2026-11-19": 267.14,
@@ -3284,7 +3284,7 @@
       "2026-11-27": 172.86,
       "2026-11-28": 172.86,
       "2026-11-29": 172.86,
-      "2026-11-30": 173.23
+      "2026-11-30": 173.11
     },
     "KO": {
       "2026-11-19": 96.09,
@@ -3298,7 +3298,7 @@
       "2026-11-27": 97.4,
       "2026-11-28": 97.4,
       "2026-11-29": 97.4,
-      "2026-11-30": 96.45
+      "2026-11-30": 96.49
     },
     "COST": {
       "2026-11-19": 1093.83,
@@ -3312,7 +3312,7 @@
       "2026-11-27": 1097.81,
       "2026-11-28": 1097.81,
       "2026-11-29": 1097.81,
-      "2026-11-30": 1087.59
+      "2026-11-30": 1087.96
     },
     "WM": {
       "2026-11-19": 238.67,
@@ -3326,7 +3326,7 @@
       "2026-11-27": 246.49,
       "2026-11-28": 246.49,
       "2026-11-29": 246.49,
-      "2026-11-30": 244.49
+      "2026-11-30": 244.105
     },
     "LIN": {
       "2026-11-19": 510.21,
@@ -3340,7 +3340,7 @@
       "2026-11-27": 532.61,
       "2026-11-28": 532.61,
       "2026-11-29": 532.61,
-      "2026-11-30": 530.71
+      "2026-11-30": 529.26
     },
     "XOM": {
       "2026-11-19": 158.93,
@@ -3354,7 +3354,7 @@
       "2026-11-27": 160.18,
       "2026-11-28": 160.18,
       "2026-11-29": 160.18,
-      "2026-11-30": 162.98
+      "2026-11-30": 163.09
     },
     "NVDA": {
       "2026-11-19": 145.98,
@@ -3368,7 +3368,7 @@
       "2026-11-27": 150.49,
       "2026-11-28": 150.49,
       "2026-11-29": 150.49,
-      "2026-11-30": 148.158
+      "2026-11-30": 148.72
     },
     "BRK-B": {
       "2026-11-19": 572.04,
@@ -3382,13 +3382,13 @@
       "2026-11-27": 580.79,
       "2026-11-28": 580.79,
       "2026-11-29": 580.79,
-      "2026-11-30": 581.27
+      "2026-11-30": 580.025
     }
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZHseujmKtGkAZTgtEoM\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZHsfRVLm1AatAf513Rq\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZHsfgdNLWWtjsvCjcm9\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZJfj1qDcJp5xsVqsbzZ\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZJfjRd6gx3APRQh2Ebs\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChZJfjhVwv3724J1hb2mA\"}"
   ]
 }
