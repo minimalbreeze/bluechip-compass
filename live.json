@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-30T00:01:54.122Z",
+  "asOf": "2026-11-30T00:03:59.463Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-11-27T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1335.52,
+      "price": 1336.48,
       "prev": 1333.55,
-      "chg": 0.15,
+      "chg": 0.22,
       "prevDay": "2026-11-29",
       "basis": "prev-close-memo",
-      "time": "2026-11-30T00:01:45.000Z"
+      "time": "2026-11-30T00:03:50.000Z"
     },
     "^GSPC": {
       "price": 7297.49,
@@ -62,7 +62,7 @@
   "fx": {
     "low52": 1321.76,
     "high52": 1554.48,
-    "pct": 0.059
+    "pct": 0.063
   },
   "hist": {
     "^KS11": {
@@ -80,11 +80,11 @@
       "chg3m": -15.36
     },
     "KRW=X": {
-      "last": 1335.52,
+      "last": 1336.48,
       "low52": 1321.76,
       "high52": 1554.48,
-      "pct52": 0.059,
-      "chg3m": -1.68
+      "pct52": 0.063,
+      "chg3m": -1.61
     },
     "^GSPC": {
       "last": 7297.49,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY8ZTtA6"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY8iiA9a"
   },
   "stocks": {
     "kr": {
@@ -2955,7 +2955,7 @@
       "2026-11-27": 1333,
       "2026-11-28": 1333.9,
       "2026-11-29": 1333.55,
-      "2026-11-30": 1335.52
+      "2026-11-30": 1336.48
     },
     "^GSPC": {
       "2026-11-18": 7323.63,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY8ZTtA6kgMQtXkHKPAM\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY8ZUFyuMoDnZ5hGgNvt\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY8ZUYbNiHs6RrTEPptC\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY8iiA9aygPEzxLyTz6g\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY8iiLoSHPthhiPxR6tE\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY8iiUVtnSzWFb64ceqS\"}"
   ]
 }
