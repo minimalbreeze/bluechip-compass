@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-30T00:03:59.463Z",
+  "asOf": "2026-11-30T00:14:23.556Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-11-27T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1336.48,
+      "price": 1335.38,
       "prev": 1333.55,
-      "chg": 0.22,
+      "chg": 0.14,
       "prevDay": "2026-11-29",
       "basis": "prev-close-memo",
-      "time": "2026-11-30T00:03:50.000Z"
+      "time": "2026-11-30T00:14:13.000Z"
     },
     "^GSPC": {
       "price": 7297.49,
@@ -62,7 +62,7 @@
   "fx": {
     "low52": 1321.76,
     "high52": 1554.48,
-    "pct": 0.063
+    "pct": 0.059
   },
   "hist": {
     "^KS11": {
@@ -80,11 +80,11 @@
       "chg3m": -15.36
     },
     "KRW=X": {
-      "last": 1336.48,
+      "last": 1335.38,
       "low52": 1321.76,
       "high52": 1554.48,
-      "pct52": 0.063,
-      "chg3m": -1.61
+      "pct52": 0.059,
+      "chg3m": -1.69
     },
     "^GSPC": {
       "last": 7297.49,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY8iiA9a"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY9WhwY7"
   },
   "stocks": {
     "kr": {
@@ -368,10 +368,43 @@
   "news": {
     "kr": [
       {
-        "title": "KB증권 \"AI 메모리 공급과잉은 가정, 공급부족 현실에 주목해야\"",
-        "link": "https://www.yna.co.kr/view/AKR20261130021700008",
+        "title": "코스피, 2%대 상승…장중 '5천피' 탈환",
+        "link": "https://www.yna.co.kr/view/AKR20261130030900008",
         "source": "연합뉴스",
-        "date": "Mon, 30 Nov 2026 08:43:02 +0900",
+        "date": "Mon, 30 Nov 2026 09:06:13 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "[속보] 코스피, 2%대 오르며 '5천피' 탈환 출발",
+        "link": "https://www.hankyung.com/article/2026113079806",
+        "source": "한국경제",
+        "date": "Mon, 30 Nov 2026 09:04:15 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "“반도체 소부장 내년은 걱정없다”…2028년에도 증설 이어질까 [오늘 나온 보고서]",
+        "link": "https://www.mk.co.kr/news/stock/12221302",
+        "source": "매일경제",
+        "date": "Mon, 30 Nov 2026 09:04:51 +09:00",
+        "act": "watch",
+        "lasting": "structural",
+        "scope": null,
+        "why": "제목에 규제·판결·인수처럼 구조를 바꿀 수 있는 낱말이 있습니다. 보유 종목과 관련 있는지만 확인하세요.",
+        "by": "rules"
+      },
+      {
+        "title": "[게시판] 유진투자증권, '스케일업팁스 우수운영사' 중기부 장관 표창",
+        "link": "https://www.yna.co.kr/view/AKR20261130028200008",
+        "source": "연합뉴스",
+        "date": "Mon, 30 Nov 2026 09:01:30 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -379,10 +412,10 @@
         "by": "rules"
       },
       {
-        "title": "\"코스피, 고점 대비 46% 하락…연말 작은 호재에도 급등 가능\"-상상인",
-        "link": "https://www.hankyung.com/article/2026113077216",
+        "title": "블룸버그 \"닷컴버블 붕괴보다 변동성 커\"…코스피 폭등락 조명",
+        "link": "https://www.hankyung.com/article/2026113078767",
         "source": "한국경제",
-        "date": "Mon, 30 Nov 2026 07:47:15 +0900",
+        "date": "Mon, 30 Nov 2026 08:52:38 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -397,39 +430,6 @@
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "'반도체·자동차 주춤'…10월 생산 1년 만에 최대 폭 감소(종합)",
-        "link": "https://www.yna.co.kr/view/AKR20261129058852002",
-        "source": "연합뉴스",
-        "date": "Mon, 30 Nov 2026 08:35:55 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "\"삼성전자 다시 담아라\"…증권사들이 꼽은 12월 유망주",
-        "link": "https://www.hankyung.com/article/202611275542i",
-        "source": "한국경제",
-        "date": "Mon, 30 Nov 2026 07:40:53 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "LS증권 “LG엔솔 주가 1% 움직이면 LG화학 기업가치 2.1% ‘출렁’”…목표가 하향",
-        "link": "https://www.mk.co.kr/news/stock/12221298",
-        "source": "매일경제",
-        "date": "Mon, 30 Nov 2026 08:52:23 +09:00",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       }
@@ -2955,7 +2955,7 @@
       "2026-11-27": 1333,
       "2026-11-28": 1333.9,
       "2026-11-29": 1333.55,
-      "2026-11-30": 1336.48
+      "2026-11-30": 1335.38
     },
     "^GSPC": {
       "2026-11-18": 7323.63,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY8iiA9aygPEzxLyTz6g\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY8iiLoSHPthhiPxR6tE\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY8iiUVtnSzWFb64ceqS\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY9WhwY7TH77cp4MNSzW\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY9WiPp1kbrZiNye6EM3\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChY9WifvmNvyoN55f7F76\"}"
   ]
 }
