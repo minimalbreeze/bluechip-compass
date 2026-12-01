@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-01T07:47:16.054Z",
+  "asOf": "2026-12-01T08:47:37.880Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-01T06:32:50.000Z"
     },
     "KRW=X": {
-      "price": 1325.38,
+      "price": 1326.62,
       "prev": 1331.469970703125,
-      "chg": -0.46,
+      "chg": -0.36,
       "prevDay": "2026-11-30",
       "basis": "prev-close-bar",
-      "time": "2026-12-01T07:47:07.000Z"
+      "time": "2026-12-01T08:47:28.000Z"
     },
     "^GSPC": {
       "price": 7344.73,
@@ -43,12 +43,12 @@
       "time": "2026-11-30T22:15:59.000Z"
     },
     "^VIX": {
-      "price": 21.96,
+      "price": 21.39,
       "prev": 21.959999084472656,
-      "chg": 0,
+      "chg": -2.6,
       "prevDay": "2026-11-30",
       "basis": "prev-close-bar",
-      "time": "2026-11-30T21:15:01.000Z"
+      "time": "2026-12-01T08:32:31.000Z"
     },
     "^TNX": {
       "price": 4.923,
@@ -62,7 +62,7 @@
   "fx": {
     "low52": 1321.76,
     "high52": 1554.48,
-    "pct": 0.016
+    "pct": 0.021
   },
   "hist": {
     "^KS11": {
@@ -80,11 +80,11 @@
       "chg3m": -12.29
     },
     "KRW=X": {
-      "last": 1325.38,
+      "last": 1326.62,
       "low52": 1321.76,
       "high52": 1554.48,
-      "pct52": 0.016,
-      "chg3m": -2.22
+      "pct52": 0.021,
+      "chg3m": -2.12
     },
     "^GSPC": {
       "last": 7344.73,
@@ -101,11 +101,11 @@
       "chg3m": -6.21
     },
     "^VIX": {
-      "last": 21.96,
+      "last": 21.39,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.379,
-      "chg3m": 53.35
+      "pct52": 0.353,
+      "chg3m": 47.21
     },
     "^TNX": {
       "last": 4.92,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChadrdBNE"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChaiTbrRa"
   },
   "stocks": {
     "kr": {
@@ -368,10 +368,21 @@
   "news": {
     "kr": [
       {
-        "title": "국고채 금리 일제히 상승…3년물 연 3.693%",
-        "link": "https://www.yna.co.kr/view/AKR20261201159300008",
+        "title": "유진기업 \"우리금융지주 주식 1천887억원에 취득…지분율 0.8%\"",
+        "link": "https://www.yna.co.kr/view/AKR20261201170400008",
         "source": "연합뉴스",
-        "date": "Tue, 1 Dec 2026 16:41:06 +0900",
+        "date": "Tue, 1 Dec 2026 17:26:42 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "파마리서치, 올해 최고 코스닥 기업…코스닥대상 국무총리상",
+        "link": "https://www.hankyung.com/article/202612012441i",
+        "source": "한국경제",
+        "date": "Tue, 01 Dec 2026 16:50:13 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -379,43 +390,10 @@
         "by": "rules"
       },
       {
-        "title": "[속보] 유진투자증권, 다올투자증권 3000억원에 인수 합병 결정",
-        "link": "https://www.hankyung.com/article/2026120123447",
-        "source": "한국경제",
-        "date": "Tue, 01 Dec 2026 16:10:03 +0900",
-        "act": "watch",
-        "lasting": "structural",
-        "scope": null,
-        "why": "제목에 규제·판결·인수처럼 구조를 바꿀 수 있는 낱말이 있습니다. 보유 종목과 관련 있는지만 확인하세요.",
-        "by": "rules"
-      },
-      {
-        "title": "KB증권·한화투자증권 손잡았다…토큰증권 시장 공략 본격화",
-        "link": "https://www.mk.co.kr/news/stock/12222911",
+        "title": "내년 최대위협 금리…기업 허리띠 조인다",
+        "link": "https://www.mk.co.kr/news/stock/12223091",
         "source": "매일경제",
-        "date": "Tue, 01 Dec 2026 16:29:18 +09:00",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "한국식품진흥원, 창업지원 2년 연속 우수기관 선정",
-        "link": "https://www.yna.co.kr/view/AKR20261201153500055",
-        "source": "연합뉴스",
-        "date": "Tue, 1 Dec 2026 16:30:37 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "[마감시황] 코스피 4거래일 연속 반등…미래에셋생명·젬백스 상한가",
-        "link": "https://www.hankyung.com/article/202612012294i",
-        "source": "한국경제",
-        "date": "Tue, 01 Dec 2026 16:01:44 +0900",
+        "date": "Tue, 01 Dec 2026 17:43:34 +09:00",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -423,14 +401,36 @@
         "by": "rules"
       },
       {
-        "title": "유진투자증권, 다올투자증권 3000억원에 경영권 인수",
-        "link": "https://www.mk.co.kr/news/stock/12222909",
+        "title": "증시 상승 속 국고채 금리 일제히 올라…3년물 연 3.693%(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261201159351008",
+        "source": "연합뉴스",
+        "date": "Tue, 1 Dec 2026 16:54:58 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "'원전' 새 호재 없고 실적은 쇼크…한전KPS·한전기술 목표가↓",
+        "link": "https://www.hankyung.com/article/202612012105i",
+        "source": "한국경제",
+        "date": "Tue, 01 Dec 2026 16:44:42 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "company",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "주가의 역습 … 상반기 발행 CB 75%, 손실 위기",
+        "link": "https://www.mk.co.kr/news/stock/12223085",
         "source": "매일경제",
-        "date": "Tue, 01 Dec 2026 16:27:28 +09:00",
-        "act": "watch",
-        "lasting": "structural",
+        "date": "Tue, 01 Dec 2026 17:41:47 +09:00",
+        "act": "none",
+        "lasting": "temporary",
         "scope": null,
-        "why": "제목에 규제·판결·인수처럼 구조를 바꿀 수 있는 낱말이 있습니다. 보유 종목과 관련 있는지만 확인하세요.",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       }
     ],
@@ -2955,7 +2955,7 @@
       "2026-11-28": 1333.9,
       "2026-11-29": 1333.55,
       "2026-11-30": 1325.59,
-      "2026-12-01": 1325.38
+      "2026-12-01": 1326.62
     },
     "^GSPC": {
       "2026-11-20": 6910.39,
@@ -2997,7 +2997,7 @@
       "2026-11-28": 23.81,
       "2026-11-29": 23.81,
       "2026-11-30": 21.96,
-      "2026-12-01": 21.96
+      "2026-12-01": 21.39
     },
     "^TNX": {
       "2026-11-20": 4.912,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChadrdBNEMVpttCAqFnPN\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChadrdaRRJH5rNNnwHrMp\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChadrdsnEybqA4dpkYDDs\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChaiTbrRawCGC8rs3Wm8n\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChaiTcHxzGkWiCr7zUWEG\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChaiTcgXjJkztQ8YQGGuQ\"}"
   ]
 }
