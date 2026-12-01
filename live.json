@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-01T14:13:47.641Z",
+  "asOf": "2026-12-01T14:24:09.276Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-01T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1327.77,
+      "price": 1327.12,
       "prev": 1331.469970703125,
-      "chg": -0.28,
+      "chg": -0.33,
       "prevDay": "2026-11-30",
       "basis": "prev-close-bar",
-      "time": "2026-12-01T14:13:30.000Z"
+      "time": "2026-12-01T14:24:02.000Z"
     },
     "^GSPC": {
       "price": 7344.73,
@@ -43,26 +43,26 @@
       "time": "2026-11-30T22:15:59.000Z"
     },
     "^VIX": {
-      "price": 20.9,
+      "price": 20.96,
       "prev": 21.959999084472656,
-      "chg": -4.83,
+      "chg": -4.55,
       "prevDay": "2026-11-30",
       "basis": "prev-close-bar",
-      "time": "2026-12-01T13:58:31.000Z"
+      "time": "2026-12-01T14:09:01.000Z"
     },
     "^TNX": {
-      "price": 5.006,
+      "price": 5.008,
       "prev": 4.922999858856201,
-      "chg": 1.69,
+      "chg": 1.73,
       "prevDay": "2026-11-30",
       "basis": "prev-close-bar",
-      "time": "2026-12-01T13:58:35.000Z"
+      "time": "2026-12-01T14:08:55.000Z"
     }
   },
   "fx": {
     "low52": 1321.76,
     "high52": 1554.48,
-    "pct": 0.026
+    "pct": 0.023
   },
   "hist": {
     "^KS11": {
@@ -80,11 +80,11 @@
       "chg3m": -12.29
     },
     "KRW=X": {
-      "last": 1327.77,
+      "last": 1327.12,
       "low52": 1321.76,
       "high52": 1554.48,
-      "pct52": 0.026,
-      "chg3m": -2.04
+      "pct52": 0.023,
+      "chg3m": -2.09
     },
     "^GSPC": {
       "last": 7344.73,
@@ -101,18 +101,18 @@
       "chg3m": -6.21
     },
     "^VIX": {
-      "last": 20.9,
+      "last": 20.96,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.331,
-      "chg3m": 43.84
+      "pct52": 0.334,
+      "chg3m": 44.25
     },
     "^TNX": {
       "last": 5.01,
       "low52": 3.96,
       "high52": 5.31,
-      "pct52": 0.774,
-      "chg3m": 4.38
+      "pct52": 0.775,
+      "chg3m": 4.42
     }
   },
   "regime": {
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chb9LBWgR"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChbA81KHk"
   },
   "stocks": {
     "kr": {
@@ -2955,7 +2955,7 @@
       "2026-11-28": 1333.9,
       "2026-11-29": 1333.55,
       "2026-11-30": 1325.59,
-      "2026-12-01": 1327.77
+      "2026-12-01": 1327.12
     },
     "^GSPC": {
       "2026-11-20": 6910.39,
@@ -2997,7 +2997,7 @@
       "2026-11-28": 23.81,
       "2026-11-29": 23.81,
       "2026-11-30": 21.96,
-      "2026-12-01": 20.9
+      "2026-12-01": 20.96
     },
     "^TNX": {
       "2026-11-20": 4.912,
@@ -3011,7 +3011,7 @@
       "2026-11-28": 4.936,
       "2026-11-29": 4.936,
       "2026-11-30": 4.923,
-      "2026-12-01": 5.006
+      "2026-12-01": 5.008
     },
     "105560.KS": {
       "2026-11-20": 152400,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chb9LBWgRMXd7MoMmMckD\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chb9LBoHhVYt9r97JQ4zo\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chb9LBwyNcxZuRcj1C1ee\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChbA81KHkHjZyqmihSzN1\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChbA81ZvB8rskWsW38EeB\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChbA81ic2qaYEv7RNHpRv\"}"
   ]
 }
