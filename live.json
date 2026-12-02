@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-02T21:11:14.351Z",
+  "asOf": "2026-12-02T22:11:40.544Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-02T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1325.46,
+      "price": 1326.26,
       "prev": 1323.97998046875,
-      "chg": 0.11,
+      "chg": 0.17,
       "prevDay": "2026-12-01",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T21:11:05.000Z"
+      "time": "2026-12-02T22:11:23.000Z"
     },
     "^GSPC": {
       "price": 7401.26,
@@ -32,7 +32,7 @@
       "chg": -0.04,
       "prevDay": "2026-12-01",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T21:11:06.000Z"
+      "time": "2026-12-02T21:29:45.000Z"
     },
     "^IXIC": {
       "price": 24689.012,
@@ -40,15 +40,15 @@
       "chg": -0.45,
       "prevDay": "2026-12-01",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T21:11:06.000Z"
+      "time": "2026-12-02T22:11:34.000Z"
     },
     "^VIX": {
-      "price": 18.36,
+      "price": 18.38,
       "prev": 19.260000228881836,
-      "chg": -4.67,
+      "chg": -4.57,
       "prevDay": "2026-12-01",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T20:56:01.000Z"
+      "time": "2026-12-02T21:15:01.000Z"
     },
     "^TNX": {
       "price": 5.076,
@@ -62,7 +62,7 @@
   "fx": {
     "low52": 1321.76,
     "high52": 1554.48,
-    "pct": 0.016
+    "pct": 0.019
   },
   "hist": {
     "^KS11": {
@@ -80,11 +80,11 @@
       "chg3m": -12.29
     },
     "KRW=X": {
-      "last": 1325.46,
+      "last": 1326.26,
       "low52": 1321.76,
       "high52": 1554.48,
-      "pct52": 0.016,
-      "chg3m": -1.46
+      "pct52": 0.019,
+      "chg3m": -1.4
     },
     "^GSPC": {
       "last": 7401.26,
@@ -101,11 +101,11 @@
       "chg3m": -7.13
     },
     "^VIX": {
-      "last": 18.36,
+      "last": 18.38,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.218,
-      "chg3m": 20
+      "pct52": 0.219,
+      "chg3m": 20.13
     },
     "^TNX": {
       "last": 5.08,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdB7tLxa"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chdfah1bL"
   },
   "stocks": {
     "kr": {
@@ -158,7 +158,7 @@
         "prev": 148300,
         "chg": 0,
         "prevDay": "2026-12-02",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-02T06:30:29.000Z"
       },
       "207940": {
@@ -166,7 +166,7 @@
         "prev": 1305000,
         "chg": 0,
         "prevDay": "2026-12-02",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-02T06:30:25.000Z"
       },
       "005930": {
@@ -174,7 +174,7 @@
         "prev": 195500,
         "chg": 0,
         "prevDay": "2026-12-02",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-02T06:30:18.000Z"
       },
       "000660": {
@@ -182,7 +182,7 @@
         "prev": 1291000,
         "chg": 0,
         "prevDay": "2026-12-02",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-02T06:30:20.000Z"
       },
       "005380": {
@@ -190,7 +190,7 @@
         "prev": 273500,
         "chg": 0,
         "prevDay": "2026-12-02",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-02T06:30:19.000Z"
       },
       "055550": {
@@ -198,7 +198,7 @@
         "prev": 87500,
         "chg": 0,
         "prevDay": "2026-12-02",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-02T06:30:19.000Z"
       },
       "000810": {
@@ -206,7 +206,7 @@
         "prev": 570000,
         "chg": 0,
         "prevDay": "2026-12-02",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-02T06:30:11.000Z"
       },
       "033780": {
@@ -214,7 +214,7 @@
         "prev": 170400,
         "chg": 0,
         "prevDay": "2026-12-02",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-02T06:30:11.000Z"
       },
       "035420": {
@@ -222,7 +222,7 @@
         "prev": 166200,
         "chg": 0,
         "prevDay": "2026-12-02",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-02T06:30:23.000Z"
       },
       "005490": {
@@ -230,7 +230,7 @@
         "prev": 259000,
         "chg": 0,
         "prevDay": "2026-12-02",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-02T06:30:08.000Z"
       },
       "028260": {
@@ -238,7 +238,7 @@
         "prev": 289500,
         "chg": 0,
         "prevDay": "2026-12-02",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-02T06:30:06.000Z"
       },
       "012450": {
@@ -246,7 +246,7 @@
         "prev": 695000,
         "chg": 0,
         "prevDay": "2026-12-02",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-02T06:30:11.000Z"
       },
       "017670": {
@@ -254,7 +254,7 @@
         "prev": 69300,
         "chg": 0,
         "prevDay": "2026-12-02",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-02T06:30:02.000Z"
       }
     },
@@ -284,44 +284,44 @@
         "time": "2026-12-02T21:00:01.000Z"
       },
       "BRK.B": {
-        "price": 576.52,
+        "price": 575.96,
         "prev": 573.719970703125,
-        "chg": 0.49,
+        "chg": 0.39,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T20:59:59.000Z"
+        "time": "2026-12-02T21:00:02.000Z"
       },
       "V": {
-        "price": 433.115,
+        "price": 433.11,
         "prev": 424.9700012207031,
         "chg": 1.92,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T20:59:59.000Z"
+        "time": "2026-12-02T21:00:02.000Z"
       },
       "JNJ": {
-        "price": 267.54,
+        "price": 267.53,
         "prev": 265.80999755859375,
         "chg": 0.65,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T20:59:59.000Z"
+        "time": "2026-12-02T21:00:02.000Z"
       },
       "PG": {
-        "price": 174.38,
+        "price": 174.32,
         "prev": 172.02000427246094,
-        "chg": 1.37,
+        "chg": 1.34,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T21:00:00.000Z"
+        "time": "2026-12-02T21:02:31.000Z"
       },
       "KO": {
-        "price": 94.59,
+        "price": 94.58,
         "prev": 93.9800033569336,
-        "chg": 0.65,
+        "chg": 0.64,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T20:59:59.000Z"
+        "time": "2026-12-02T21:00:02.000Z"
       },
       "COST": {
         "price": 1090.29,
@@ -332,12 +332,12 @@
         "time": "2026-12-02T21:00:01.000Z"
       },
       "WM": {
-        "price": 244.44,
+        "price": 244.45,
         "prev": 242.16000366210938,
-        "chg": 0.94,
+        "chg": 0.95,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T20:59:58.000Z"
+        "time": "2026-12-02T21:00:02.000Z"
       },
       "LIN": {
         "price": 523.16,
@@ -348,12 +348,12 @@
         "time": "2026-12-02T21:00:01.000Z"
       },
       "XOM": {
-        "price": 163.075,
+        "price": 163.06,
         "prev": 162.11000061035156,
-        "chg": 0.6,
+        "chg": 0.59,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T20:59:59.000Z"
+        "time": "2026-12-02T21:02:17.000Z"
       },
       "NVDA": {
         "price": 151.72,
@@ -368,10 +368,10 @@
   "news": {
     "kr": [
       {
-        "title": "자영업자 변동금리 대출 급증…금리 0.25%p에 이자 1.9조원↑",
-        "link": "https://www.yna.co.kr/view/AKR20261202168400002",
+        "title": "원화는 오르고 엔화는 약세…한일 실질환율 격차 역대 최대",
+        "link": "https://www.yna.co.kr/view/AKR20261202174100002",
         "source": "연합뉴스",
-        "date": "Thu, 3 Dec 2026 05:55:01 +0900",
+        "date": "Thu, 3 Dec 2026 06:11:01 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -379,10 +379,10 @@
         "by": "rules"
       },
       {
-        "title": "'주가 누르기 방지법' 국회 통과…PBR 0.8배 미만 상장사 겨냥",
-        "link": "https://www.hankyung.com/article/2026120257737",
+        "title": "일주일 만에 61% 폭등한 주가…다시 불붙은 '자진 상폐설'",
+        "link": "https://www.hankyung.com/article/2026120254271",
         "source": "한국경제",
-        "date": "Wed, 02 Dec 2026 21:45:40 +0900",
+        "date": "Thu, 03 Dec 2026 06:01:57 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -401,21 +401,21 @@
         "by": "rules"
       },
       {
-        "title": "코스닥社 임원이 PEF 임원에 인수정보 흘려…200억대 부당이득(종합2보)",
-        "link": "https://www.yna.co.kr/view/AKR20261202100451002",
+        "title": "자영업자 변동금리 대출 급증…금리 0.25%p에 이자 1.9조원↑",
+        "link": "https://www.yna.co.kr/view/AKR20261202168400002",
         "source": "연합뉴스",
-        "date": "Wed, 2 Dec 2026 20:12:09 +0900",
-        "act": "watch",
-        "lasting": "structural",
+        "date": "Thu, 3 Dec 2026 05:55:01 +0900",
+        "act": "none",
+        "lasting": "temporary",
         "scope": "market",
-        "why": "제목에 규제·판결·인수처럼 구조를 바꿀 수 있는 낱말이 있습니다. 보유 종목과 관련 있는지만 확인하세요.",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
       {
-        "title": "반도체발 AI 네트워크주 충격…아스테라랩스 10% 급락 [월가 업&다운]",
-        "link": "https://www.hankyung.com/article/202612025763i",
+        "title": "'주가 누르기 방지법' 국회 통과…PBR 0.8배 미만 상장사 겨냥",
+        "link": "https://www.hankyung.com/article/2026120257737",
         "source": "한국경제",
-        "date": "Wed, 02 Dec 2026 21:39:09 +0900",
+        "date": "Wed, 02 Dec 2026 21:45:40 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -448,14 +448,13 @@
         "by": "rules"
       },
       {
-        "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
-        "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+        "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+        "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Wed, 02 Dec 2026 20:27:00 GMT",
-        "ko": "워런 버핏이 자신이 사망했을 때 버크셔 해서웨이의 주가가 상승할 것이라고 생각한 이유",
+        "date": "Wed, 02 Dec 2026 21:53:00 GMT",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "company",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -472,14 +471,13 @@
         "by": "rules"
       },
       {
-        "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
-        "link": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+        "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+        "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Wed, 02 Dec 2026 18:44:00 GMT",
-        "ko": "샌디스크의 주가는 올해의 큰 상승세 이후에도 '저평가'될 수 있습니다.",
+        "date": "Wed, 02 Dec 2026 21:49:00 GMT",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "company",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -496,15 +494,15 @@
         "by": "rules"
       },
       {
-        "title": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-        "link": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
-        "source": "CNBC",
-        "date": "Thu, 26 Nov 2026 12:46:55 GMT",
-        "ko": "미국의 관세 인상 위협으로 인해 파트너 국가들이 무역 협정에 서명하도록 압박이 가중되고 있습니다.",
-        "act": "watch",
-        "lasting": "structural",
+        "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
+        "link": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "date": "Wed, 02 Dec 2026 21:40:00 GMT",
+        "ko": "샌디스크의 주가는 올해의 큰 상승세 이후에도 '저평가'될 수 있습니다.",
+        "act": "none",
+        "lasting": "temporary",
         "scope": null,
-        "why": "제목에 규제·판결·인수처럼 구조를 바꿀 수 있는 낱말이 있습니다. 보유 종목과 관련 있는지만 확인하세요.",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       }
     ]
@@ -2955,7 +2953,7 @@
       "2026-11-29": 1333.55,
       "2026-11-30": 1325.59,
       "2026-12-01": 1326.94,
-      "2026-12-02": 1325.46
+      "2026-12-02": 1326.26
     },
     "^GSPC": {
       "2026-11-21": 6910.39,
@@ -2997,7 +2995,7 @@
       "2026-11-29": 23.81,
       "2026-11-30": 21.96,
       "2026-12-01": 19.39,
-      "2026-12-02": 18.36
+      "2026-12-02": 18.38
     },
     "^TNX": {
       "2026-11-21": 4.912,
@@ -3256,7 +3254,7 @@
       "2026-11-29": 429.56,
       "2026-11-30": 428.75,
       "2026-12-01": 426.385,
-      "2026-12-02": 433.115
+      "2026-12-02": 433.11
     },
     "JNJ": {
       "2026-11-21": 270.47,
@@ -3270,7 +3268,7 @@
       "2026-11-29": 275.51,
       "2026-11-30": 270.96,
       "2026-12-01": 268.45,
-      "2026-12-02": 267.54
+      "2026-12-02": 267.53
     },
     "PG": {
       "2026-11-21": 169.37,
@@ -3284,7 +3282,7 @@
       "2026-11-29": 172.86,
       "2026-11-30": 172.96,
       "2026-12-01": 171.46,
-      "2026-12-02": 174.38
+      "2026-12-02": 174.32
     },
     "KO": {
       "2026-11-21": 96.99,
@@ -3298,7 +3296,7 @@
       "2026-11-29": 97.4,
       "2026-11-30": 95.94,
       "2026-12-01": 94.13,
-      "2026-12-02": 94.59
+      "2026-12-02": 94.58
     },
     "COST": {
       "2026-11-21": 1102.15,
@@ -3326,7 +3324,7 @@
       "2026-11-29": 246.49,
       "2026-11-30": 245.1,
       "2026-12-01": 242.23,
-      "2026-12-02": 244.44
+      "2026-12-02": 244.45
     },
     "LIN": {
       "2026-11-21": 502.83,
@@ -3354,7 +3352,7 @@
       "2026-11-29": 160.18,
       "2026-11-30": 161.5,
       "2026-12-01": 162.445,
-      "2026-12-02": 163.075
+      "2026-12-02": 163.06
     },
     "NVDA": {
       "2026-11-21": 125.53,
@@ -3382,12 +3380,14 @@
       "2026-11-29": 580.79,
       "2026-11-30": 574.12,
       "2026-12-01": 576.9,
-      "2026-12-02": 576.52
+      "2026-12-02": 575.96
     }
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdayPyUYTHg8sgEP3Zha\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdayQR1z9EZRPk8AY4ki\"}"
+    "translate: HTTP 429",
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chdfah1bLN6KYwGUcMZsf\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdfahV7g7UHWwJKkVzCP\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdfahtBF7ZkEyg4jUw1i\"}"
   ]
 }
