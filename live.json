@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-02T12:56:51.127Z",
+  "asOf": "2026-12-02T13:22:15.455Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -43,12 +43,12 @@
       "time": "2026-12-01T22:15:59.000Z"
     },
     "^VIX": {
-      "price": 19.31,
+      "price": 19.44,
       "prev": 19.260000228881836,
-      "chg": 0.26,
+      "chg": 0.93,
       "prevDay": "2026-12-01",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T12:41:31.000Z"
+      "time": "2026-12-02T13:07:01.000Z"
     },
     "^TNX": {
       "price": 5.054,
@@ -101,11 +101,11 @@
       "chg3m": -5.41
     },
     "^VIX": {
-      "last": 19.31,
+      "last": 19.44,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.26,
-      "chg3m": 26.21
+      "pct52": 0.266,
+      "chg3m": 27.06
     },
     "^TNX": {
       "last": 5.05,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChcwGnsvQ"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChcyD9meJ"
   },
   "stocks": {
     "kr": {
@@ -379,10 +379,10 @@
         "by": "rules"
       },
       {
-        "title": "'주가 누르기 방지법' 국회 통과…PBR 0.8배 미만 상장사 겨냥",
-        "link": "https://www.hankyung.com/article/2026120257737",
+        "title": "'서울 아파트 1채' 버크셔 주식…B주·소수점 활용하면 1000원에 산다",
+        "link": "https://www.hankyung.com/article/2026120256507",
         "source": "한국경제",
-        "date": "Wed, 02 Dec 2026 21:45:40 +0900",
+        "date": "Wed, 02 Dec 2026 18:52:13 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -412,10 +412,10 @@
         "by": "rules"
       },
       {
-        "title": "반도체발 AI 네트워크주 충격…아스테라랩스 10% 급락 [월가 업&다운]",
-        "link": "https://www.hankyung.com/article/202612025763i",
+        "title": "기부 약속한 207조 주식, 벅셔 지배구조 변수로",
+        "link": "https://www.hankyung.com/article/2026120254621",
         "source": "한국경제",
-        "date": "Wed, 02 Dec 2026 21:39:09 +0900",
+        "date": "Wed, 02 Dec 2026 18:10:48 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -451,7 +451,7 @@
         "title": "Why Warren Buffett’s death is a pivotal moment for a stock market caught between ‘gambling’ and artificial intelligence",
         "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Wed, 02 Dec 2026 12:50:00 GMT",
+        "date": "Wed, 02 Dec 2026 12:54:00 GMT",
         "ko": "'도박'과 인공지능 사이에 낀 주식시장에서 워런 버핏의 죽음이 중대한 시점이 되는 이유",
         "act": "none",
         "lasting": "temporary",
@@ -2997,7 +2997,7 @@
       "2026-11-29": 23.81,
       "2026-11-30": 21.96,
       "2026-12-01": 19.39,
-      "2026-12-02": 19.31
+      "2026-12-02": 19.44
     },
     "^TNX": {
       "2026-11-21": 4.912,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChcwGnsvQC6GPRmS63MoA\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChcwGoCWr1PXTbZQoZVNC\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChcwGoSQD6nArsC4tbcGH\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChcyD9meJJ52xrAzsTvsr\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChcyDABx2HTEPzvjW1PcJ\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChcyDAY32J95q9oVekxiS\"}"
   ]
 }
