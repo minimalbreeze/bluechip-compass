@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-02T15:06:21.343Z",
+  "asOf": "2026-12-02T15:16:47.486Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,50 +19,50 @@
       "time": "2026-12-02T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1325,
+      "price": 1325.9,
       "prev": 1323.97998046875,
-      "chg": 0.08,
+      "chg": 0.15,
       "prevDay": "2026-12-01",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T15:06:08.000Z"
+      "time": "2026-12-02T15:16:36.000Z"
     },
     "^GSPC": {
-      "price": 7419.02,
+      "price": 7404.71,
       "prev": 7404.2001953125,
-      "chg": 0.2,
+      "chg": 0.01,
       "prevDay": "2026-12-01",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T15:06:17.000Z"
+      "time": "2026-12-02T15:16:37.000Z"
     },
     "^IXIC": {
-      "price": 24705.023,
+      "price": 24656.678,
       "prev": 24800.05078125,
-      "chg": -0.38,
+      "chg": -0.58,
       "prevDay": "2026-12-01",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T15:06:13.000Z"
+      "time": "2026-12-02T15:16:34.000Z"
     },
     "^VIX": {
-      "price": 19.07,
+      "price": 19.17,
       "prev": 19.260000228881836,
-      "chg": -0.99,
+      "chg": -0.47,
       "prevDay": "2026-12-01",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T14:51:16.000Z"
+      "time": "2026-12-02T15:01:31.000Z"
     },
     "^TNX": {
-      "price": 5.078,
+      "price": 5.076,
       "prev": 5.053999900817871,
-      "chg": 0.47,
+      "chg": 0.44,
       "prevDay": "2026-12-01",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T14:51:14.000Z"
+      "time": "2026-12-02T15:01:34.000Z"
     }
   },
   "fx": {
     "low52": 1321.76,
     "high52": 1554.48,
-    "pct": 0.014
+    "pct": 0.018
   },
   "hist": {
     "^KS11": {
@@ -80,39 +80,39 @@
       "chg3m": -12.29
     },
     "KRW=X": {
-      "last": 1325,
+      "last": 1325.9,
       "low52": 1321.76,
       "high52": 1554.48,
-      "pct52": 0.014,
-      "chg3m": -1.49
+      "pct52": 0.018,
+      "chg3m": -1.42
     },
     "^GSPC": {
-      "last": 7419.02,
+      "last": 7404.71,
       "low52": 6343.72,
       "high52": 7818.93,
-      "pct52": 0.729,
-      "chg3m": -4.24
+      "pct52": 0.719,
+      "chg3m": -4.43
     },
     "^IXIC": {
-      "last": 24705.02,
+      "last": 24656.68,
       "low52": 20794.64,
       "high52": 27599.79,
-      "pct52": 0.575,
-      "chg3m": -7.07
+      "pct52": 0.568,
+      "chg3m": -7.25
     },
     "^VIX": {
-      "last": 19.07,
+      "last": 19.17,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.25,
-      "chg3m": 24.64
+      "pct52": 0.254,
+      "chg3m": 25.29
     },
     "^TNX": {
       "last": 5.08,
       "low52": 3.96,
       "high52": 5.31,
-      "pct52": 0.827,
-      "chg3m": 6.64
+      "pct52": 0.826,
+      "chg3m": 6.59
     }
   },
   "regime": {
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chd79ZSWA"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chd7widgo"
   },
   "stocks": {
     "kr": {
@@ -260,108 +260,108 @@
     },
     "us": {
       "MSFT": {
-        "price": 473.91,
+        "price": 474.135,
         "prev": 475.4599914550781,
-        "chg": -0.33,
+        "chg": -0.28,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T15:06:19.000Z"
+        "time": "2026-12-02T15:16:45.000Z"
       },
       "AAPL": {
-        "price": 351.06,
+        "price": 351.025,
         "prev": 351.19000244140625,
-        "chg": -0.04,
+        "chg": -0.05,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T15:06:19.000Z"
+        "time": "2026-12-02T15:16:45.000Z"
       },
       "GOOGL": {
-        "price": 294.08,
+        "price": 292.32,
         "prev": 299.9800109863281,
-        "chg": -1.97,
+        "chg": -2.55,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T15:06:19.000Z"
+        "time": "2026-12-02T15:16:45.000Z"
       },
       "BRK.B": {
-        "price": 569.89,
+        "price": 571.71,
         "prev": 573.719970703125,
-        "chg": -0.67,
+        "chg": -0.35,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T15:06:19.000Z"
+        "time": "2026-12-02T15:16:44.000Z"
       },
       "V": {
-        "price": 431.575,
+        "price": 432.28,
         "prev": 424.9700012207031,
-        "chg": 1.55,
+        "chg": 1.72,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T15:06:18.000Z"
+        "time": "2026-12-02T15:16:45.000Z"
       },
       "JNJ": {
-        "price": 268.24,
+        "price": 268.92,
         "prev": 265.80999755859375,
-        "chg": 0.91,
+        "chg": 1.17,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T15:06:19.000Z"
+        "time": "2026-12-02T15:16:40.000Z"
       },
       "PG": {
-        "price": 172.64,
+        "price": 172.465,
         "prev": 172.02000427246094,
-        "chg": 0.36,
+        "chg": 0.26,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T15:06:19.000Z"
+        "time": "2026-12-02T15:16:44.000Z"
       },
       "KO": {
-        "price": 94.905,
+        "price": 95.19,
         "prev": 93.9800033569336,
-        "chg": 0.98,
+        "chg": 1.29,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T15:06:19.000Z"
+        "time": "2026-12-02T15:16:44.000Z"
       },
       "COST": {
-        "price": 1084.09,
+        "price": 1083.14,
         "prev": 1077.06005859375,
-        "chg": 0.65,
+        "chg": 0.56,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T15:06:18.000Z"
+        "time": "2026-12-02T15:16:40.000Z"
       },
       "WM": {
-        "price": 244.33,
+        "price": 244.42,
         "prev": 242.16000366210938,
-        "chg": 0.9,
+        "chg": 0.93,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T15:06:11.000Z"
+        "time": "2026-12-02T15:15:12.000Z"
       },
       "LIN": {
-        "price": 521.58,
+        "price": 522.39,
         "prev": 523.75,
-        "chg": -0.41,
+        "chg": -0.26,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T15:06:17.000Z"
+        "time": "2026-12-02T15:16:30.000Z"
       },
       "XOM": {
-        "price": 164.375,
+        "price": 164.44,
         "prev": 162.11000061035156,
-        "chg": 1.4,
+        "chg": 1.44,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T15:06:16.000Z"
+        "time": "2026-12-02T15:16:45.000Z"
       },
       "NVDA": {
-        "price": 150.84,
+        "price": 150.664,
         "prev": 156.6699981689453,
-        "chg": -3.72,
+        "chg": -3.83,
         "prevDay": "2026-12-01",
         "basis": "prev-close-bar",
-        "time": "2026-12-02T15:06:20.000Z"
+        "time": "2026-12-02T15:16:45.000Z"
       }
     }
   },
@@ -448,11 +448,11 @@
         "by": "rules"
       },
       {
-        "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
-        "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
+        "title": "Berkshire Hathaway’s stock falls — why Buffett thought it would actually rise after his passing",
+        "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Wed, 02 Dec 2026 13:40:00 GMT",
-        "ko": "‘카지노가 사람들에게 매우 매력적으로 다가오고 있습니다’: 워런 버핏이 주식 시장의 중대한 시기에 사망했습니다.",
+        "date": "Wed, 02 Dec 2026 15:06:00 GMT",
+        "ko": "버크셔 해서웨이 주가 하락 — 버핏이 자신의 사후 주가가 상승할 것이라고 생각한 이유",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -472,14 +472,14 @@
         "by": "rules"
       },
       {
-        "title": "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn’t going away.",
-        "link": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
+        "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
+        "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Wed, 02 Dec 2026 13:27:00 GMT",
-        "ko": "ADP에 따르면 기업들은 11월에 76,000개의 새로운 일자리를 창출했다고 합니다. 신규 채용과 해고가 모두 적은 노동 시장의 상황은 지속될 것으로 보입니다.",
+        "date": "Wed, 02 Dec 2026 13:40:00 GMT",
+        "ko": "‘카지노가 사람들에게 매우 매력적으로 다가오고 있습니다’: 워런 버핏이 주식 시장의 중대한 시기에 사망했습니다.",
         "act": "none",
         "lasting": "temporary",
-        "scope": "market",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -496,14 +496,14 @@
         "by": "rules"
       },
       {
-        "title": "Even a government watchdog is worried about the private-equity risks to your 401(k)",
-        "link": "https://www.marketwatch.com/story/even-a-government-watchdog-is-worried-about-the-private-equity-risks-to-your-401-k-010808b1?mod=mw_rss_topstories",
+        "title": "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn’t going away.",
+        "link": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Wed, 02 Dec 2026 12:30:00 GMT",
-        "ko": "정부 감독 기관조차도 401(k)에 대한 사모펀드의 위험을 우려하고 있습니다.",
+        "date": "Wed, 02 Dec 2026 13:27:00 GMT",
+        "ko": "ADP에 따르면 기업들은 11월에 76,000개의 새로운 일자리를 창출했다고 합니다. 신규 채용과 해고가 모두 적은 노동 시장의 상황은 지속될 것으로 보입니다.",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       }
@@ -511,7 +511,6 @@
   },
   "newsBy": "rules",
   "trCache": {
-    "Why stocks are falling and the 10-year Treasury yield is back near 5% after Tuesday’s inflation report": "화요일 인플레이션 보고서 이후 주식이 하락하고 10년 국채 수익률이 5% 가까이 회복한 이유",
     "Wall Street’s only Nvidia bear says forcing out CEO Jensen Huang ‘would be a mistake for everyone’": "월스트리트의 유일한 엔비디아 곰은 CEO 젠슨 황 (Jensen Huang) 을 강제 퇴출시키는 것은 ‘모두에게 실수’ 라고 말합니다.",
     "Stocks fall as the 10-year Treasury yield reclaims 5%": "10년 국채 수익률이 5% 를 회수함에 따라 주식이 하락합니다.",
     "Even Wall Street’s lone Nvidia bear says forcing out CEO Jensen Huang ‘would be a mistake for everyone’": "월스트리트의 외로운 엔비디아 곰조차 CEO 젠슨 황을 강제로 내쫓는 것은 ‘모두에게 실수’ 라고 말합니다.",
@@ -810,7 +809,8 @@
     "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027": "끈적한 인플레이션, 엘니뇨로 인한 식량 충격, 그리고 수익률 곡선 역전: 2027년에 투자자들을 놀라게 할 수 있는 것들",
     "ADP says businesses created mild 76,000 new jobs in November. It’s still a low-hire low fire labor market.": "ADP에 따르면, 기업들은 11월에 76,000개의 새로운 일자리를 창출했다고 합니다. 여전히 신규 채용이 적고 해고도 적은 노동 시장입니다.",
     "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market": "‘카지노가 사람들에게 매우 매력적으로 다가오고 있습니다’: 워런 버핏이 주식 시장의 중대한 시기에 사망했습니다.",
-    "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn’t going away.": "ADP에 따르면 기업들은 11월에 76,000개의 새로운 일자리를 창출했다고 합니다. 신규 채용과 해고가 모두 적은 노동 시장의 상황은 지속될 것으로 보입니다."
+    "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn’t going away.": "ADP에 따르면 기업들은 11월에 76,000개의 새로운 일자리를 창출했다고 합니다. 신규 채용과 해고가 모두 적은 노동 시장의 상황은 지속될 것으로 보입니다.",
+    "Berkshire Hathaway’s stock falls — why Buffett thought it would actually rise after his passing": "버크셔 해서웨이 주가 하락 — 버핏이 자신의 사후 주가가 상승할 것이라고 생각한 이유"
   },
   "nvCache": {
     "https://www.mk.co.kr/news/economy/12175134": {
@@ -2955,7 +2955,7 @@
       "2026-11-29": 1333.55,
       "2026-11-30": 1325.59,
       "2026-12-01": 1326.94,
-      "2026-12-02": 1325
+      "2026-12-02": 1325.9
     },
     "^GSPC": {
       "2026-11-21": 6910.39,
@@ -2969,7 +2969,7 @@
       "2026-11-29": 7297.49,
       "2026-11-30": 7344.73,
       "2026-12-01": 7409.41,
-      "2026-12-02": 7419.02
+      "2026-12-02": 7404.71
     },
     "^IXIC": {
       "2026-11-21": 22617.732,
@@ -2983,7 +2983,7 @@
       "2026-11-29": 24129.5,
       "2026-11-30": 24479.207,
       "2026-12-01": 24796.455,
-      "2026-12-02": 24705.023
+      "2026-12-02": 24656.678
     },
     "^VIX": {
       "2026-11-21": 35.89,
@@ -2997,7 +2997,7 @@
       "2026-11-29": 23.81,
       "2026-11-30": 21.96,
       "2026-12-01": 19.39,
-      "2026-12-02": 19.07
+      "2026-12-02": 19.17
     },
     "^TNX": {
       "2026-11-21": 4.912,
@@ -3011,7 +3011,7 @@
       "2026-11-29": 4.936,
       "2026-11-30": 4.923,
       "2026-12-01": 5.054,
-      "2026-12-02": 5.078
+      "2026-12-02": 5.076
     },
     "105560.KS": {
       "2026-11-22": 152400,
@@ -3207,7 +3207,7 @@
       "2026-11-29": 492.85,
       "2026-11-30": 487.2,
       "2026-12-01": 476.62,
-      "2026-12-02": 473.91
+      "2026-12-02": 474.135
     },
     "AAPL": {
       "2026-11-21": 342.56,
@@ -3221,7 +3221,7 @@
       "2026-11-29": 358.54,
       "2026-11-30": 354,
       "2026-12-01": 350.735,
-      "2026-12-02": 351.06
+      "2026-12-02": 351.025
     },
     "GOOGL": {
       "2026-11-21": 265.29,
@@ -3235,7 +3235,7 @@
       "2026-11-29": 274.96,
       "2026-11-30": 295.16,
       "2026-12-01": 300.432,
-      "2026-12-02": 294.08
+      "2026-12-02": 292.32
     },
     "BRK.B": {
       "2026-08-29": 505,
@@ -3256,7 +3256,7 @@
       "2026-11-29": 429.56,
       "2026-11-30": 428.75,
       "2026-12-01": 426.385,
-      "2026-12-02": 431.575
+      "2026-12-02": 432.28
     },
     "JNJ": {
       "2026-11-21": 270.47,
@@ -3270,7 +3270,7 @@
       "2026-11-29": 275.51,
       "2026-11-30": 270.96,
       "2026-12-01": 268.45,
-      "2026-12-02": 268.24
+      "2026-12-02": 268.92
     },
     "PG": {
       "2026-11-21": 169.37,
@@ -3284,7 +3284,7 @@
       "2026-11-29": 172.86,
       "2026-11-30": 172.96,
       "2026-12-01": 171.46,
-      "2026-12-02": 172.64
+      "2026-12-02": 172.465
     },
     "KO": {
       "2026-11-21": 96.99,
@@ -3298,7 +3298,7 @@
       "2026-11-29": 97.4,
       "2026-11-30": 95.94,
       "2026-12-01": 94.13,
-      "2026-12-02": 94.905
+      "2026-12-02": 95.19
     },
     "COST": {
       "2026-11-21": 1102.15,
@@ -3312,7 +3312,7 @@
       "2026-11-29": 1097.81,
       "2026-11-30": 1079.73,
       "2026-12-01": 1072.96,
-      "2026-12-02": 1084.09
+      "2026-12-02": 1083.14
     },
     "WM": {
       "2026-11-21": 239.63,
@@ -3326,7 +3326,7 @@
       "2026-11-29": 246.49,
       "2026-11-30": 245.1,
       "2026-12-01": 242.23,
-      "2026-12-02": 244.33
+      "2026-12-02": 244.42
     },
     "LIN": {
       "2026-11-21": 502.83,
@@ -3340,7 +3340,7 @@
       "2026-11-29": 532.61,
       "2026-11-30": 530.34,
       "2026-12-01": 523.15,
-      "2026-12-02": 521.58
+      "2026-12-02": 522.39
     },
     "XOM": {
       "2026-11-21": 159.99,
@@ -3354,7 +3354,7 @@
       "2026-11-29": 160.18,
       "2026-11-30": 161.5,
       "2026-12-01": 162.445,
-      "2026-12-02": 164.375
+      "2026-12-02": 164.44
     },
     "NVDA": {
       "2026-11-21": 125.53,
@@ -3368,7 +3368,7 @@
       "2026-11-29": 150.49,
       "2026-11-30": 152.55,
       "2026-12-01": 156.425,
-      "2026-12-02": 150.84
+      "2026-12-02": 150.664
     },
     "BRK-B": {
       "2026-11-21": 570,
@@ -3382,13 +3382,13 @@
       "2026-11-29": 580.79,
       "2026-11-30": 574.12,
       "2026-12-01": 576.9,
-      "2026-12-02": 569.89
+      "2026-12-02": 571.71
     }
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chd79ZSWAzQyKB7FGHhUh\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chd79ZtnjKYyY1BWDUFwc\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chd79aNowZ7XLcZdYc7v6\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chd7widgo4BdgLy1bwx22\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chd7wj3V1d7nFxwv8z1Jh\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chd7wjQpiqrqxYxNYoAcR\"}"
   ]
 }
