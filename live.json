@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-02T21:00:49.071Z",
+  "asOf": "2026-12-02T21:11:14.351Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,20 +19,20 @@
       "time": "2026-12-02T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1326.02,
+      "price": 1325.46,
       "prev": 1323.97998046875,
-      "chg": 0.15,
+      "chg": 0.11,
       "prevDay": "2026-12-01",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T21:00:39.000Z"
+      "time": "2026-12-02T21:11:05.000Z"
     },
     "^GSPC": {
-      "price": 7401.46,
+      "price": 7401.26,
       "prev": 7404.2001953125,
       "chg": -0.04,
       "prevDay": "2026-12-01",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T21:00:43.000Z"
+      "time": "2026-12-02T21:11:06.000Z"
     },
     "^IXIC": {
       "price": 24689.012,
@@ -40,15 +40,15 @@
       "chg": -0.45,
       "prevDay": "2026-12-01",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T21:00:43.000Z"
+      "time": "2026-12-02T21:11:06.000Z"
     },
     "^VIX": {
-      "price": 18.21,
+      "price": 18.36,
       "prev": 19.260000228881836,
-      "chg": -5.45,
+      "chg": -4.67,
       "prevDay": "2026-12-01",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T20:45:31.000Z"
+      "time": "2026-12-02T20:56:01.000Z"
     },
     "^TNX": {
       "price": 5.076,
@@ -62,7 +62,7 @@
   "fx": {
     "low52": 1321.76,
     "high52": 1554.48,
-    "pct": 0.018
+    "pct": 0.016
   },
   "hist": {
     "^KS11": {
@@ -80,14 +80,14 @@
       "chg3m": -12.29
     },
     "KRW=X": {
-      "last": 1326.02,
+      "last": 1325.46,
       "low52": 1321.76,
       "high52": 1554.48,
-      "pct52": 0.018,
-      "chg3m": -1.42
+      "pct52": 0.016,
+      "chg3m": -1.46
     },
     "^GSPC": {
-      "last": 7401.46,
+      "last": 7401.26,
       "low52": 6343.72,
       "high52": 7818.93,
       "pct52": 0.717,
@@ -101,11 +101,11 @@
       "chg3m": -7.13
     },
     "^VIX": {
-      "last": 18.21,
+      "last": 18.36,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.211,
-      "chg3m": 19.02
+      "pct52": 0.218,
+      "chg3m": 20
     },
     "^TNX": {
       "last": 5.08,
@@ -2955,7 +2955,7 @@
       "2026-11-29": 1333.55,
       "2026-11-30": 1325.59,
       "2026-12-01": 1326.94,
-      "2026-12-02": 1326.02
+      "2026-12-02": 1325.46
     },
     "^GSPC": {
       "2026-11-21": 6910.39,
@@ -2969,7 +2969,7 @@
       "2026-11-29": 7297.49,
       "2026-11-30": 7344.73,
       "2026-12-01": 7409.41,
-      "2026-12-02": 7401.46
+      "2026-12-02": 7401.26
     },
     "^IXIC": {
       "2026-11-21": 22617.732,
@@ -2997,7 +2997,7 @@
       "2026-11-29": 23.81,
       "2026-11-30": 21.96,
       "2026-12-01": 19.39,
-      "2026-12-02": 18.21
+      "2026-12-02": 18.36
     },
     "^TNX": {
       "2026-11-21": 4.912,
@@ -3387,7 +3387,7 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdaBJZ1mHxtUBjf1myXy\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdaBK42DGkQ9NRTbHhjv\"}"
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdayPyUYTHg8sgEP3Zha\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdayQR1z9EZRPk8AY4ki\"}"
   ]
 }
