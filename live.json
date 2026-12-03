@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03T07:47:48.300Z",
+  "asOf": "2026-12-03T08:48:13.064Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-03T06:32:40.000Z"
     },
     "KRW=X": {
-      "price": 1322.18,
+      "price": 1321.17,
       "prev": 1327.47998046875,
-      "chg": -0.4,
+      "chg": -0.48,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T07:47:41.000Z"
+      "time": "2026-12-03T08:48:01.000Z"
     },
     "^GSPC": {
       "price": 7401.26,
@@ -32,7 +32,7 @@
       "chg": 0,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T21:29:45.000Z"
+      "time": "2026-12-02T21:00:00.000Z"
     },
     "^IXIC": {
       "price": 24689.012,
@@ -43,12 +43,12 @@
       "time": "2026-12-02T22:15:59.000Z"
     },
     "^VIX": {
-      "price": 18.38,
+      "price": 18.8,
       "prev": 18.3799991607666,
-      "chg": 0,
+      "chg": 2.29,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T21:15:01.000Z"
+      "time": "2026-12-03T08:33:01.000Z"
     },
     "^TNX": {
       "price": 5.076,
@@ -60,9 +60,9 @@
     }
   },
   "fx": {
-    "low52": 1321.76,
+    "low52": 1321.28,
     "high52": 1554.48,
-    "pct": 0.002
+    "pct": 0
   },
   "hist": {
     "^KS11": {
@@ -80,11 +80,11 @@
       "chg3m": -5.95
     },
     "KRW=X": {
-      "last": 1322.18,
-      "low52": 1321.76,
+      "last": 1321.28,
+      "low52": 1321.28,
       "high52": 1554.48,
-      "pct52": 0.002,
-      "chg3m": -1.59
+      "pct52": 0,
+      "chg3m": -1.66
     },
     "^GSPC": {
       "last": 7401.26,
@@ -101,11 +101,11 @@
       "chg3m": -7.13
     },
     "^VIX": {
-      "last": 18.38,
+      "last": 18.8,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.219,
-      "chg3m": 20.13
+      "pct52": 0.238,
+      "chg3m": 19.59
     },
     "^TNX": {
       "last": 5.08,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheRWq6mk"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheW82gjP"
   },
   "stocks": {
     "kr": {
@@ -368,43 +368,10 @@
   "news": {
     "kr": [
       {
-        "title": "국고채 금리 일제히 상승…3년물 연 3.766%",
-        "link": "https://www.yna.co.kr/view/AKR20261203165000008",
+        "title": "하나증권, 각자대표 체제로 전환…정영균·박재현 내정",
+        "link": "https://www.yna.co.kr/view/AKR20261203170100002",
         "source": "연합뉴스",
-        "date": "Thu, 3 Dec 2026 16:40:34 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "[마감시황] 코스피, 한달만에 5500…20만전자·130만닉스 복귀",
-        "link": "https://www.hankyung.com/article/202612037810i",
-        "source": "한국경제",
-        "date": "Thu, 03 Dec 2026 16:02:14 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "‘20만 전자’ 고지 일단 탈환…코스피, 3%대 급등해 5500선 회복",
-        "link": "https://www.mk.co.kr/news/stock/12225292",
-        "source": "매일경제",
-        "date": "Thu, 03 Dec 2026 16:29:06 +09:00",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "[속보] 정상혁 신한은행장, 신한투자증권 미래사업총괄대표로 이동",
-        "link": "https://www.yna.co.kr/view/AKR20261203159900002",
-        "source": "연합뉴스",
-        "date": "Thu, 3 Dec 2026 16:28:33 +0900",
+        "date": "Thu, 3 Dec 2026 16:58:19 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -412,10 +379,32 @@
         "by": "rules"
       },
       {
-        "title": "코스피, 3% 급등해 5500선 돌파…'20만 전자·130만 닉스'",
-        "link": "https://www.hankyung.com/article/2026120377436",
+        "title": "부동산서 증시로…가계 금융자산 비중 9년 만에 최대",
+        "link": "https://www.hankyung.com/article/2026120382181",
         "source": "한국경제",
-        "date": "Thu, 03 Dec 2026 15:40:33 +0900",
+        "date": "Thu, 03 Dec 2026 17:35:11 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "하나증권 각자대표 체제로 … 관리 정영균·WM 박재현",
+        "link": "https://www.mk.co.kr/news/stock/12225420",
+        "source": "매일경제",
+        "date": "Thu, 03 Dec 2026 17:34:04 +09:00",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "국고채 금리 일제히 상승…증시 반등·외인 선물 매도(종합)",
+        "link": "https://www.yna.co.kr/view/AKR20261203165051008",
+        "source": "연합뉴스",
+        "date": "Thu, 3 Dec 2026 16:50:51 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -423,13 +412,24 @@
         "by": "rules"
       },
       {
-        "title": "“10년간 오른 종목을 찾아라” ... 주가는 실적의 함수",
-        "link": "https://www.mk.co.kr/news/stock/12225271",
-        "source": "매일경제",
-        "date": "Thu, 03 Dec 2026 16:09:38 +09:00",
+        "title": "반도체 업종 조정장 멀지 않았다? [한경 프리미엄9 TODAY]",
+        "link": "https://www.hankyung.com/article/2026120381751",
+        "source": "한국경제",
+        "date": "Thu, 03 Dec 2026 17:31:46 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": "company",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "반등장에도 팔아치운 개미, 반도체 대거 사들인 외국인",
+        "link": "https://www.mk.co.kr/news/stock/12225416",
+        "source": "매일경제",
+        "date": "Thu, 03 Dec 2026 17:34:02 +09:00",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       }
@@ -2955,7 +2955,7 @@
       "2026-11-30": 1325.59,
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
-      "2026-12-03": 1322.18
+      "2026-12-03": 1321.17
     },
     "^GSPC": {
       "2026-11-22": 6910.39,
@@ -2997,7 +2997,7 @@
       "2026-11-30": 21.96,
       "2026-12-01": 19.39,
       "2026-12-02": 18.38,
-      "2026-12-03": 18.38
+      "2026-12-03": 18.8
     },
     "^TNX": {
       "2026-11-22": 4.912,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheRWq6mkCD2rsrkvxKRX\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheRWqYKVeqddMtdgcJyg\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheRWquPcC3Rv4rnvEuvD\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheW82gjPPESjWi5JdyDE\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheW835o75fwLPkK7TgQK\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheW83NeyesWFbq1bLQqq\"}"
   ]
 }
