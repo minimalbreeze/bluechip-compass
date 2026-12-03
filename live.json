@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03T21:11:04.425Z",
+  "asOf": "2026-12-03T22:11:31.437Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-03T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1317.92,
+      "price": 1319.28,
       "prev": 1327.47998046875,
-      "chg": -0.72,
+      "chg": -0.62,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T21:10:58.000Z"
+      "time": "2026-12-03T22:09:06.000Z"
     },
     "^GSPC": {
       "price": 7405.98,
@@ -32,7 +32,7 @@
       "chg": 0.06,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T21:10:59.000Z"
+      "time": "2026-12-03T21:39:21.000Z"
     },
     "^IXIC": {
       "price": 24773.02,
@@ -40,15 +40,15 @@
       "chg": 0.34,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T21:10:58.000Z"
+      "time": "2026-12-03T22:11:18.000Z"
     },
     "^VIX": {
-      "price": 18.47,
+      "price": 18.46,
       "prev": 18.3799991607666,
-      "chg": 0.49,
+      "chg": 0.44,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T20:55:46.000Z"
+      "time": "2026-12-03T21:15:01.000Z"
     },
     "^TNX": {
       "price": 5.0759997,
@@ -60,7 +60,7 @@
     }
   },
   "fx": {
-    "low52": 1317.92,
+    "low52": 1319.28,
     "high52": 1554.48,
     "pct": 0
   },
@@ -80,11 +80,11 @@
       "chg3m": -10.84
     },
     "KRW=X": {
-      "last": 1317.92,
-      "low52": 1317.92,
+      "last": 1319.28,
+      "low52": 1319.28,
       "high52": 1554.48,
       "pct52": 0,
-      "chg3m": -1.91
+      "chg3m": -1.81
     },
     "^GSPC": {
       "last": 7405.98,
@@ -101,11 +101,11 @@
       "chg3m": -6.54
     },
     "^VIX": {
-      "last": 18.47,
+      "last": 18.46,
       "low52": 13.47,
       "high52": 35.89,
       "pct52": 0.223,
-      "chg3m": 17.49
+      "chg3m": 17.43
     },
     "^TNX": {
       "last": 5.08,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chf4vk6sJ"
+    "staleWhy": "401 invalid x-api-key (request_id: req_011ChfZNwCLtNKFd7ARNWGWb, path: /v1/messages, type: authentication_error)"
   },
   "stocks": {
     "kr": {
@@ -158,7 +158,7 @@
         "prev": 150500,
         "chg": 0,
         "prevDay": "2026-12-03",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-03T06:30:08.000Z"
       },
       "207940": {
@@ -166,7 +166,7 @@
         "prev": 1308000,
         "chg": 0,
         "prevDay": "2026-12-03",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-03T06:30:11.000Z"
       },
       "005930": {
@@ -174,7 +174,7 @@
         "prev": 201000,
         "chg": 0,
         "prevDay": "2026-12-03",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-03T06:30:14.000Z"
       },
       "000660": {
@@ -182,7 +182,7 @@
         "prev": 1337000,
         "chg": 0,
         "prevDay": "2026-12-03",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-03T06:30:16.000Z"
       },
       "005380": {
@@ -190,7 +190,7 @@
         "prev": 280000,
         "chg": 0,
         "prevDay": "2026-12-03",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-03T06:30:16.000Z"
       },
       "055550": {
@@ -198,7 +198,7 @@
         "prev": 87900,
         "chg": 0,
         "prevDay": "2026-12-03",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-03T06:30:07.000Z"
       },
       "000810": {
@@ -206,7 +206,7 @@
         "prev": 566000,
         "chg": 0,
         "prevDay": "2026-12-03",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-03T06:30:14.000Z"
       },
       "033780": {
@@ -214,7 +214,7 @@
         "prev": 168800,
         "chg": 0,
         "prevDay": "2026-12-03",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-03T06:30:28.000Z"
       },
       "035420": {
@@ -222,7 +222,7 @@
         "prev": 169600,
         "chg": 0,
         "prevDay": "2026-12-03",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-03T06:30:14.000Z"
       },
       "005490": {
@@ -230,7 +230,7 @@
         "prev": 269000,
         "chg": 0,
         "prevDay": "2026-12-03",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-03T06:30:13.000Z"
       },
       "028260": {
@@ -238,7 +238,7 @@
         "prev": 303000,
         "chg": 0,
         "prevDay": "2026-12-03",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-03T06:30:29.000Z"
       },
       "012450": {
@@ -246,7 +246,7 @@
         "prev": 751000,
         "chg": 0,
         "prevDay": "2026-12-03",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-03T06:30:01.000Z"
       },
       "017670": {
@@ -254,7 +254,7 @@
         "prev": 71100,
         "chg": 0,
         "prevDay": "2026-12-03",
-        "basis": "prev-close-memo",
+        "basis": "prev-close-bar",
         "time": "2026-12-03T06:30:13.000Z"
       }
     },
@@ -284,44 +284,44 @@
         "time": "2026-12-03T21:00:01.000Z"
       },
       "BRK.B": {
-        "price": 574.63,
+        "price": 574.46,
         "prev": 575.9600219726562,
-        "chg": -0.23,
+        "chg": -0.26,
         "prevDay": "2026-12-02",
         "basis": "prev-close-bar",
-        "time": "2026-12-03T20:59:59.000Z"
+        "time": "2026-12-03T21:00:02.000Z"
       },
       "V": {
-        "price": 430.14,
+        "price": 430.33,
         "prev": 433.1099853515625,
-        "chg": -0.69,
+        "chg": -0.64,
         "prevDay": "2026-12-02",
         "basis": "prev-close-bar",
-        "time": "2026-12-03T20:59:59.000Z"
+        "time": "2026-12-03T21:00:02.000Z"
       },
       "JNJ": {
-        "price": 264.3,
+        "price": 264.38,
         "prev": 267.5299987792969,
-        "chg": -1.21,
+        "chg": -1.18,
         "prevDay": "2026-12-02",
         "basis": "prev-close-bar",
-        "time": "2026-12-03T20:59:58.000Z"
+        "time": "2026-12-03T21:00:02.000Z"
       },
       "PG": {
-        "price": 175.14,
+        "price": 175.15,
         "prev": 174.32000732421875,
-        "chg": 0.47,
+        "chg": 0.48,
         "prevDay": "2026-12-02",
         "basis": "prev-close-bar",
-        "time": "2026-12-03T20:59:59.000Z"
+        "time": "2026-12-03T21:03:57.000Z"
       },
       "KO": {
-        "price": 94.83,
+        "price": 94.85,
         "prev": 94.58000183105469,
-        "chg": 0.26,
+        "chg": 0.29,
         "prevDay": "2026-12-02",
         "basis": "prev-close-bar",
-        "time": "2026-12-03T21:00:00.000Z"
+        "time": "2026-12-03T21:00:02.000Z"
       },
       "COST": {
         "price": 1095.26,
@@ -332,12 +332,12 @@
         "time": "2026-12-03T21:00:01.000Z"
       },
       "WM": {
-        "price": 242.08,
+        "price": 242.12,
         "prev": 244.4499969482422,
-        "chg": -0.97,
+        "chg": -0.95,
         "prevDay": "2026-12-02",
         "basis": "prev-close-bar",
-        "time": "2026-12-03T20:59:59.000Z"
+        "time": "2026-12-03T21:00:03.000Z"
       },
       "LIN": {
         "price": 528.14,
@@ -348,12 +348,12 @@
         "time": "2026-12-03T21:00:01.000Z"
       },
       "XOM": {
-        "price": 161.36,
+        "price": 161.37,
         "prev": 163.05999755859375,
         "chg": -1.04,
         "prevDay": "2026-12-02",
         "basis": "prev-close-bar",
-        "time": "2026-12-03T20:59:59.000Z"
+        "time": "2026-12-03T21:02:48.000Z"
       },
       "NVDA": {
         "price": 150.57,
@@ -368,21 +368,21 @@
   "news": {
     "kr": [
       {
-        "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
-        "link": "https://www.yna.co.kr/view/AKR20261203185300002",
+        "title": "트럼프 \"연준의장과 통화…'인플레 입스' 말고 금리 내려야\"",
+        "link": "https://www.yna.co.kr/view/AKR20261204009800071",
         "source": "연합뉴스",
-        "date": "Fri, 4 Dec 2026 06:00:02 +0900",
+        "date": "Fri, 4 Dec 2026 07:05:19 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
       {
-        "title": "하이닉스로 14억 날리고도…63억 벌어들인 주식 고수 비법",
-        "link": "https://www.hankyung.com/article/2026120384817",
+        "title": "AI 보안 충격에도 나스닥 소폭 상승…마이크론·AMD 급등[월가 업&다운]",
+        "link": "https://www.hankyung.com/article/202612048627i",
         "source": "한국경제",
-        "date": "Thu, 03 Dec 2026 21:14:10 +0900",
+        "date": "Fri, 04 Dec 2026 06:20:22 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -401,13 +401,24 @@
         "by": "rules"
       },
       {
-        "title": "추락하던 코스피의 대반전…증권가가 주목한 '운명의 숫자' [분석+]",
-        "link": "https://www.hankyung.com/article/2026120378416",
-        "source": "한국경제",
-        "date": "Thu, 03 Dec 2026 20:00:01 +0900",
+        "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
+        "link": "https://www.yna.co.kr/view/AKR20261203185300002",
+        "source": "연합뉴스",
+        "date": "Fri, 4 Dec 2026 06:00:02 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": "market",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "증권사 3분기 순익 2조…전분기비 60% 급감",
+        "link": "https://www.hankyung.com/article/2026120376726",
+        "source": "한국경제",
+        "date": "Fri, 04 Dec 2026 06:00:01 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -421,20 +432,57 @@
         "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
+      }
+    ],
+    "us": [
+      {
+        "title": "The big November jobs report will be released Friday. Here's what to expect",
+        "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+        "source": "CNBC",
+        "date": "Thu, 03 Dec 2026 21:28:10 GMT",
+        "ko": "11월 고용 보고서가 금요일에 발표됩니다. 다음과 같은 내용을 기대할 수 있습니다.",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
       },
       {
-        "title": "연기금·외국인 쌍끌이…한달 만에 5500 회복",
-        "link": "https://www.hankyung.com/article/2026120383011",
-        "source": "한국경제",
-        "date": "Thu, 03 Dec 2026 18:08:02 +0900",
+        "title": "Anthropic shares reach a new high as cybersecurity fears spike",
+        "link": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "date": "Thu, 03 Dec 2026 21:39:00 GMT",
+        "ko": "사이버 보안에 대한 우려가 급증하면서 Anthropic의 주가가 사상 최고치를 경신했습니다.",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
-      }
-    ],
-    "us": [
+      },
+      {
+        "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+        "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+        "source": "CNBC",
+        "date": "Thu, 03 Dec 2026 21:13:49 GMT",
+        "ko": "트럼프 대통령, 연준 회의에 앞서 워시로부터 전화 통화를 받았다고 밝혀",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+        "link": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "date": "Thu, 03 Dec 2026 21:33:00 GMT",
+        "ko": "마이크론 주식은 이제 '매수' 대상 — 골드만삭스의 반도체 부문에 대한 새로운 전망",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
       {
         "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
         "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
@@ -448,62 +496,14 @@
         "by": "rules"
       },
       {
-        "title": "How Warren Buffett’s stock-selection strategy can live forever",
-        "link": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
+        "title": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.",
+        "link": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Thu, 03 Dec 2026 20:36:00 GMT",
-        "ko": "워런 버핏의 주식 선택 전략이 영원히 지속될 수 있는 방법",
+        "date": "Thu, 03 Dec 2026 21:29:00 GMT",
+        "ko": "‘저점 매수’에 대한 믿음이 사상 최고치에 근접했습니다. 이것이 주식에 대한 경고 신호인 이유.",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-        "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-        "source": "CNBC",
-        "date": "Mon, 30 Nov 2026 11:06:32 GMT",
-        "ko": "인도 경제가 7.9% 성장하며 중앙은행의 금리 인상 여지가 생겼습니다.",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.",
-        "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "date": "Thu, 03 Dec 2026 19:57:00 GMT",
-        "ko": "빅테크 기업의 암호화 경고가 암호화폐 시장을 뒤흔들고 있습니다. 비트코인이 60,000달러로 회복되기 전에 일어나야 할 일은 다음과 같습니다.",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-        "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-        "source": "CNBC",
-        "date": "Mon, 30 Nov 2026 06:43:14 GMT",
-        "ko": "일본은행, 2027년 월간 핵심 인플레이션이 3%를 초과할 수 있다고 경고하며 금리 인상 기대감 고조",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
-        "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "date": "Thu, 03 Dec 2026 19:57:00 GMT",
-        "ko": "Nvidia의 젠슨 황(Jensen Huang)은 AI 생태계에 대한 자신의 주도권을 지키기 위해 고군분투하고 있습니다. 그리고 S&P 500이 실제로 얼마나 취약한지 알아보겠습니다.",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       }
@@ -511,9 +511,6 @@
   },
   "newsBy": "rules",
   "trCache": {
-    "Home sales plummet to lowest level since the Great Recession as buyers flee the market": "구매자들이 시장에서 이탈하면서 주택 판매가 대침체 이후 최저 수준으로 급락",
-    "My wife and I are in our 70s. Should we pay off our 2.5% mortgage or invest in a stock market driven by AI?": "아내와 저는 70대입니다. 2.5%의 주택담보대출을 상환해야 할까요, 아니면 AI가 주도하는 주식 시장에 투자해야 할까요?",
-    "The bond market now has an even bigger fear than the AI fallout": "채권 시장은 이제 AI 여파보다 더 큰 두려움을 안고 있습니다.",
     "The S&P 500 is shrugging off Nvidia’s selloff. Here’s what’s keeping the rest of the market afloat.": "S&P 500 지수는 엔비디아의 매도세를 딛고 일어서고 있습니다. 다음은 시장의 나머지 부분을 지탱하는 요소입니다.",
     "The scandal at Nvidia is exactly what’s wrong with the S&P 500": "Nvidia의 스캔들은 바로 S&P 500의 문제점입니다.",
     "Nvidia’s stock is on sale after Jensen Huang’s exit. But is the selloff just beginning?": "젠슨 황의 퇴진 이후 엔비디아 주식이 매도되고 있습니다. 하지만 매도세는 이제 시작일까요?",
@@ -810,7 +807,10 @@
     "Don’t know how to respond to recent stock market swings? Here’s what most investors do.": "최근 주식 시장의 변동에 어떻게 대응해야 할지 모르시겠나요? 대부분의 투자자들이 하는 일은 다음과 같습니다.",
     "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.": "빅테크 기업의 암호화 경고가 암호화폐 시장을 뒤흔들고 있습니다. 비트코인이 60,000달러로 회복되기 전에 일어나야 할 일은 다음과 같습니다.",
     "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.": "Nvidia의 젠슨 황(Jensen Huang)은 AI 생태계에 대한 자신의 주도권을 지키기 위해 고군분투하고 있습니다. 그리고 S&P 500이 실제로 얼마나 취약한지 알아보겠습니다.",
-    "How Warren Buffett’s stock-selection strategy can live forever": "워런 버핏의 주식 선택 전략이 영원히 지속될 수 있는 방법"
+    "How Warren Buffett’s stock-selection strategy can live forever": "워런 버핏의 주식 선택 전략이 영원히 지속될 수 있는 방법",
+    "The big November jobs report will be released Friday. Here's what to expect": "11월 고용 보고서가 금요일에 발표됩니다. 다음과 같은 내용을 기대할 수 있습니다.",
+    "Trump says he received phone call from Warsh ahead of Fed meeting": "트럼프 대통령, 연준 회의에 앞서 워시로부터 전화 통화를 받았다고 밝혀",
+    "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.": "‘저점 매수’에 대한 믿음이 사상 최고치에 근접했습니다. 이것이 주식에 대한 경고 신호인 이유."
   },
   "nvCache": {
     "https://www.mk.co.kr/news/economy/12175134": {
@@ -2955,7 +2955,7 @@
       "2026-11-30": 1325.59,
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
-      "2026-12-03": 1317.92
+      "2026-12-03": 1319.28
     },
     "^GSPC": {
       "2026-11-22": 6910.39,
@@ -2997,7 +2997,7 @@
       "2026-11-30": 21.96,
       "2026-12-01": 19.39,
       "2026-12-02": 18.38,
-      "2026-12-03": 18.47
+      "2026-12-03": 18.46
     },
     "^TNX": {
       "2026-11-22": 4.912,
@@ -3256,7 +3256,7 @@
       "2026-11-30": 428.75,
       "2026-12-01": 426.385,
       "2026-12-02": 433.11,
-      "2026-12-03": 430.14
+      "2026-12-03": 430.33
     },
     "JNJ": {
       "2026-11-22": 270.47,
@@ -3270,7 +3270,7 @@
       "2026-11-30": 270.96,
       "2026-12-01": 268.45,
       "2026-12-02": 267.53,
-      "2026-12-03": 264.3
+      "2026-12-03": 264.38
     },
     "PG": {
       "2026-11-22": 169.37,
@@ -3284,7 +3284,7 @@
       "2026-11-30": 172.96,
       "2026-12-01": 171.46,
       "2026-12-02": 174.32,
-      "2026-12-03": 175.14
+      "2026-12-03": 175.15
     },
     "KO": {
       "2026-11-22": 96.99,
@@ -3298,7 +3298,7 @@
       "2026-11-30": 95.94,
       "2026-12-01": 94.13,
       "2026-12-02": 94.58,
-      "2026-12-03": 94.83
+      "2026-12-03": 94.85
     },
     "COST": {
       "2026-11-22": 1102.15,
@@ -3326,7 +3326,7 @@
       "2026-11-30": 245.1,
       "2026-12-01": 242.23,
       "2026-12-02": 244.45,
-      "2026-12-03": 242.08
+      "2026-12-03": 242.12
     },
     "LIN": {
       "2026-11-22": 502.83,
@@ -3354,7 +3354,7 @@
       "2026-11-30": 161.5,
       "2026-12-01": 162.445,
       "2026-12-02": 163.06,
-      "2026-12-03": 161.36
+      "2026-12-03": 161.37
     },
     "NVDA": {
       "2026-11-22": 125.53,
@@ -3382,12 +3382,13 @@
       "2026-11-30": 574.12,
       "2026-12-01": 576.9,
       "2026-12-02": 575.96,
-      "2026-12-03": 574.63
+      "2026-12-03": 574.46
     }
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChfUmabB4hwsJvNSzoM7E, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChfUmb5gadmtFhRsMk926, path: /v1/messages, type: authentication_error)"
+    "regime-ai: 401 invalid x-api-key (request_id: req_011ChfZNwCLtNKFd7ARNWGWb, path: /v1/messages, type: authentication_error)",
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChfZNwmaRTKkKi9Uw5fXr, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChfZNx7AiUgCADA6NFwM7, path: /v1/messages, type: authentication_error)"
   ]
 }
