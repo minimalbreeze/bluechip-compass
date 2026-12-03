@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03T14:03:48.956Z",
+  "asOf": "2026-12-03T14:14:16.543Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-03T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1321.92,
+      "price": 1321.73,
       "prev": 1327.47998046875,
-      "chg": -0.42,
+      "chg": -0.43,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T14:03:33.000Z"
+      "time": "2026-12-03T14:14:04.000Z"
     },
     "^GSPC": {
       "price": 7401.26,
@@ -43,26 +43,26 @@
       "time": "2026-12-02T22:15:59.000Z"
     },
     "^VIX": {
-      "price": 20.59,
+      "price": 20.28,
       "prev": 18.3799991607666,
-      "chg": 12.02,
+      "chg": 10.34,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T13:48:31.000Z"
+      "time": "2026-12-03T13:59:01.000Z"
     },
     "^TNX": {
-      "price": 5.032,
+      "price": 5.042,
       "prev": 5.076000213623047,
-      "chg": -0.87,
+      "chg": -0.67,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T13:48:35.000Z"
+      "time": "2026-12-03T13:58:55.000Z"
     }
   },
   "fx": {
-    "low52": 1321.76,
+    "low52": 1321.73,
     "high52": 1554.48,
-    "pct": 0.001
+    "pct": 0
   },
   "hist": {
     "^KS11": {
@@ -80,11 +80,11 @@
       "chg3m": -5.95
     },
     "KRW=X": {
-      "last": 1321.92,
-      "low52": 1321.76,
+      "last": 1321.73,
+      "low52": 1321.73,
       "high52": 1554.48,
-      "pct52": 0.001,
-      "chg3m": -1.61
+      "pct52": 0,
+      "chg3m": -1.63
     },
     "^GSPC": {
       "last": 7401.26,
@@ -101,18 +101,18 @@
       "chg3m": -7.13
     },
     "^VIX": {
-      "last": 20.59,
+      "last": 20.28,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.318,
-      "chg3m": 30.98
+      "pct52": 0.304,
+      "chg3m": 29.01
     },
     "^TNX": {
-      "last": 5.03,
+      "last": 5.04,
       "low52": 3.96,
       "high52": 5.31,
-      "pct52": 0.793,
-      "chg3m": 5.18
+      "pct52": 0.801,
+      "chg3m": 5.39
     }
   },
   "regime": {
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChevBsjdS"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chevz8tye"
   },
   "stocks": {
     "kr": {
@@ -448,14 +448,14 @@
         "by": "rules"
       },
       {
-        "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
-        "link": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
+        "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+        "link": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Thu, 03 Dec 2026 13:53:00 GMT",
-        "ko": "미 연준이 금리 인상에 나설 준비를 마쳤습니다. 11월 고용 보고서가 예상치 못한 결과를 가져올 수 있을까요?",
+        "date": "Thu, 03 Dec 2026 14:07:00 GMT",
+        "ko": "마이크론 주식은 이제 '매수' 대상 — 골드만삭스의 반도체 부문에 대한 새로운 전망",
         "act": "none",
         "lasting": "temporary",
-        "scope": "market",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -472,11 +472,11 @@
         "by": "rules"
       },
       {
-        "title": "Stocks try to shrug off November’s AI scare — but bonds are still stressed out",
-        "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+        "title": "This is the most common move investors make when the stock markets swing",
+        "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Thu, 03 Dec 2026 13:04:00 GMT",
-        "ko": "주식 시장은 11월의 AI 공포를 떨쳐내려 하지만, 채권 시장은 여전히 긴장 상태입니다.",
+        "date": "Thu, 03 Dec 2026 14:01:00 GMT",
+        "ko": "이는 주식 시장이 변동할 때 투자자들이 가장 일반적으로 취하는 조치입니다.",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -496,11 +496,11 @@
         "by": "rules"
       },
       {
-        "title": "Will home prices and mortgage rates fall in 2027? This is your new real-estate playbook.",
-        "link": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
+        "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+        "link": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Thu, 03 Dec 2026 13:01:00 GMT",
-        "ko": "2027년에 주택 가격과 모기지 금리가 하락할까요? 이것이 바로 여러분의 새로운 부동산 전략서입니다.",
+        "date": "Thu, 03 Dec 2026 13:53:00 GMT",
+        "ko": "미 연준이 금리 인상에 나설 준비를 마쳤습니다. 11월 고용 보고서가 예상치 못한 결과를 가져올 수 있을까요?",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -511,8 +511,6 @@
   },
   "newsBy": "rules",
   "trCache": {
-    "Bloom Energy’s stock is rallying as data-center jitters subside": "데이터 센터 관련 우려가 완화되면서 Bloom Energy의 주가가 상승하고 있습니다.",
-    "Sandisk’s stock is soaring, and these three trends could send it even higher": "샌디스크의 주가가 급등하고 있으며, 이 세 가지 추세로 인해 주가가 더욱 상승할 수 있습니다.",
     "Opening trading-card packs has become a $2 billion market. New apps are trying to cash in.": "트레이딩 카드 팩 개봉은 20억 달러 규모의 시장으로 성장했습니다. 새로운 앱들이 이 시장에서 수익을 올리려고 합니다.",
     "Falling oil prices are no longer enough to bring down borrowing costs in the world’s most important bond market": "하락하는 유가만으로는 더 이상 세계에서 가장 중요한 채권 시장의 차입 비용을 낮추기에 충분하지 않습니다.",
     "Sandisk’s stock just staged a big gain. Here’s how it could march even higher.": "샌디스크 주가가 막대한 상승세를 보였습니다. 주가가 더욱 상승할 수 있는 이유를 알아보겠습니다.",
@@ -810,7 +808,9 @@
     "Stocks try to shrug off November’s AI scare — but bonds are still stressed out": "주식 시장은 11월의 AI 공포를 떨쳐내려 하지만, 채권 시장은 여전히 긴장 상태입니다.",
     "Will home prices and mortgage rates fall in 2027? This is your new real-estate playbook.": "2027년에 주택 가격과 모기지 금리가 하락할까요? 이것이 바로 여러분의 새로운 부동산 전략서입니다.",
     "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers": "빅테크 기업들이 암호화 위험을 경고한 후 사이버 보안주 급등, 비트코인 급락",
-    "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?": "미 연준이 금리 인상에 나설 준비를 마쳤습니다. 11월 고용 보고서가 예상치 못한 결과를 가져올 수 있을까요?"
+    "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?": "미 연준이 금리 인상에 나설 준비를 마쳤습니다. 11월 고용 보고서가 예상치 못한 결과를 가져올 수 있을까요?",
+    "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector": "마이크론 주식은 이제 '매수' 대상 — 골드만삭스의 반도체 부문에 대한 새로운 전망",
+    "This is the most common move investors make when the stock markets swing": "이는 주식 시장이 변동할 때 투자자들이 가장 일반적으로 취하는 조치입니다."
   },
   "nvCache": {
     "https://www.mk.co.kr/news/economy/12175134": {
@@ -2955,7 +2955,7 @@
       "2026-11-30": 1325.59,
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
-      "2026-12-03": 1321.92
+      "2026-12-03": 1321.73
     },
     "^GSPC": {
       "2026-11-22": 6910.39,
@@ -2997,7 +2997,7 @@
       "2026-11-30": 21.96,
       "2026-12-01": 19.39,
       "2026-12-02": 18.38,
-      "2026-12-03": 20.59
+      "2026-12-03": 20.28
     },
     "^TNX": {
       "2026-11-22": 4.912,
@@ -3011,7 +3011,7 @@
       "2026-11-30": 4.923,
       "2026-12-01": 5.054,
       "2026-12-02": 5.076,
-      "2026-12-03": 5.032
+      "2026-12-03": 5.042
     },
     "105560.KS": {
       "2026-11-22": 152400,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChevBsjdSzsJqmTGrn16f\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChevBt9gQrpub9GSzTD96\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChevBtTHrZXHFjKVC6xm4\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chevz8tyeR8fGefeH32gr\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chevz9J2gkkzbzmkfCTvQ\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chevz9d8hgWZZ3yhZmAxL\"}"
   ]
 }
