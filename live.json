@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03T11:49:25.103Z",
+  "asOf": "2026-12-03T12:26:05.832Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-03T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1322.78,
+      "price": 1322.19,
       "prev": 1327.47998046875,
-      "chg": -0.35,
+      "chg": -0.4,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T11:49:12.000Z"
+      "time": "2026-12-03T12:25:53.000Z"
     },
     "^GSPC": {
       "price": 7401.26,
@@ -43,12 +43,12 @@
       "time": "2026-12-02T22:15:59.000Z"
     },
     "^VIX": {
-      "price": 20.8,
+      "price": 21.37,
       "prev": 18.3799991607666,
-      "chg": 13.17,
+      "chg": 16.27,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T11:34:16.000Z"
+      "time": "2026-12-03T12:10:46.000Z"
     },
     "^TNX": {
       "price": 5.076,
@@ -62,7 +62,7 @@
   "fx": {
     "low52": 1321.76,
     "high52": 1554.48,
-    "pct": 0.004
+    "pct": 0.002
   },
   "hist": {
     "^KS11": {
@@ -80,11 +80,11 @@
       "chg3m": -5.95
     },
     "KRW=X": {
-      "last": 1322.78,
+      "last": 1322.19,
       "low52": 1321.76,
       "high52": 1554.48,
-      "pct52": 0.004,
-      "chg3m": -1.55
+      "pct52": 0.002,
+      "chg3m": -1.59
     },
     "^GSPC": {
       "last": 7401.26,
@@ -101,11 +101,11 @@
       "chg3m": -7.13
     },
     "^VIX": {
-      "last": 20.8,
+      "last": 21.37,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.327,
-      "chg3m": 32.32
+      "pct52": 0.352,
+      "chg3m": 35.94
     },
     "^TNX": {
       "last": 5.08,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChejwT4FZ"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChenjgAK4"
   },
   "stocks": {
     "kr": {
@@ -368,13 +368,13 @@
   "news": {
     "kr": [
       {
-        "title": "연기금·외국인 쌍끌이…한달 만에 5500 회복",
-        "link": "https://www.hankyung.com/article/2026120383011",
+        "title": "코스피 17% 뛰자 개미들 '두근'…증권가가 주목한 숫자 [분석+]",
+        "link": "https://www.hankyung.com/article/2026120378416",
         "source": "한국경제",
-        "date": "Thu, 03 Dec 2026 18:08:02 +0900",
+        "date": "Thu, 03 Dec 2026 20:00:01 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -390,10 +390,10 @@
         "by": "rules"
       },
       {
-        "title": "JP모간 \"AI, 주식·채권 기대수익 높일 것\"",
-        "link": "https://www.hankyung.com/article/2026120383051",
+        "title": "연기금·외국인 쌍끌이…한달 만에 5500 회복",
+        "link": "https://www.hankyung.com/article/2026120383011",
         "source": "한국경제",
-        "date": "Thu, 03 Dec 2026 18:05:42 +0900",
+        "date": "Thu, 03 Dec 2026 18:08:02 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -412,13 +412,13 @@
         "by": "rules"
       },
       {
-        "title": "하나투어 한달새 13% 쑥…\"한한령 완화로 실적개선\"",
-        "link": "https://www.hankyung.com/article/2026120383031",
+        "title": "JP모간 \"AI, 주식·채권 기대수익 높일 것\"",
+        "link": "https://www.hankyung.com/article/2026120383051",
         "source": "한국경제",
-        "date": "Thu, 03 Dec 2026 18:02:44 +0900",
+        "date": "Thu, 03 Dec 2026 18:05:42 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": "company",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -448,14 +448,14 @@
         "by": "rules"
       },
       {
-        "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-        "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+        "title": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
+        "link": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Thu, 03 Dec 2026 11:16:00 GMT",
-        "ko": "Snowflake의 주가가 급등했습니다. 이는 매출 전망치가 예상치를 크게 상회했기 때문입니다.",
+        "date": "Thu, 03 Dec 2026 12:11:00 GMT",
+        "ko": "시티그룹은 S&P 500 지수가 내년에 8,300포인트에 도달하기까지 우여곡절이 있을 것이며, 경기민감주가 선두를 차지할 준비가 되어 있다고 말합니다.",
         "act": "none",
         "lasting": "temporary",
-        "scope": "company",
+        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -472,14 +472,14 @@
         "by": "rules"
       },
       {
-        "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
-        "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+        "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+        "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Thu, 03 Dec 2026 10:48:00 GMT",
-        "ko": "빅테크 기업들이 암호화 위험을 경고한 후 사이버 보안주 급등, 비트코인 급락",
+        "date": "Thu, 03 Dec 2026 11:16:00 GMT",
+        "ko": "Snowflake의 주가가 급등했습니다. 이는 매출 전망치가 예상치를 크게 상회했기 때문입니다.",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "company",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -496,14 +496,14 @@
         "by": "rules"
       },
       {
-        "title": "Why Salesforce’s stock is falling hard in the wake of earnings",
-        "link": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
+        "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns of encryption dangers",
+        "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Thu, 03 Dec 2026 10:38:00 GMT",
-        "ko": "Salesforce의 주가가 실적 발표 후 급락하는 이유",
+        "date": "Thu, 03 Dec 2026 10:48:00 GMT",
+        "ko": "빅테크 기업들이 암호화 위험을 경고한 후 사이버 보안주 급등, 비트코인 급락",
         "act": "none",
         "lasting": "temporary",
-        "scope": "company",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       }
@@ -511,8 +511,6 @@
   },
   "newsBy": "rules",
   "trCache": {
-    "Why Goldman Sachs is now changing its Federal Reserve interest-rate forecast": "골드만삭스가 연방준비제도이율 전망치를 변경하는 이유",
-    "Market angst is driving investors into low-volatility stocks as AI trade stumbles": "AI 거래가 비틀거리면서 시장의 불안이 투자자들을 저변동성 주식으로 몰고 가고 있습니다.",
     "22 stocks of companies with tremendous sales growth": "엄청난 매출 성장을 이룬 22개의 회사 주식",
     "Micron and other AI stocks surge as CoreWeave calms Wall Street’s worst fears": "CoreWeave가 월스트리트의 최악의 공포를 진정시키면서 마이크론 및 기타 AI 주식이 급등",
     "Anthropic’s IPO roadshow kicks off — and the big money is already lining up": "앤트로픽의 IPO 로드쇼가 시작되었습니다. 이미 큰돈이 몰리고 있습니다.",
@@ -810,7 +808,9 @@
     "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss": "Snowflake의 주가가 급등했습니다. 이는 매출 전망치가 예상치를 크게 상회했기 때문입니다.",
     "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth": "Salesforce의 주가가 하락하면서 AI 성장에 대한 월스트리트의 우려가 커지고 있습니다.",
     "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger": "빅테크 기업들이 암호화 위험을 경고한 후 사이버 보안주 급등, 비트코인 급락",
-    "Why Salesforce’s stock is falling hard in the wake of earnings": "Salesforce의 주가가 실적 발표 후 급락하는 이유"
+    "Why Salesforce’s stock is falling hard in the wake of earnings": "Salesforce의 주가가 실적 발표 후 급락하는 이유",
+    "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup": "시티그룹은 S&P 500 지수가 내년에 8,300포인트에 도달하기까지 우여곡절이 있을 것이며, 경기민감주가 선두를 차지할 준비가 되어 있다고 말합니다.",
+    "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns of encryption dangers": "빅테크 기업들이 암호화 위험을 경고한 후 사이버 보안주 급등, 비트코인 급락"
   },
   "nvCache": {
     "https://www.mk.co.kr/news/economy/12175134": {
@@ -2955,7 +2955,7 @@
       "2026-11-30": 1325.59,
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
-      "2026-12-03": 1322.78
+      "2026-12-03": 1322.19
     },
     "^GSPC": {
       "2026-11-22": 6910.39,
@@ -2997,7 +2997,7 @@
       "2026-11-30": 21.96,
       "2026-12-01": 19.39,
       "2026-12-02": 18.38,
-      "2026-12-03": 20.8
+      "2026-12-03": 21.37
     },
     "^TNX": {
       "2026-11-22": 4.912,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChejwT4FZURph79F4x6vM\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChejwTbWYMxZpDWXenKCg\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChejwTyaGeoNG9hnXogpq\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChenjgAK4WCJsCggSych6\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChenjgfpagrLyGFfc1F21\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChenjgzvVta5DNDEs2BJt\"}"
   ]
 }
