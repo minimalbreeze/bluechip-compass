@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03T08:48:13.064Z",
+  "asOf": "2026-12-03T09:48:37.869Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-03T06:32:40.000Z"
     },
     "KRW=X": {
-      "price": 1321.17,
+      "price": 1321.63,
       "prev": 1327.47998046875,
-      "chg": -0.48,
+      "chg": -0.44,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T08:48:01.000Z"
+      "time": "2026-12-03T09:48:20.000Z"
     },
     "^GSPC": {
       "price": 7401.26,
@@ -32,7 +32,7 @@
       "chg": 0,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T21:00:00.000Z"
+      "time": "2026-12-02T21:29:45.000Z"
     },
     "^IXIC": {
       "price": 24689.012,
@@ -43,12 +43,12 @@
       "time": "2026-12-02T22:15:59.000Z"
     },
     "^VIX": {
-      "price": 18.8,
+      "price": 19.16,
       "prev": 18.3799991607666,
-      "chg": 2.29,
+      "chg": 4.24,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T08:33:01.000Z"
+      "time": "2026-12-03T09:33:16.000Z"
     },
     "^TNX": {
       "price": 5.076,
@@ -60,7 +60,7 @@
     }
   },
   "fx": {
-    "low52": 1321.28,
+    "low52": 1321.63,
     "high52": 1554.48,
     "pct": 0
   },
@@ -80,11 +80,11 @@
       "chg3m": -5.95
     },
     "KRW=X": {
-      "last": 1321.28,
-      "low52": 1321.28,
+      "last": 1321.63,
+      "low52": 1321.63,
       "high52": 1554.48,
       "pct52": 0,
-      "chg3m": -1.66
+      "chg3m": -1.63
     },
     "^GSPC": {
       "last": 7401.26,
@@ -101,11 +101,11 @@
       "chg3m": -7.13
     },
     "^VIX": {
-      "last": 18.8,
+      "last": 19.16,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.238,
-      "chg3m": 19.59
+      "pct52": 0.254,
+      "chg3m": 21.88
     },
     "^TNX": {
       "last": 5.08,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheW82gjP"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheajE3nc"
   },
   "stocks": {
     "kr": {
@@ -368,17 +368,6 @@
   "news": {
     "kr": [
       {
-        "title": "하나증권, 각자대표 체제로 전환…정영균·박재현 내정",
-        "link": "https://www.yna.co.kr/view/AKR20261203170100002",
-        "source": "연합뉴스",
-        "date": "Thu, 3 Dec 2026 16:58:19 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
         "title": "부동산서 증시로…가계 금융자산 비중 9년 만에 최대",
         "link": "https://www.hankyung.com/article/2026120382181",
         "source": "한국경제",
@@ -397,17 +386,6 @@
         "act": "none",
         "lasting": "temporary",
         "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "국고채 금리 일제히 상승…증시 반등·외인 선물 매도(종합)",
-        "link": "https://www.yna.co.kr/view/AKR20261203165051008",
-        "source": "연합뉴스",
-        "date": "Thu, 3 Dec 2026 16:50:51 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -432,6 +410,28 @@
         "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
+      },
+      {
+        "title": "정상혁 신한은행장, 증권 대표로…이선훈과 각자대표 체제",
+        "link": "https://www.hankyung.com/article/2026120379756",
+        "source": "한국경제",
+        "date": "Thu, 03 Dec 2026 16:51:38 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "ETF에 담아라 … 미국과 한국, 반도체와 채권",
+        "link": "https://www.mk.co.kr/news/stock/12225415",
+        "source": "매일경제",
+        "date": "Thu, 03 Dec 2026 17:34:01 +09:00",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
       }
     ],
     "us": [
@@ -441,6 +441,30 @@
         "source": "CNBC",
         "date": "Tue, 01 Dec 2026 11:23:18 GMT",
         "ko": "유로존 인플레이션, 3년 만에 최고치에서 하락 — 하지만 금리 인상은 여전히 임박",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
+        "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "date": "Thu, 03 Dec 2026 09:31:00 GMT",
+        "ko": "빅테크 기업들이 암호화 위험을 경고한 후 사이버 보안주 급등, 비트코인 급락",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+        "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+        "source": "CNBC",
+        "date": "Mon, 30 Nov 2026 11:06:32 GMT",
+        "ko": "인도 경제가 7.9% 성장하며 중앙은행의 금리 인상 여지가 생겼습니다.",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -460,11 +484,11 @@
         "by": "rules"
       },
       {
-        "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-        "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+        "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+        "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
         "source": "CNBC",
-        "date": "Mon, 30 Nov 2026 11:06:32 GMT",
-        "ko": "인도 경제가 7.9% 성장하며 중앙은행의 금리 인상 여지가 생겼습니다.",
+        "date": "Mon, 30 Nov 2026 06:43:14 GMT",
+        "ko": "일본은행, 2027년 월간 핵심 인플레이션이 3%를 초과할 수 있다고 경고하며 금리 인상 기대감 고조",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -482,36 +506,11 @@
         "scope": "company",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
-      },
-      {
-        "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-        "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-        "source": "CNBC",
-        "date": "Mon, 30 Nov 2026 06:43:14 GMT",
-        "ko": "일본은행, 2027년 월간 핵심 인플레이션이 3%를 초과할 수 있다고 경고하며 금리 인상 기대감 고조",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
-        "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "date": "Wed, 02 Dec 2026 23:03:00 GMT",
-        "ko": "워런 버핏이 자신이 사망했을 때 버크셔 해서웨이의 주가가 상승할 것이라고 생각한 이유",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
       }
     ]
   },
   "newsBy": "rules",
   "trCache": {
-    "Looking to buy the dip in chip stocks? Here’s how to avoid buying too soon.": "칩 스톡의 딥을 사고 싶으신가요? 너무 빨리 구매하지 않는 방법은 다음과 같습니다.",
     "CoreWeave’s stock pops as new financing playbook eases debt concerns": "새로운 자금 조달 플레이북이 부채 문제를 완화함에 따라 CoreWeave의 주가가 급등합니다.",
     "Why Goldman Sachs is now changing its Federal Reserve interest-rate forecast": "골드만삭스가 연방준비제도이율 전망치를 변경하는 이유",
     "Market angst is driving investors into low-volatility stocks as AI trade stumbles": "AI 거래가 비틀거리면서 시장의 불안이 투자자들을 저변동성 주식으로 몰고 가고 있습니다.",
@@ -810,7 +809,8 @@
     "Transportation stocks are having a banner year. These 11 stocks get high marks from analysts.": "운송주가 호황을 누리고 있습니다. 이 11개 주식은 애널리스트들로부터 높은 평가를 받고 있습니다.",
     "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally": "샌디스크의 주가는 올해의 큰 상승세 이후에도 '저평가'될 수 있습니다.",
     "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss": "Snowflake의 주가가 급등했습니다. 이는 매출 전망치가 예상치를 크게 상회했기 때문입니다.",
-    "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth": "Salesforce의 주가가 하락하면서 AI 성장에 대한 월스트리트의 우려가 커지고 있습니다."
+    "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth": "Salesforce의 주가가 하락하면서 AI 성장에 대한 월스트리트의 우려가 커지고 있습니다.",
+    "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger": "빅테크 기업들이 암호화 위험을 경고한 후 사이버 보안주 급등, 비트코인 급락"
   },
   "nvCache": {
     "https://www.mk.co.kr/news/economy/12175134": {
@@ -2955,7 +2955,7 @@
       "2026-11-30": 1325.59,
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
-      "2026-12-03": 1321.17
+      "2026-12-03": 1321.63
     },
     "^GSPC": {
       "2026-11-22": 6910.39,
@@ -2997,7 +2997,7 @@
       "2026-11-30": 21.96,
       "2026-12-01": 19.39,
       "2026-12-02": 18.38,
-      "2026-12-03": 18.8
+      "2026-12-03": 19.16
     },
     "^TNX": {
       "2026-11-22": 4.912,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheW82gjPPESjWi5JdyDE\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheW835o75fwLPkK7TgQK\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheW83NeyesWFbq1bLQqq\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheajE3nc1t3GynLq4ekp\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheajEYJz7JqR8Ee1vSr8\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CheajEv8NW9Yt35973E3t\"}"
   ]
 }
