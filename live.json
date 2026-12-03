@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03T17:42:39.314Z",
+  "asOf": "2026-12-03T17:53:03.975Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,28 +19,28 @@
       "time": "2026-12-03T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1319.33,
+      "price": 1319.3,
       "prev": 1327.47998046875,
-      "chg": -0.61,
+      "chg": -0.62,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T17:42:19.000Z"
+      "time": "2026-12-03T17:52:52.000Z"
     },
     "^GSPC": {
-      "price": 7409.75,
+      "price": 7414.22,
       "prev": 7401.259765625,
-      "chg": 0.11,
+      "chg": 0.18,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T17:42:28.000Z"
+      "time": "2026-12-03T17:52:54.000Z"
     },
     "^IXIC": {
-      "price": 24806.834,
+      "price": 24839.512,
       "prev": 24689.009765625,
-      "chg": 0.48,
+      "chg": 0.61,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T17:42:26.000Z"
+      "time": "2026-12-03T17:52:53.000Z"
     },
     "^VIX": {
       "price": 18.26,
@@ -48,7 +48,7 @@
       "chg": -0.65,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T17:27:16.000Z"
+      "time": "2026-12-03T17:37:46.000Z"
     },
     "^TNX": {
       "price": 5.093,
@@ -56,11 +56,11 @@
       "chg": 0.33,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T17:27:25.000Z"
+      "time": "2026-12-03T17:37:45.000Z"
     }
   },
   "fx": {
-    "low52": 1319.33,
+    "low52": 1319.3,
     "high52": 1554.48,
     "pct": 0
   },
@@ -80,25 +80,25 @@
       "chg3m": -10.84
     },
     "KRW=X": {
-      "last": 1319.33,
-      "low52": 1319.33,
+      "last": 1319.3,
+      "low52": 1319.3,
       "high52": 1554.48,
       "pct52": 0,
-      "chg3m": -1.8
+      "chg3m": -1.81
     },
     "^GSPC": {
-      "last": 7409.75,
+      "last": 7414.2,
       "low52": 6343.72,
       "high52": 7818.93,
-      "pct52": 0.723,
-      "chg3m": -4
+      "pct52": 0.726,
+      "chg3m": -3.94
     },
     "^IXIC": {
-      "last": 24806.83,
+      "last": 24839.51,
       "low52": 20794.64,
       "high52": 27599.79,
-      "pct52": 0.59,
-      "chg3m": -6.41
+      "pct52": 0.594,
+      "chg3m": -6.29
     },
     "^VIX": {
       "last": 18.26,
@@ -260,108 +260,108 @@
     },
     "us": {
       "MSFT": {
-        "price": 468.34,
+        "price": 468.71,
         "prev": 476.5400085449219,
+        "chg": -1.64,
+        "prevDay": "2026-12-02",
+        "basis": "prev-close-bar",
+        "time": "2026-12-03T17:53:01.000Z"
+      },
+      "AAPL": {
+        "price": 345.615,
+        "prev": 350.95001220703125,
+        "chg": -1.52,
+        "prevDay": "2026-12-02",
+        "basis": "prev-close-bar",
+        "time": "2026-12-03T17:53:01.000Z"
+      },
+      "GOOGL": {
+        "price": 291.33,
+        "prev": 291.6300048828125,
+        "chg": -0.1,
+        "prevDay": "2026-12-02",
+        "basis": "prev-close-bar",
+        "time": "2026-12-03T17:53:02.000Z"
+      },
+      "BRK.B": {
+        "price": 571.155,
+        "prev": 575.9600219726562,
+        "chg": -0.83,
+        "prevDay": "2026-12-02",
+        "basis": "prev-close-bar",
+        "time": "2026-12-03T17:52:58.000Z"
+      },
+      "V": {
+        "price": 429.025,
+        "prev": 433.1099853515625,
+        "chg": -0.94,
+        "prevDay": "2026-12-02",
+        "basis": "prev-close-bar",
+        "time": "2026-12-03T17:52:46.000Z"
+      },
+      "JNJ": {
+        "price": 262.925,
+        "prev": 267.5299987792969,
         "chg": -1.72,
         "prevDay": "2026-12-02",
         "basis": "prev-close-bar",
-        "time": "2026-12-03T17:42:37.000Z"
-      },
-      "AAPL": {
-        "price": 345.41,
-        "prev": 350.95001220703125,
-        "chg": -1.58,
-        "prevDay": "2026-12-02",
-        "basis": "prev-close-bar",
-        "time": "2026-12-03T17:42:37.000Z"
-      },
-      "GOOGL": {
-        "price": 291.5,
-        "prev": 291.6300048828125,
-        "chg": -0.04,
-        "prevDay": "2026-12-02",
-        "basis": "prev-close-bar",
-        "time": "2026-12-03T17:42:32.000Z"
-      },
-      "BRK.B": {
-        "price": 571.36,
-        "prev": 575.9600219726562,
-        "chg": -0.8,
-        "prevDay": "2026-12-02",
-        "basis": "prev-close-bar",
-        "time": "2026-12-03T17:42:37.000Z"
-      },
-      "V": {
-        "price": 429.77,
-        "prev": 433.1099853515625,
-        "chg": -0.77,
-        "prevDay": "2026-12-02",
-        "basis": "prev-close-bar",
-        "time": "2026-12-03T17:42:37.000Z"
-      },
-      "JNJ": {
-        "price": 263.23,
-        "prev": 267.5299987792969,
-        "chg": -1.61,
-        "prevDay": "2026-12-02",
-        "basis": "prev-close-bar",
-        "time": "2026-12-03T17:42:34.000Z"
+        "time": "2026-12-03T17:53:01.000Z"
       },
       "PG": {
-        "price": 174.05,
+        "price": 173.975,
         "prev": 174.32000732421875,
-        "chg": -0.15,
+        "chg": -0.2,
         "prevDay": "2026-12-02",
         "basis": "prev-close-bar",
-        "time": "2026-12-03T17:42:05.000Z"
+        "time": "2026-12-03T17:52:56.000Z"
       },
       "KO": {
-        "price": 94.47,
+        "price": 94.382,
         "prev": 94.58000183105469,
-        "chg": -0.12,
+        "chg": -0.21,
         "prevDay": "2026-12-02",
         "basis": "prev-close-bar",
-        "time": "2026-12-03T17:42:37.000Z"
+        "time": "2026-12-03T17:52:58.000Z"
       },
       "COST": {
-        "price": 1096.145,
+        "price": 1096.614,
         "prev": 1090.2900390625,
-        "chg": 0.54,
+        "chg": 0.58,
         "prevDay": "2026-12-02",
         "basis": "prev-close-bar",
-        "time": "2026-12-03T17:42:37.000Z"
+        "time": "2026-12-03T17:52:59.000Z"
       },
       "WM": {
-        "price": 241.398,
+        "price": 241.47,
         "prev": 244.4499969482422,
-        "chg": -1.25,
+        "chg": -1.22,
         "prevDay": "2026-12-02",
         "basis": "prev-close-bar",
-        "time": "2026-12-03T17:41:55.000Z"
+        "time": "2026-12-03T17:52:27.000Z"
       },
       "LIN": {
-        "price": 527.52,
+        "price": 527.57,
         "prev": 523.1599731445312,
-        "chg": 0.83,
+        "chg": 0.84,
         "prevDay": "2026-12-02",
         "basis": "prev-close-bar",
-        "time": "2026-12-03T17:42:16.000Z"
+        "time": "2026-12-03T17:52:53.000Z"
       },
       "XOM": {
-        "price": 161.95,
+        "price": 162.046,
         "prev": 163.05999755859375,
-        "chg": -0.68,
-        "prevDay": "2026-12-02",
-        "basis": "prev-close-bar",
-        "time": "2026-12-03T17:42:37.000Z"
-      },
-      "NVDA": {
-        "price": 150.775,
-        "prev": 151.72000122070312,
         "chg": -0.62,
         "prevDay": "2026-12-02",
         "basis": "prev-close-bar",
-        "time": "2026-12-03T17:42:38.000Z"
+        "time": "2026-12-03T17:52:58.000Z"
+      },
+      "NVDA": {
+        "price": 151.85,
+        "prev": 151.72000122070312,
+        "chg": 0.09,
+        "prevDay": "2026-12-02",
+        "basis": "prev-close-bar",
+        "time": "2026-12-03T17:53:02.000Z"
       }
     }
   },
@@ -448,14 +448,14 @@
         "by": "rules"
       },
       {
-        "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-        "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
+        "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
+        "link": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Thu, 03 Dec 2026 17:36:00 GMT",
-        "ko": "슈왑의 리즈 앤 손더스가 연준의 금리 인상 속도가 2027년 주식 수익률에 영향을 미칠 수 있다고 말하는 이유",
+        "date": "Thu, 03 Dec 2026 17:52:00 GMT",
+        "ko": "인터넷에는 암호화 문제가 있습니다. 이러한 사이버 보안주가 가장 큰 수혜를 볼 수 있습니다.",
         "act": "none",
         "lasting": "temporary",
-        "scope": "market",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -472,14 +472,14 @@
         "by": "rules"
       },
       {
-        "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
-        "link": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
+        "title": "Stocks are bouncing — but bonds are still stressed out about the AI trade",
+        "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Thu, 03 Dec 2026 16:54:00 GMT",
-        "ko": "연말이 다가오면서 경제가 빠르게 성장하고 있지만, 높은 인플레이션이 아킬레스건 역할을 하고 있습니다.",
+        "date": "Thu, 03 Dec 2026 17:48:00 GMT",
+        "ko": "주식은 반등하고 있지만, 채권은 여전히 AI 거래에 대해 스트레스를 받고 있습니다.",
         "act": "none",
         "lasting": "temporary",
-        "scope": "market",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -496,14 +496,14 @@
         "by": "rules"
       },
       {
-        "title": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
-        "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+        "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+        "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Thu, 03 Dec 2026 16:29:00 GMT",
-        "ko": "빅테크 기업들이 암호화 위험을 경고한 후 사이버 보안주 급등, 비트코인 급락",
+        "date": "Thu, 03 Dec 2026 17:36:00 GMT",
+        "ko": "슈왑의 리즈 앤 손더스가 연준의 금리 인상 속도가 2027년 주식 수익률에 영향을 미칠 수 있다고 말하는 이유",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       }
@@ -511,8 +511,6 @@
   },
   "newsBy": "rules",
   "trCache": {
-    "Sandisk’s stock just staged a big gain. Here’s how it could march even higher.": "샌디스크 주가가 막대한 상승세를 보였습니다. 주가가 더욱 상승할 수 있는 이유를 알아보겠습니다.",
-    "Nvidia’s stock drops as the board reportedly prepares to remove CEO Jensen Huang": "Nvidia의 이사회가 CEO 젠슨 황을 해임할 준비를 하고 있다는 소식에 Nvidia 주가가 하락했습니다.",
     "Nasdaq futures fall as Nvidia sinks 8% after hours on report board may oust Huang": "나스닥 선물 하락, 엔비디아 장 마감 후 8% 하락, 보고서에 따르면 이사회가 황 CEO를 해임할 수 있음",
     "Tech stocks may soon enjoy a ‘violent bounce’ — but one strategist warns investors not to take the bait": "기술주가 곧 '급격한 반등'을 보일 수 있지만, 한 전략가는 투자자들에게 미끼를 물지 말라고 경고합니다.",
     "Wendy’s rejects a takeover offer, scales back breakfast and still sees its stock surge": "웬디스, 인수 제안 거절 및 조식 메뉴 축소에도 불구하고 주가 급등",
@@ -810,7 +808,9 @@
     "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector": "마이크론 주식은 이제 '매수' 대상 — 골드만삭스의 반도체 부문에 대한 새로운 전망",
     "This is the most common move investors make when the stock markets swing": "이는 주식 시장이 변동할 때 투자자들이 가장 일반적으로 취하는 조치입니다.",
     "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel": "연말이 다가오면서 경제가 빠르게 성장하고 있지만, 높은 인플레이션이 아킬레스건 역할을 하고 있습니다.",
-    "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027": "슈왑의 리즈 앤 손더스가 연준의 금리 인상 속도가 2027년 주식 수익률에 영향을 미칠 수 있다고 말하는 이유"
+    "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027": "슈왑의 리즈 앤 손더스가 연준의 금리 인상 속도가 2027년 주식 수익률에 영향을 미칠 수 있다고 말하는 이유",
+    "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.": "인터넷에는 암호화 문제가 있습니다. 이러한 사이버 보안주가 가장 큰 수혜를 볼 수 있습니다.",
+    "Stocks are bouncing — but bonds are still stressed out about the AI trade": "주식은 반등하고 있지만, 채권은 여전히 AI 거래에 대해 스트레스를 받고 있습니다."
   },
   "nvCache": {
     "https://www.mk.co.kr/news/economy/12175134": {
@@ -2955,7 +2955,7 @@
       "2026-11-30": 1325.59,
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
-      "2026-12-03": 1319.33
+      "2026-12-03": 1319.3
     },
     "^GSPC": {
       "2026-11-22": 6910.39,
@@ -2969,7 +2969,7 @@
       "2026-11-30": 7344.73,
       "2026-12-01": 7409.41,
       "2026-12-02": 7401.26,
-      "2026-12-03": 7409.75
+      "2026-12-03": 7414.22
     },
     "^IXIC": {
       "2026-11-22": 22617.732,
@@ -2983,7 +2983,7 @@
       "2026-11-30": 24479.207,
       "2026-12-01": 24796.455,
       "2026-12-02": 24689.012,
-      "2026-12-03": 24806.834
+      "2026-12-03": 24839.512
     },
     "^VIX": {
       "2026-11-22": 35.89,
@@ -3207,7 +3207,7 @@
       "2026-11-30": 487.2,
       "2026-12-01": 476.62,
       "2026-12-02": 476.54,
-      "2026-12-03": 468.34
+      "2026-12-03": 468.71
     },
     "AAPL": {
       "2026-11-22": 342.56,
@@ -3221,7 +3221,7 @@
       "2026-11-30": 354,
       "2026-12-01": 350.735,
       "2026-12-02": 350.95,
-      "2026-12-03": 345.41
+      "2026-12-03": 345.615
     },
     "GOOGL": {
       "2026-11-22": 265.29,
@@ -3235,7 +3235,7 @@
       "2026-11-30": 295.16,
       "2026-12-01": 300.432,
       "2026-12-02": 291.63,
-      "2026-12-03": 291.5
+      "2026-12-03": 291.33
     },
     "BRK.B": {
       "2026-08-29": 505,
@@ -3256,7 +3256,7 @@
       "2026-11-30": 428.75,
       "2026-12-01": 426.385,
       "2026-12-02": 433.11,
-      "2026-12-03": 429.77
+      "2026-12-03": 429.025
     },
     "JNJ": {
       "2026-11-22": 270.47,
@@ -3270,7 +3270,7 @@
       "2026-11-30": 270.96,
       "2026-12-01": 268.45,
       "2026-12-02": 267.53,
-      "2026-12-03": 263.23
+      "2026-12-03": 262.925
     },
     "PG": {
       "2026-11-22": 169.37,
@@ -3284,7 +3284,7 @@
       "2026-11-30": 172.96,
       "2026-12-01": 171.46,
       "2026-12-02": 174.32,
-      "2026-12-03": 174.05
+      "2026-12-03": 173.975
     },
     "KO": {
       "2026-11-22": 96.99,
@@ -3298,7 +3298,7 @@
       "2026-11-30": 95.94,
       "2026-12-01": 94.13,
       "2026-12-02": 94.58,
-      "2026-12-03": 94.47
+      "2026-12-03": 94.382
     },
     "COST": {
       "2026-11-22": 1102.15,
@@ -3312,7 +3312,7 @@
       "2026-11-30": 1079.73,
       "2026-12-01": 1072.96,
       "2026-12-02": 1090.29,
-      "2026-12-03": 1096.145
+      "2026-12-03": 1096.614
     },
     "WM": {
       "2026-11-22": 239.63,
@@ -3326,7 +3326,7 @@
       "2026-11-30": 245.1,
       "2026-12-01": 242.23,
       "2026-12-02": 244.45,
-      "2026-12-03": 241.398
+      "2026-12-03": 241.47
     },
     "LIN": {
       "2026-11-22": 502.83,
@@ -3340,7 +3340,7 @@
       "2026-11-30": 530.34,
       "2026-12-01": 523.15,
       "2026-12-02": 523.16,
-      "2026-12-03": 527.52
+      "2026-12-03": 527.57
     },
     "XOM": {
       "2026-11-22": 159.99,
@@ -3354,7 +3354,7 @@
       "2026-11-30": 161.5,
       "2026-12-01": 162.445,
       "2026-12-02": 163.06,
-      "2026-12-03": 161.95
+      "2026-12-03": 162.046
     },
     "NVDA": {
       "2026-11-22": 125.53,
@@ -3368,7 +3368,7 @@
       "2026-11-30": 152.55,
       "2026-12-01": 156.425,
       "2026-12-02": 151.72,
-      "2026-12-03": 150.775
+      "2026-12-03": 151.85
     },
     "BRK-B": {
       "2026-11-22": 570,
@@ -3382,12 +3382,12 @@
       "2026-11-30": 574.12,
       "2026-12-01": 576.9,
       "2026-12-02": 575.96,
-      "2026-12-03": 571.36
+      "2026-12-03": 571.155
     }
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfCsmoQzgxGjFxHaPVaT\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfCsnHBWN5zmAPcTXek7\"}"
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfDfpWRMPFTV6CHZWB5C\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfDfq2AQkcRwXuTtP58K\"}"
   ]
 }
