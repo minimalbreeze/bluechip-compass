@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03T12:49:49.516Z",
+  "asOf": "2026-12-03T13:22:15.886Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-03T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1321.64,
+      "price": 1321.72,
       "prev": 1327.47998046875,
-      "chg": -0.44,
+      "chg": -0.43,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T12:49:34.000Z"
+      "time": "2026-12-03T13:22:02.000Z"
     },
     "^GSPC": {
       "price": 7401.26,
@@ -43,12 +43,12 @@
       "time": "2026-12-02T22:15:59.000Z"
     },
     "^VIX": {
-      "price": 21.55,
+      "price": 21.2,
       "prev": 18.3799991607666,
-      "chg": 17.25,
+      "chg": 15.34,
       "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T12:34:31.000Z"
+      "time": "2026-12-03T13:07:01.000Z"
     },
     "^TNX": {
       "price": 5.076,
@@ -60,7 +60,7 @@
     }
   },
   "fx": {
-    "low52": 1321.64,
+    "low52": 1321.72,
     "high52": 1554.48,
     "pct": 0
   },
@@ -80,8 +80,8 @@
       "chg3m": -5.95
     },
     "KRW=X": {
-      "last": 1321.64,
-      "low52": 1321.64,
+      "last": 1321.72,
+      "low52": 1321.72,
       "high52": 1554.48,
       "pct52": 0,
       "chg3m": -1.63
@@ -101,11 +101,11 @@
       "chg3m": -7.13
     },
     "^VIX": {
-      "last": 21.55,
+      "last": 21.2,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.36,
-      "chg3m": 37.09
+      "pct52": 0.345,
+      "chg3m": 34.86
     },
     "^TNX": {
       "last": 5.08,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChepYcun4"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ches26YvL"
   },
   "stocks": {
     "kr": {
@@ -368,13 +368,13 @@
   "news": {
     "kr": [
       {
-        "title": "코스피 17% 뛰자 개미들 '두근'…증권가가 주목한 숫자 [분석+]",
-        "link": "https://www.hankyung.com/article/2026120378416",
+        "title": "하이닉스로 14억 날리고도…63억 벌어들인 주식 고수 비결",
+        "link": "https://www.hankyung.com/article/2026120384817",
         "source": "한국경제",
-        "date": "Thu, 03 Dec 2026 20:00:01 +0900",
+        "date": "Thu, 03 Dec 2026 21:14:10 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": "market",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -390,13 +390,13 @@
         "by": "rules"
       },
       {
-        "title": "연기금·외국인 쌍끌이…한달 만에 5500 회복",
-        "link": "https://www.hankyung.com/article/2026120383011",
+        "title": "추락하던 코스피의 대반전…증권가가 주목한 '운명의 숫자' [분석+]",
+        "link": "https://www.hankyung.com/article/2026120378416",
         "source": "한국경제",
-        "date": "Thu, 03 Dec 2026 18:08:02 +0900",
+        "date": "Thu, 03 Dec 2026 20:00:01 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -412,10 +412,10 @@
         "by": "rules"
       },
       {
-        "title": "JP모간 \"AI, 주식·채권 기대수익 높일 것\"",
-        "link": "https://www.hankyung.com/article/2026120383051",
+        "title": "연기금·외국인 쌍끌이…한달 만에 5500 회복",
+        "link": "https://www.hankyung.com/article/2026120383011",
         "source": "한국경제",
-        "date": "Thu, 03 Dec 2026 18:05:42 +0900",
+        "date": "Thu, 03 Dec 2026 18:08:02 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -448,11 +448,11 @@
         "by": "rules"
       },
       {
-        "title": "Stocks are shrugging off November’s AI scare — but bonds are still stressed out",
+        "title": "Stocks try to shrug off November’s AI scare — but bonds are still stressed out",
         "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Thu, 03 Dec 2026 12:40:00 GMT",
-        "ko": "주식 시장은 11월의 AI 공포를 떨쳐내고 있지만, 채권 시장은 여전히 긴장 상태입니다.",
+        "date": "Thu, 03 Dec 2026 13:04:00 GMT",
+        "ko": "주식 시장은 11월의 AI 공포를 떨쳐내려 하지만, 채권 시장은 여전히 긴장 상태입니다.",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -472,11 +472,11 @@
         "by": "rules"
       },
       {
-        "title": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
-        "link": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories",
+        "title": "Will home prices and mortgage rates fall in 2027? This is your new real-estate playbook.",
+        "link": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Thu, 03 Dec 2026 12:11:00 GMT",
-        "ko": "시티그룹은 S&P 500 지수가 내년에 8,300포인트에 도달하기까지 우여곡절이 있을 것이며, 경기민감주가 선두를 차지할 준비가 되어 있다고 말합니다.",
+        "date": "Thu, 03 Dec 2026 13:01:00 GMT",
+        "ko": "2027년에 주택 가격과 모기지 금리가 하락할까요? 이것이 바로 여러분의 새로운 부동산 전략서입니다.",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -496,14 +496,14 @@
         "by": "rules"
       },
       {
-        "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-        "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+        "title": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
+        "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Thu, 03 Dec 2026 11:16:00 GMT",
-        "ko": "Snowflake의 주가가 급등했습니다. 이는 매출 전망치가 예상치를 크게 상회했기 때문입니다.",
+        "date": "Thu, 03 Dec 2026 12:56:00 GMT",
+        "ko": "빅테크 기업들이 암호화 위험을 경고한 후 사이버 보안주 급등, 비트코인 급락",
         "act": "none",
         "lasting": "temporary",
-        "scope": "company",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       }
@@ -511,9 +511,6 @@
   },
   "newsBy": "rules",
   "trCache": {
-    "Micron and other AI stocks surge as CoreWeave calms Wall Street’s worst fears": "CoreWeave가 월스트리트의 최악의 공포를 진정시키면서 마이크론 및 기타 AI 주식이 급등",
-    "Anthropic’s IPO roadshow kicks off — and the big money is already lining up": "앤트로픽의 IPO 로드쇼가 시작되었습니다. 이미 큰돈이 몰리고 있습니다.",
-    "Oracle’s stock is totally misunderstood and should be a ‘go-to’ AI play, says this analyst": "이 애널리스트는 Oracle의 주식이 완전히 오해받고 있으며 '선택해야 할' AI 투자 대상이어야 한다고 말합니다.",
     "Why this ‘big idea’ to fix Social Security relies on a massive stock-market gamble": "사회보장제도를 개선하기 위한 이 '큰 아이디어'가 대규모 주식시장 도박에 의존하는 이유",
     "Bloom Energy’s stock is rallying as data-center jitters subside": "데이터 센터 관련 우려가 완화되면서 Bloom Energy의 주가가 상승하고 있습니다.",
     "Sandisk’s stock is soaring, and these three trends could send it even higher": "샌디스크의 주가가 급등하고 있으며, 이 세 가지 추세로 인해 주가가 더욱 상승할 수 있습니다.",
@@ -810,7 +807,10 @@
     "Why Salesforce’s stock is falling hard in the wake of earnings": "Salesforce의 주가가 실적 발표 후 급락하는 이유",
     "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup": "시티그룹은 S&P 500 지수가 내년에 8,300포인트에 도달하기까지 우여곡절이 있을 것이며, 경기민감주가 선두를 차지할 준비가 되어 있다고 말합니다.",
     "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns of encryption dangers": "빅테크 기업들이 암호화 위험을 경고한 후 사이버 보안주 급등, 비트코인 급락",
-    "Stocks are shrugging off November’s AI scare — but bonds are still stressed out": "주식 시장은 11월의 AI 공포를 떨쳐내고 있지만, 채권 시장은 여전히 긴장 상태입니다."
+    "Stocks are shrugging off November’s AI scare — but bonds are still stressed out": "주식 시장은 11월의 AI 공포를 떨쳐내고 있지만, 채권 시장은 여전히 긴장 상태입니다.",
+    "Stocks try to shrug off November’s AI scare — but bonds are still stressed out": "주식 시장은 11월의 AI 공포를 떨쳐내려 하지만, 채권 시장은 여전히 긴장 상태입니다.",
+    "Will home prices and mortgage rates fall in 2027? This is your new real-estate playbook.": "2027년에 주택 가격과 모기지 금리가 하락할까요? 이것이 바로 여러분의 새로운 부동산 전략서입니다.",
+    "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers": "빅테크 기업들이 암호화 위험을 경고한 후 사이버 보안주 급등, 비트코인 급락"
   },
   "nvCache": {
     "https://www.mk.co.kr/news/economy/12175134": {
@@ -2955,7 +2955,7 @@
       "2026-11-30": 1325.59,
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
-      "2026-12-03": 1321.64
+      "2026-12-03": 1321.72
     },
     "^GSPC": {
       "2026-11-22": 6910.39,
@@ -2997,7 +2997,7 @@
       "2026-11-30": 21.96,
       "2026-12-01": 19.39,
       "2026-12-02": 18.38,
-      "2026-12-03": 21.55
+      "2026-12-03": 21.2
     },
     "^TNX": {
       "2026-11-22": 4.912,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChepYcun45uvpD4HoYpE9\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChepYdQ43uEokaGKbVA7v\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChepYdobzEmDJHin3XnMo\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ches26YvLsR54pddiVTzv\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ches275fkDqp9ARa8W3Lv\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ches27UjXL1gpm3onPx8R\"}"
   ]
 }
