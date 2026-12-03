@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-02T23:12:12.828Z",
+  "asOf": "2026-12-03T00:01:31.962Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-02T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1326.4,
-      "prev": 1323.97998046875,
-      "chg": 0.18,
-      "prevDay": "2026-12-01",
+      "price": 1325.08,
+      "prev": 1327.47998046875,
+      "chg": -0.18,
+      "prevDay": "2026-12-02",
       "basis": "prev-close-bar",
-      "time": "2026-12-02T23:11:57.000Z"
+      "time": "2026-12-03T00:01:25.000Z"
     },
     "^GSPC": {
       "price": 7401.26,
@@ -62,7 +62,7 @@
   "fx": {
     "low52": 1321.76,
     "high52": 1554.48,
-    "pct": 0.02
+    "pct": 0.013
   },
   "hist": {
     "^KS11": {
@@ -80,10 +80,10 @@
       "chg3m": -12.29
     },
     "KRW=X": {
-      "last": 1326.41,
+      "last": 1324.88,
       "low52": 1321.76,
       "high52": 1554.48,
-      "pct52": 0.02,
+      "pct52": 0.013,
       "chg3m": -1.39
     },
     "^GSPC": {
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdkCSb9L"
+    "staleWhy": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chdoxa9PW"
   },
   "stocks": {
     "kr": {
@@ -368,54 +368,43 @@
   "news": {
     "kr": [
       {
-        "title": "원화는 오르고 엔화는 약세…한일 실질환율 격차 역대 최대",
-        "link": "https://www.yna.co.kr/view/AKR20261202174100002",
+        "title": "유안타증권 \"증권사 5곳 목표가 하향…거래대금 감소 반영\"",
+        "link": "https://www.yna.co.kr/view/AKR20261203032800008",
         "source": "연합뉴스",
-        "date": "Thu, 3 Dec 2026 06:11:01 +0900",
+        "date": "Thu, 3 Dec 2026 08:49:15 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": "market",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
       {
-        "title": "825조 슈퍼예산에 생산세액공제 … 증시 영향은 [오늘 아침 당신이 알아야 할 7가지]",
-        "link": "https://www.hankyung.com/article/202612036033i",
+        "title": "\"증권주, 상승장 대비 수단…'배당 7.4%' 삼성증권 최선호\"",
+        "link": "https://www.hankyung.com/article/2026120362236",
         "source": "한국경제",
-        "date": "Thu, 03 Dec 2026 07:34:15 +0900",
+        "date": "Thu, 03 Dec 2026 08:41:52 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "company",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
       {
-        "title": "외국인 6조 살 때 개미는 7.9조 팔았다…반등장서 ‘정반대 행보’",
-        "link": "https://www.mk.co.kr/news/stock/12224672",
+        "title": "현대차증권 “셀트리온, 옴리클로 앞세워 바이오시밀러 매출 5조1630억”",
+        "link": "https://www.mk.co.kr/news/stock/12224708",
         "source": "매일경제",
-        "date": "Thu, 03 Dec 2026 08:04:07 +09:00",
+        "date": "Thu, 03 Dec 2026 08:46:45 +09:00",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "company",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
       {
-        "title": "자영업자 변동금리 대출 급증…금리 0.25%p에 이자 1.9조원↑",
-        "link": "https://www.yna.co.kr/view/AKR20261202168400002",
+        "title": "SK증권 \"SK, 에코플랜트 완전자회사 편입에 저평가 완화 기대\"",
+        "link": "https://www.yna.co.kr/view/AKR20261203033600008",
         "source": "연합뉴스",
-        "date": "Thu, 3 Dec 2026 05:55:01 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "[단독] 디지털자산업 윤곽 드러내는 키움증권…코인송금·STO 동시 추진",
-        "link": "https://www.hankyung.com/article/202612025425i",
-        "source": "한국경제",
-        "date": "Thu, 03 Dec 2026 07:30:02 +0900",
+        "date": "Thu, 3 Dec 2026 08:46:27 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -423,14 +412,25 @@
         "by": "rules"
       },
       {
-        "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
-        "link": "https://www.mk.co.kr/news/stock/12224233",
-        "source": "매일경제",
-        "date": "Wed, 02 Dec 2026 17:36:30 +09:00",
+        "title": "돌아온 외국인 장바구니 봤더니…5일 내내 '이 종목' 담았다 [분석+]",
+        "link": "https://www.hankyung.com/article/2026120360526",
+        "source": "한국경제",
+        "date": "Thu, 03 Dec 2026 08:24:13 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": "market",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "바이오인프라, 유앤인프라 흡수합병 완료…유전독성 불순물 분석 시장 공략",
+        "link": "https://www.mk.co.kr/news/stock/12224699",
+        "source": "매일경제",
+        "date": "Thu, 03 Dec 2026 08:35:17 +09:00",
+        "act": "watch",
+        "lasting": "structural",
+        "scope": null,
+        "why": "제목에 규제·판결·인수처럼 구조를 바꿀 수 있는 낱말이 있습니다. 보유 종목과 관련 있는지만 확인하세요.",
         "by": "rules"
       }
     ],
@@ -2944,7 +2944,6 @@
       "2026-12-03": 732.2
     },
     "KRW=X": {
-      "2026-11-21": 1346.13,
       "2026-11-22": 1345.64,
       "2026-11-23": 1341.35,
       "2026-11-24": 1340.92,
@@ -2955,7 +2954,8 @@
       "2026-11-29": 1333.55,
       "2026-11-30": 1325.59,
       "2026-12-01": 1326.94,
-      "2026-12-02": 1326.4
+      "2026-12-02": 1326.4,
+      "2026-12-03": 1325.08
     },
     "^GSPC": {
       "2026-11-21": 6910.39,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdkCSb9LGy9PWX9DtnQo\"}",
-    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdkCT79SnHPtXGj55j5A\"}",
-    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdkCTUyisyxo38P81kTS\"}"
+    "regime-ai: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chdoxa9PWJ2rMJzSYHJ6t\"}",
+    "news-ai/kr: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chdoxaduka36htEPuY41z\"}",
+    "news-ai/us: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chdoxb2DmcUTSE7D3pEGB\"}"
   ]
 }
