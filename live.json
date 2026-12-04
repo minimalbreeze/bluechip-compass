@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T09:51:51.452Z",
+  "asOf": "2026-12-04T10:52:11.474Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-04T06:33:00.000Z"
     },
     "KRW=X": {
-      "price": 1323.03,
+      "price": 1322.69,
       "prev": 1325.5799560546875,
-      "chg": -0.19,
+      "chg": -0.22,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T09:51:41.000Z"
+      "time": "2026-12-04T10:52:02.000Z"
     },
     "^GSPC": {
       "price": 7405.98,
@@ -43,12 +43,12 @@
       "time": "2026-12-03T22:15:59.000Z"
     },
     "^VIX": {
-      "price": 20.95,
+      "price": 20.47,
       "prev": 18.459999084472656,
-      "chg": 13.49,
+      "chg": 10.89,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T09:36:46.000Z"
+      "time": "2026-12-04T10:37:01.000Z"
     },
     "^TNX": {
       "price": 5.0759997,
@@ -62,7 +62,7 @@
   "fx": {
     "low52": 1321.76,
     "high52": 1554.48,
-    "pct": 0.005
+    "pct": 0.004
   },
   "hist": {
     "^KS11": {
@@ -80,11 +80,11 @@
       "chg3m": -9.97
     },
     "KRW=X": {
-      "last": 1323.03,
+      "last": 1322.69,
       "low52": 1321.76,
       "high52": 1554.48,
-      "pct52": 0.005,
-      "chg3m": -1.21
+      "pct52": 0.004,
+      "chg3m": -1.23
     },
     "^GSPC": {
       "last": 7405.98,
@@ -101,11 +101,11 @@
       "chg3m": -6.54
     },
     "^VIX": {
-      "last": 20.95,
+      "last": 20.47,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.334,
-      "chg3m": 27.28
+      "pct52": 0.312,
+      "chg3m": 24.36
     },
     "^TNX": {
       "last": 5.08,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 invalid x-api-key (request_id: req_011ChgUnQpaMeWoLeuwA6h4N, path: /v1/messages, type: authentication_error)"
+    "staleWhy": "401 invalid x-api-key (request_id: req_011ChgZPG3vwARgT7uMCtnZk, path: /v1/messages, type: authentication_error)"
   },
   "stocks": {
     "kr": {
@@ -368,6 +368,39 @@
   "news": {
     "kr": [
       {
+        "title": "F&F \"센트로이드서 테일러메이드 주식양도 통지…우선매수 검토\"",
+        "link": "https://www.yna.co.kr/view/AKR20261204168700030",
+        "source": "연합뉴스",
+        "date": "Fri, 4 Dec 2026 19:40:10 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "日키옥시아, 18조원 자사주 매입…美 ADS 상장도 추진",
+        "link": "https://www.hankyung.com/article/202612040733i",
+        "source": "한국경제",
+        "date": "Fri, 04 Dec 2026 18:55:39 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "company",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "반도체 투심 급반전 … 오전에 3% 오르던 코스피, 오후엔 매도 사이드카",
+        "link": "https://www.mk.co.kr/news/stock/12226408",
+        "source": "매일경제",
+        "date": "Fri, 04 Dec 2026 17:41:04 +09:00",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
         "title": "서울전자통신, 151억원 제3자 배정 유상증자",
         "link": "https://www.yna.co.kr/view/AKR20261204161200008",
         "source": "연합뉴스",
@@ -386,39 +419,6 @@
         "act": "none",
         "lasting": "temporary",
         "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "반도체 투심 급반전 … 오전에 3% 오르던 코스피, 오후엔 매도 사이드카",
-        "link": "https://www.mk.co.kr/news/stock/12226408",
-        "source": "매일경제",
-        "date": "Fri, 04 Dec 2026 17:41:04 +09:00",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "LS ELECTRIC \"엘에스파워솔루션 주식 592억원에 추가취득\"",
-        "link": "https://www.yna.co.kr/view/AKR20261204142800008",
-        "source": "연합뉴스",
-        "date": "Fri, 4 Dec 2026 16:51:05 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
-        "link": "https://www.hankyung.com/article/2026120405841",
-        "source": "한국경제",
-        "date": "Fri, 04 Dec 2026 17:43:01 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -2955,7 +2955,7 @@
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
       "2026-12-03": 1317.46,
-      "2026-12-04": 1323.03
+      "2026-12-04": 1322.69
     },
     "^GSPC": {
       "2026-11-23": 7237.17,
@@ -2997,7 +2997,7 @@
       "2026-12-01": 19.39,
       "2026-12-02": 18.38,
       "2026-12-03": 18.46,
-      "2026-12-04": 20.95
+      "2026-12-04": 20.47
     },
     "^TNX": {
       "2026-11-23": 4.918,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 invalid x-api-key (request_id: req_011ChgUnQpaMeWoLeuwA6h4N, path: /v1/messages, type: authentication_error)",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChgUnRFsGfLyfwd19ePQf, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChgUnRguuASWTLnLw2r6C, path: /v1/messages, type: authentication_error)"
+    "regime-ai: 401 invalid x-api-key (request_id: req_011ChgZPG3vwARgT7uMCtnZk, path: /v1/messages, type: authentication_error)",
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChgZPGXhLPSX53tZMjZtc, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChgZPGrYSaZQKrnrRq9eu, path: /v1/messages, type: authentication_error)"
   ]
 }
