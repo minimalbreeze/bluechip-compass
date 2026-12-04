@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T14:13:27.539Z",
+  "asOf": "2026-12-04T14:23:51.459Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-04T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1317.04,
+      "price": 1317.65,
       "prev": 1325.5799560546875,
-      "chg": -0.64,
+      "chg": -0.6,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T14:13:14.000Z"
+      "time": "2026-12-04T14:23:37.000Z"
     },
     "^GSPC": {
       "price": 7405.98,
@@ -43,24 +43,24 @@
       "time": "2026-12-03T22:15:59.000Z"
     },
     "^VIX": {
-      "price": 19.08,
+      "price": 19.41,
       "prev": 18.459999084472656,
-      "chg": 3.36,
+      "chg": 5.15,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T13:58:16.000Z"
+      "time": "2026-12-04T14:08:31.000Z"
     },
     "^TNX": {
-      "price": 5.05,
+      "price": 5.0360003,
       "prev": 5.076000213623047,
-      "chg": -0.51,
+      "chg": -0.79,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T13:58:14.000Z"
+      "time": "2026-12-04T14:08:34.000Z"
     }
   },
   "fx": {
-    "low52": 1317.04,
+    "low52": 1317.65,
     "high52": 1554.48,
     "pct": 0
   },
@@ -80,11 +80,11 @@
       "chg3m": -9.97
     },
     "KRW=X": {
-      "last": 1317.04,
-      "low52": 1317.04,
+      "last": 1317.65,
+      "low52": 1317.65,
       "high52": 1554.48,
       "pct52": 0,
-      "chg3m": -1.66
+      "chg3m": -1.61
     },
     "^GSPC": {
       "last": 7405.98,
@@ -101,18 +101,18 @@
       "chg3m": -6.54
     },
     "^VIX": {
-      "last": 19.08,
+      "last": 19.41,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.25,
-      "chg3m": 15.92
+      "pct52": 0.265,
+      "chg3m": 17.92
     },
     "^TNX": {
-      "last": 5.05,
+      "last": 5.04,
       "low52": 3.96,
       "high52": 5.31,
-      "pct52": 0.805,
-      "chg3m": 5.04
+      "pct52": 0.796,
+      "chg3m": 4.79
     }
   },
   "regime": {
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 invalid x-api-key (request_id: req_011ChgpjSSoZs1hhdCrSLf2E, path: /v1/messages, type: authentication_error)"
+    "staleWhy": "401 invalid x-api-key (request_id: req_011ChgqXS13dSqfHX2yS3K2j, path: /v1/messages, type: authentication_error)"
   },
   "stocks": {
     "kr": {
@@ -436,11 +436,11 @@
     ],
     "us": [
       {
-        "title": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+        "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
         "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
         "source": "CNBC",
-        "date": "Fri, 04 Dec 2026 14:10:20 GMT",
-        "ko": "11월 일자리 수가 6,000개 감소하며 노동 시장이 급격히 위축되고, 실업률은 4%를 기록했습니다.",
+        "date": "Fri, 04 Dec 2026 14:22:36 GMT",
+        "ko": "11월 일자리 시장이 6,000개 감소하며 침체, 연준의 전망을 어둡게 함",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -511,7 +511,6 @@
   },
   "newsBy": "rules",
   "trCache": {
-    "Profit surprises are normalizing — and that may signal a healthier stock market, say Citi strategists": "Citi 전략가들은 이익 서프라이즈가 정상화되고 있으며, 이는 더 건전한 주식 시장을 시사할 수 있다고 말합니다.",
     "Nvidia has shed nearly $500 billion in market value this week. It’s still a $4 trillion AI behemoth.": "Nvidia는 이번 주에 시가총액이 약 5,000억 달러 감소했습니다. 그럼에도 불구하고 여전히 4조 달러 규모의 AI 거대 기업입니다.",
     "Microsoft stock slumps on outage that includes the Copilot tool it has been heavily promoting": "Microsoft, 적극적으로 홍보해 온 Copilot 도구를 포함한 서비스 중단으로 주가 하락",
     "Bessent: Treasury has wanted Megaspeed restrictions for months, but Commerce is in charge": "베센트: 재무부는 몇 달 전부터 메가스피드에 대한 규제를 원했지만, 상무부가 관할하고 있습니다.",
@@ -810,7 +809,8 @@
     "Micron’s stock tends to look cheapest right before a bust. Is this time different?": "Micron의 주가는 폭락 직전에 가장 저렴해 보이는 경향이 있습니다. 이번에는 다를까요?",
     "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%": "11월 미국 비농업 부문 고용이 예상치 못한 6,000명 감소, 실업률은 4% 기록",
     "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist": "뱅크오브아메리카(Bank of America)의 한 전략가는 채권 수익률이 2008년 금융 위기와 일본의 부동산 폭락에 앞서 나타났던 경고 신호를 보내고 있다고 말합니다.",
-    "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%": "11월 일자리 수가 6,000개 감소하며 노동 시장이 급격히 위축되고, 실업률은 4%를 기록했습니다."
+    "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%": "11월 일자리 수가 6,000개 감소하며 노동 시장이 급격히 위축되고, 실업률은 4%를 기록했습니다.",
+    "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed": "11월 일자리 시장이 6,000개 감소하며 침체, 연준의 전망을 어둡게 함"
   },
   "nvCache": {
     "https://www.mk.co.kr/news/economy/12175134": {
@@ -2955,7 +2955,7 @@
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
       "2026-12-03": 1317.46,
-      "2026-12-04": 1317.04
+      "2026-12-04": 1317.65
     },
     "^GSPC": {
       "2026-11-23": 7237.17,
@@ -2997,7 +2997,7 @@
       "2026-12-01": 19.39,
       "2026-12-02": 18.38,
       "2026-12-03": 18.46,
-      "2026-12-04": 19.08
+      "2026-12-04": 19.41
     },
     "^TNX": {
       "2026-11-23": 4.918,
@@ -3011,7 +3011,7 @@
       "2026-12-01": 5.054,
       "2026-12-02": 5.076,
       "2026-12-03": 5.0759997,
-      "2026-12-04": 5.05
+      "2026-12-04": 5.0360003
     },
     "105560.KS": {
       "2026-11-23": 143700,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 invalid x-api-key (request_id: req_011ChgpjSSoZs1hhdCrSLf2E, path: /v1/messages, type: authentication_error)",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChgpjSv5FV8vcGZhVazcv, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChgpjTDSDhsaJswTVgV9K, path: /v1/messages, type: authentication_error)"
+    "regime-ai: 401 invalid x-api-key (request_id: req_011ChgqXS13dSqfHX2yS3K2j, path: /v1/messages, type: authentication_error)",
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChgqXSRqUvmHo66pCh9jR, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChgqXSmBYRosWvsLUzq4Z, path: /v1/messages, type: authentication_error)"
   ]
 }
