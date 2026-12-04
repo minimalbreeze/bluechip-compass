@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T08:51:31.947Z",
+  "asOf": "2026-12-04T09:51:51.452Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-04T06:33:00.000Z"
     },
     "KRW=X": {
-      "price": 1322.51,
+      "price": 1323.03,
       "prev": 1325.5799560546875,
-      "chg": -0.23,
+      "chg": -0.19,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T08:51:17.000Z"
+      "time": "2026-12-04T09:51:41.000Z"
     },
     "^GSPC": {
       "price": 7405.98,
@@ -43,12 +43,12 @@
       "time": "2026-12-03T22:15:59.000Z"
     },
     "^VIX": {
-      "price": 21.28,
+      "price": 20.95,
       "prev": 18.459999084472656,
-      "chg": 15.28,
+      "chg": 13.49,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T08:36:16.000Z"
+      "time": "2026-12-04T09:36:46.000Z"
     },
     "^TNX": {
       "price": 5.0759997,
@@ -62,7 +62,7 @@
   "fx": {
     "low52": 1321.76,
     "high52": 1554.48,
-    "pct": 0.003
+    "pct": 0.005
   },
   "hist": {
     "^KS11": {
@@ -80,11 +80,11 @@
       "chg3m": -9.97
     },
     "KRW=X": {
-      "last": 1322.51,
+      "last": 1323.03,
       "low52": 1321.76,
       "high52": 1554.48,
-      "pct52": 0.003,
-      "chg3m": -1.25
+      "pct52": 0.005,
+      "chg3m": -1.21
     },
     "^GSPC": {
       "last": 7405.98,
@@ -101,11 +101,11 @@
       "chg3m": -6.54
     },
     "^VIX": {
-      "last": 21.28,
+      "last": 20.95,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.348,
-      "chg3m": 29.28
+      "pct52": 0.334,
+      "chg3m": 27.28
     },
     "^TNX": {
       "last": 5.08,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 invalid x-api-key (request_id: req_011ChgQBc4oX5KiUsTczpnCv, path: /v1/messages, type: authentication_error)"
+    "staleWhy": "401 invalid x-api-key (request_id: req_011ChgUnQpaMeWoLeuwA6h4N, path: /v1/messages, type: authentication_error)"
   },
   "stocks": {
     "kr": {
@@ -368,10 +368,10 @@
   "news": {
     "kr": [
       {
-        "title": "LS ELECTRIC \"엘에스파워솔루션 주식 592억원에 추가취득\"",
-        "link": "https://www.yna.co.kr/view/AKR20261204142800008",
+        "title": "서울전자통신, 151억원 제3자 배정 유상증자",
+        "link": "https://www.yna.co.kr/view/AKR20261204161200008",
         "source": "연합뉴스",
-        "date": "Fri, 4 Dec 2026 16:51:05 +0900",
+        "date": "Fri, 4 Dec 2026 18:19:10 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -379,13 +379,13 @@
         "by": "rules"
       },
       {
-        "title": "\"실적 파티 끝났다\"…3분기 증권사 순익 전분기 대비 60% 급감",
-        "link": "https://www.hankyung.com/article/202612040228i",
+        "title": "연말 쇼핑 시즌 시작…증권사들 \"쇼피파이·BGF리테일 주목\"",
+        "link": "https://www.hankyung.com/article/202612040654i",
         "source": "한국경제",
-        "date": "Fri, 04 Dec 2026 17:09:31 +0900",
+        "date": "Fri, 04 Dec 2026 18:06:57 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": "company",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -401,10 +401,10 @@
         "by": "rules"
       },
       {
-        "title": "[과학스냅] 원안위, 관계기관들과 방사성폐기물 처분 논의",
-        "link": "https://www.yna.co.kr/view/AKR20261204132000017",
+        "title": "LS ELECTRIC \"엘에스파워솔루션 주식 592억원에 추가취득\"",
+        "link": "https://www.yna.co.kr/view/AKR20261204142800008",
         "source": "연합뉴스",
-        "date": "Fri, 4 Dec 2026 16:48:52 +0900",
+        "date": "Fri, 4 Dec 2026 16:51:05 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -412,13 +412,13 @@
         "by": "rules"
       },
       {
-        "title": "삼성증권, 정보유출 고객에 인당 3만원 지급",
-        "link": "https://www.hankyung.com/article/2026120404606",
+        "title": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
+        "link": "https://www.hankyung.com/article/2026120405841",
         "source": "한국경제",
-        "date": "Fri, 04 Dec 2026 17:06:43 +0900",
+        "date": "Fri, 04 Dec 2026 17:43:01 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -2955,7 +2955,7 @@
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
       "2026-12-03": 1317.46,
-      "2026-12-04": 1322.51
+      "2026-12-04": 1323.03
     },
     "^GSPC": {
       "2026-11-23": 7237.17,
@@ -2997,7 +2997,7 @@
       "2026-12-01": 19.39,
       "2026-12-02": 18.38,
       "2026-12-03": 18.46,
-      "2026-12-04": 21.28
+      "2026-12-04": 20.95
     },
     "^TNX": {
       "2026-11-23": 4.918,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 invalid x-api-key (request_id: req_011ChgQBc4oX5KiUsTczpnCv, path: /v1/messages, type: authentication_error)",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChgQBcV79tPTtTraz4cS2, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChgQBcnxjZFHsQFod8bR7, path: /v1/messages, type: authentication_error)"
+    "regime-ai: 401 invalid x-api-key (request_id: req_011ChgUnQpaMeWoLeuwA6h4N, path: /v1/messages, type: authentication_error)",
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChgUnRFsGfLyfwd19ePQf, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChgUnRguuASWTLnLw2r6C, path: /v1/messages, type: authentication_error)"
   ]
 }
