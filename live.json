@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T14:03:05.018Z",
+  "asOf": "2026-12-04T14:13:27.539Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-04T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1317.14,
+      "price": 1317.04,
       "prev": 1325.5799560546875,
       "chg": -0.64,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T14:02:51.000Z"
+      "time": "2026-12-04T14:13:14.000Z"
     },
     "^GSPC": {
       "price": 7405.98,
@@ -43,24 +43,24 @@
       "time": "2026-12-03T22:15:59.000Z"
     },
     "^VIX": {
-      "price": 19.13,
+      "price": 19.08,
       "prev": 18.459999084472656,
-      "chg": 3.63,
+      "chg": 3.36,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T13:47:46.000Z"
+      "time": "2026-12-04T13:58:16.000Z"
     },
     "^TNX": {
-      "price": 5.04,
+      "price": 5.05,
       "prev": 5.076000213623047,
-      "chg": -0.71,
+      "chg": -0.51,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T13:47:54.000Z"
+      "time": "2026-12-04T13:58:14.000Z"
     }
   },
   "fx": {
-    "low52": 1317.14,
+    "low52": 1317.04,
     "high52": 1554.48,
     "pct": 0
   },
@@ -80,11 +80,11 @@
       "chg3m": -9.97
     },
     "KRW=X": {
-      "last": 1317.14,
-      "low52": 1317.14,
+      "last": 1317.04,
+      "low52": 1317.04,
       "high52": 1554.48,
       "pct52": 0,
-      "chg3m": -1.65
+      "chg3m": -1.66
     },
     "^GSPC": {
       "last": 7405.98,
@@ -101,18 +101,18 @@
       "chg3m": -6.54
     },
     "^VIX": {
-      "last": 19.13,
+      "last": 19.08,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.252,
-      "chg3m": 16.22
+      "pct52": 0.25,
+      "chg3m": 15.92
     },
     "^TNX": {
-      "last": 5.04,
+      "last": 5.05,
       "low52": 3.96,
       "high52": 5.31,
-      "pct52": 0.799,
-      "chg3m": 4.87
+      "pct52": 0.805,
+      "chg3m": 5.04
     }
   },
   "regime": {
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 invalid x-api-key (request_id: req_011ChgowYwCHFDYtEQuDw5VB, path: /v1/messages, type: authentication_error)"
+    "staleWhy": "401 invalid x-api-key (request_id: req_011ChgpjSSoZs1hhdCrSLf2E, path: /v1/messages, type: authentication_error)"
   },
   "stocks": {
     "kr": {
@@ -439,7 +439,7 @@
         "title": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
         "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
         "source": "CNBC",
-        "date": "Fri, 04 Dec 2026 14:01:23 GMT",
+        "date": "Fri, 04 Dec 2026 14:10:20 GMT",
         "ko": "11월 일자리 수가 6,000개 감소하며 노동 시장이 급격히 위축되고, 실업률은 4%를 기록했습니다.",
         "act": "none",
         "lasting": "temporary",
@@ -2955,7 +2955,7 @@
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
       "2026-12-03": 1317.46,
-      "2026-12-04": 1317.14
+      "2026-12-04": 1317.04
     },
     "^GSPC": {
       "2026-11-23": 7237.17,
@@ -2997,7 +2997,7 @@
       "2026-12-01": 19.39,
       "2026-12-02": 18.38,
       "2026-12-03": 18.46,
-      "2026-12-04": 19.13
+      "2026-12-04": 19.08
     },
     "^TNX": {
       "2026-11-23": 4.918,
@@ -3011,7 +3011,7 @@
       "2026-12-01": 5.054,
       "2026-12-02": 5.076,
       "2026-12-03": 5.0759997,
-      "2026-12-04": 5.04
+      "2026-12-04": 5.05
     },
     "105560.KS": {
       "2026-11-23": 143700,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 invalid x-api-key (request_id: req_011ChgowYwCHFDYtEQuDw5VB, path: /v1/messages, type: authentication_error)",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChgowZMFUpxhrh3Y4bK6b, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChgowZgbcnSYjx8pbHAtP, path: /v1/messages, type: authentication_error)"
+    "regime-ai: 401 invalid x-api-key (request_id: req_011ChgpjSSoZs1hhdCrSLf2E, path: /v1/messages, type: authentication_error)",
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChgpjSv5FV8vcGZhVazcv, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChgpjTDSDhsaJswTVgV9K, path: /v1/messages, type: authentication_error)"
   ]
 }
