@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03T23:11:56.530Z",
+  "asOf": "2026-12-04T00:02:14.813Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-03T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1317.46,
-      "prev": 1327.47998046875,
-      "chg": -0.75,
-      "prevDay": "2026-12-02",
+      "price": 1316.98,
+      "prev": 1325.5799560546875,
+      "chg": -0.65,
+      "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T22:58:36.000Z"
+      "time": "2026-12-04T00:02:08.000Z"
     },
     "^GSPC": {
       "price": 7405.98,
@@ -60,7 +60,7 @@
     }
   },
   "fx": {
-    "low52": 1317.46,
+    "low52": 1316.98,
     "high52": 1554.48,
     "pct": 0
   },
@@ -80,11 +80,11 @@
       "chg3m": -10.84
     },
     "KRW=X": {
-      "last": 1317.46,
-      "low52": 1317.46,
+      "last": 1316.98,
+      "low52": 1316.98,
       "high52": 1554.48,
       "pct52": 0,
-      "chg3m": -1.94
+      "chg3m": -1.66
     },
     "^GSPC": {
       "last": 7405.98,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 invalid x-api-key (request_id: req_011ChfdzAFrCBSK3XfiHfk6X, path: /v1/messages, type: authentication_error)"
+    "staleWhy": "401 invalid x-api-key (request_id: req_011ChfhpeZsnXhb65Njzg8zz, path: /v1/messages, type: authentication_error)"
   },
   "stocks": {
     "kr": {
@@ -368,10 +368,10 @@
   "news": {
     "kr": [
       {
-        "title": "부산은행, 외국인 근로자 금융서비스 접근성 높인다",
-        "link": "https://www.yna.co.kr/view/AKR20261204019800051",
+        "title": "IBK증권 \"美 수입 태양광 최저가격제, 현지생산 한화솔루션에 유리\"",
+        "link": "https://www.yna.co.kr/view/AKR20261204031500008",
         "source": "연합뉴스",
-        "date": "Fri, 4 Dec 2026 07:48:24 +0900",
+        "date": "Fri, 4 Dec 2026 08:56:18 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -379,10 +379,43 @@
         "by": "rules"
       },
       {
-        "title": "'李 대표 정책' 지역화폐 예산 폭풍 증액…주가 '무더기' 불기둥",
-        "link": "https://www.hankyung.com/article/202612038237i",
+        "title": "[오늘의 증권가 콜] AI 스마트사업 구체화에...현대오토에버, 코나아이 등 '웃음'",
+        "link": "https://www.hankyung.com/article/202612048761i",
         "source": "한국경제",
-        "date": "Fri, 04 Dec 2026 07:30:05 +0900",
+        "date": "Fri, 04 Dec 2026 08:35:40 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "현대차증권 “대한제강, 내년 철근 수요 6년 만에 반등 기대”…목표가는 하향",
+        "link": "https://www.mk.co.kr/news/stock/12225882",
+        "source": "매일경제",
+        "date": "Fri, 04 Dec 2026 08:28:22 +09:00",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "대신증권 \"내년 한·독 국방예산 증액…K방산 기회 넓어진다\"",
+        "link": "https://www.yna.co.kr/view/AKR20261204030900008",
+        "source": "연합뉴스",
+        "date": "Fri, 4 Dec 2026 08:49:43 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "[마켓라이브]12월 4일 증시",
+        "link": "https://www.hankyung.com/article/202612048729i",
+        "source": "한국경제",
+        "date": "Fri, 04 Dec 2026 08:28:21 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -394,39 +427,6 @@
         "link": "https://www.mk.co.kr/news/stock/12225836",
         "source": "매일경제",
         "date": "Fri, 04 Dec 2026 07:17:26 +09:00",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "트럼프 \"연준의장과 통화…'인플레 입스' 말고 금리 내려야\"",
-        "link": "https://www.yna.co.kr/view/AKR20261204009800071",
-        "source": "연합뉴스",
-        "date": "Fri, 4 Dec 2026 07:05:19 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "AI 암호 해독 우려 속 혼조 마감…SK하닉 ADR 6.88%↑ [뉴욕증시 브리핑]",
-        "link": "https://www.hankyung.com/article/2026120486686",
-        "source": "한국경제",
-        "date": "Fri, 04 Dec 2026 07:20:00 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "[단독] “1년만에 136억, 100% 먹었습니다”…신한증권 ‘행운의 투자’ 뭐길래",
-        "link": "https://www.mk.co.kr/news/stock/12225744",
-        "source": "매일경제",
-        "date": "Fri, 04 Dec 2026 05:56:52 +09:00",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -2944,7 +2944,6 @@
       "2026-12-04": 756.13
     },
     "KRW=X": {
-      "2026-11-22": 1345.64,
       "2026-11-23": 1341.35,
       "2026-11-24": 1340.92,
       "2026-11-25": 1343.99,
@@ -2955,7 +2954,8 @@
       "2026-11-30": 1325.59,
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
-      "2026-12-03": 1317.46
+      "2026-12-03": 1317.46,
+      "2026-12-04": 1316.98
     },
     "^GSPC": {
       "2026-11-22": 6910.39,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 invalid x-api-key (request_id: req_011ChfdzAFrCBSK3XfiHfk6X, path: /v1/messages, type: authentication_error)",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChfdzAff1vCpnqbwMoHQT, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChfdzAyWkFtMMHa5fpevK, path: /v1/messages, type: authentication_error)"
+    "regime-ai: 401 invalid x-api-key (request_id: req_011ChfhpeZsnXhb65Njzg8zz, path: /v1/messages, type: authentication_error)",
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011Chfhpf1fYk89rAH2zgUhy, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChfhpfPFYxNxvpDBfxHCN, path: /v1/messages, type: authentication_error)"
   ]
 }
