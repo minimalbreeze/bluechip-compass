@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T13:21:23.817Z",
+  "asOf": "2026-12-04T13:31:48.907Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-04T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1318.72,
+      "price": 1314.98,
       "prev": 1325.5799560546875,
-      "chg": -0.52,
+      "chg": -0.8,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T13:21:08.000Z"
+      "time": "2026-12-04T13:31:37.000Z"
     },
     "^GSPC": {
       "price": 7405.98,
@@ -43,12 +43,12 @@
       "time": "2026-12-03T22:15:59.000Z"
     },
     "^VIX": {
-      "price": 20.05,
+      "price": 20.04,
       "prev": 18.459999084472656,
-      "chg": 8.61,
+      "chg": 8.56,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T13:06:16.000Z"
+      "time": "2026-12-04T13:16:31.000Z"
     },
     "^TNX": {
       "price": 5.0759997,
@@ -60,7 +60,7 @@
     }
   },
   "fx": {
-    "low52": 1318.72,
+    "low52": 1314.98,
     "high52": 1554.48,
     "pct": 0
   },
@@ -80,11 +80,11 @@
       "chg3m": -9.97
     },
     "KRW=X": {
-      "last": 1318.72,
-      "low52": 1318.72,
+      "last": 1314.98,
+      "low52": 1314.98,
       "high52": 1554.48,
       "pct52": 0,
-      "chg3m": -1.53
+      "chg3m": -1.81
     },
     "^GSPC": {
       "last": 7405.98,
@@ -101,11 +101,11 @@
       "chg3m": -6.54
     },
     "^VIX": {
-      "last": 20.05,
+      "last": 20.04,
       "low52": 13.47,
       "high52": 35.89,
       "pct52": 0.293,
-      "chg3m": 21.81
+      "chg3m": 21.75
     },
     "^TNX": {
       "last": 5.08,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 invalid x-api-key (request_id: req_011ChgkmB5AsGg5ve9GwK9Bk, path: /v1/messages, type: authentication_error)"
+    "staleWhy": "401 invalid x-api-key (request_id: req_011ChgmZFeHWPtFLpSaTAoaR, path: /v1/messages, type: authentication_error)"
   },
   "stocks": {
     "kr": {
@@ -487,7 +487,7 @@
         "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
         "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
         "source": "CNBC",
-        "date": "Fri, 04 Dec 2026 13:11:14 GMT",
+        "date": "Fri, 04 Dec 2026 13:25:44 GMT",
         "ko": "트럼프 대통령, 연준 회의에 앞서 워시로부터 전화 통화를 받았다고 밝혀",
         "act": "none",
         "lasting": "temporary",
@@ -2955,7 +2955,7 @@
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
       "2026-12-03": 1317.46,
-      "2026-12-04": 1318.72
+      "2026-12-04": 1314.98
     },
     "^GSPC": {
       "2026-11-23": 7237.17,
@@ -2997,7 +2997,7 @@
       "2026-12-01": 19.39,
       "2026-12-02": 18.38,
       "2026-12-03": 18.46,
-      "2026-12-04": 20.05
+      "2026-12-04": 20.04
     },
     "^TNX": {
       "2026-11-23": 4.918,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 invalid x-api-key (request_id: req_011ChgkmB5AsGg5ve9GwK9Bk, path: /v1/messages, type: authentication_error)",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChgkmBXDPYxmu1jcbyGen, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChgkmBv2QXWxb3WB2D5pb, path: /v1/messages, type: authentication_error)"
+    "regime-ai: 401 invalid x-api-key (request_id: req_011ChgmZFeHWPtFLpSaTAoaR, path: /v1/messages, type: authentication_error)",
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChgmZG6pXZSKoB92dVLco, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChgmZGW8sHuGfUVYyU4ZR, path: /v1/messages, type: authentication_error)"
   ]
 }
