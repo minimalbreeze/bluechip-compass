@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T15:05:33.970Z",
+  "asOf": "2026-12-04T15:16:01.205Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -24,39 +24,39 @@
       "chg": -0.6,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T15:05:15.000Z"
+      "time": "2026-12-04T15:15:40.000Z"
     },
     "^GSPC": {
-      "price": 7318.72,
+      "price": 7311.17,
       "prev": 7405.97998046875,
+      "chg": -1.28,
+      "prevDay": "2026-12-03",
+      "basis": "prev-close-bar",
+      "time": "2026-12-04T15:15:50.000Z"
+    },
+    "^IXIC": {
+      "price": 24143.729,
+      "prev": 24773.01953125,
+      "chg": -2.54,
+      "prevDay": "2026-12-03",
+      "basis": "prev-close-bar",
+      "time": "2026-12-04T15:15:48.000Z"
+    },
+    "^VIX": {
+      "price": 20.62,
+      "prev": 18.459999084472656,
+      "chg": 11.7,
+      "prevDay": "2026-12-03",
+      "basis": "prev-close-bar",
+      "time": "2026-12-04T15:00:46.000Z"
+    },
+    "^TNX": {
+      "price": 5.016,
+      "prev": 5.076000213623047,
       "chg": -1.18,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T15:05:21.000Z"
-    },
-    "^IXIC": {
-      "price": 24199.88,
-      "prev": 24773.01953125,
-      "chg": -2.31,
-      "prevDay": "2026-12-03",
-      "basis": "prev-close-bar",
-      "time": "2026-12-04T15:05:15.000Z"
-    },
-    "^VIX": {
-      "price": 21.25,
-      "prev": 18.459999084472656,
-      "chg": 15.11,
-      "prevDay": "2026-12-03",
-      "basis": "prev-close-bar",
-      "time": "2026-12-04T14:50:16.000Z"
-    },
-    "^TNX": {
-      "price": 4.998,
-      "prev": 5.076000213623047,
-      "chg": -1.54,
-      "prevDay": "2026-12-03",
-      "basis": "prev-close-bar",
-      "time": "2026-12-04T14:50:14.000Z"
+      "time": "2026-12-04T15:00:44.000Z"
     }
   },
   "fx": {
@@ -87,32 +87,32 @@
       "chg3m": -1.61
     },
     "^GSPC": {
-      "last": 7317.25,
+      "last": 7312.11,
       "low52": 6343.72,
       "high52": 7818.93,
-      "pct52": 0.66,
-      "chg3m": -4.64
+      "pct52": 0.656,
+      "chg3m": -4.71
     },
     "^IXIC": {
-      "last": 24189.71,
+      "last": 24143.73,
       "low52": 20794.64,
       "high52": 27599.79,
-      "pct52": 0.499,
-      "chg3m": -8.45
+      "pct52": 0.492,
+      "chg3m": -8.62
     },
     "^VIX": {
-      "last": 21.25,
+      "last": 20.62,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.347,
-      "chg3m": 29.1
+      "pct52": 0.319,
+      "chg3m": 25.27
     },
     "^TNX": {
-      "last": 5,
+      "last": 5.02,
       "low52": 3.96,
       "high52": 5.31,
-      "pct52": 0.768,
-      "chg3m": 4
+      "pct52": 0.781,
+      "chg3m": 4.37
     }
   },
   "regime": {
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 invalid x-api-key (request_id: req_011ChgthuLyeNvhBDL8VWt5v, path: /v1/messages, type: authentication_error)"
+    "staleWhy": "401 invalid x-api-key (request_id: req_011ChguW8yJkyvZ62EfufKD6, path: /v1/messages, type: authentication_error)"
   },
   "stocks": {
     "kr": {
@@ -260,108 +260,108 @@
     },
     "us": {
       "MSFT": {
-        "price": 457.05,
+        "price": 455.47,
         "prev": 467.1099853515625,
-        "chg": -2.15,
+        "chg": -2.49,
         "prevDay": "2026-12-03",
         "basis": "prev-close-bar",
-        "time": "2026-12-04T15:05:30.000Z"
+        "time": "2026-12-04T15:15:59.000Z"
       },
       "AAPL": {
-        "price": 348.09,
+        "price": 347.59,
         "prev": 346.8500061035156,
-        "chg": 0.36,
+        "chg": 0.21,
         "prevDay": "2026-12-03",
         "basis": "prev-close-bar",
-        "time": "2026-12-04T15:05:31.000Z"
+        "time": "2026-12-04T15:15:59.000Z"
       },
       "GOOGL": {
-        "price": 286.29,
+        "price": 287.05,
         "prev": 291.7099914550781,
-        "chg": -1.86,
+        "chg": -1.6,
         "prevDay": "2026-12-03",
         "basis": "prev-close-bar",
-        "time": "2026-12-04T15:05:32.000Z"
+        "time": "2026-12-04T15:15:59.000Z"
       },
       "BRK.B": {
-        "price": 581.36,
+        "price": 583.1,
         "prev": 574.4600219726562,
-        "chg": 1.2,
+        "chg": 1.5,
         "prevDay": "2026-12-03",
         "basis": "prev-close-bar",
-        "time": "2026-12-04T15:05:32.000Z"
+        "time": "2026-12-04T15:15:56.000Z"
       },
       "V": {
-        "price": 434.51,
+        "price": 434.91,
         "prev": 430.3299865722656,
-        "chg": 0.97,
+        "chg": 1.06,
         "prevDay": "2026-12-03",
         "basis": "prev-close-bar",
-        "time": "2026-12-04T15:05:31.000Z"
+        "time": "2026-12-04T15:15:58.000Z"
       },
       "JNJ": {
-        "price": 269.47,
+        "price": 269.85,
         "prev": 264.3800048828125,
-        "chg": 1.93,
+        "chg": 2.07,
         "prevDay": "2026-12-03",
         "basis": "prev-close-bar",
-        "time": "2026-12-04T15:05:29.000Z"
+        "time": "2026-12-04T15:15:56.000Z"
       },
       "PG": {
-        "price": 177.685,
+        "price": 177.7,
         "prev": 175.14999389648438,
+        "chg": 1.46,
+        "prevDay": "2026-12-03",
+        "basis": "prev-close-bar",
+        "time": "2026-12-04T15:15:52.000Z"
+      },
+      "KO": {
+        "price": 95.69,
+        "prev": 94.8499984741211,
+        "chg": 0.89,
+        "prevDay": "2026-12-03",
+        "basis": "prev-close-bar",
+        "time": "2026-12-04T15:15:58.000Z"
+      },
+      "COST": {
+        "price": 1113.15,
+        "prev": 1095.260009765625,
+        "chg": 1.63,
+        "prevDay": "2026-12-03",
+        "basis": "prev-close-bar",
+        "time": "2026-12-04T15:15:52.000Z"
+      },
+      "WM": {
+        "price": 245.64,
+        "prev": 242.1199951171875,
         "chg": 1.45,
         "prevDay": "2026-12-03",
         "basis": "prev-close-bar",
-        "time": "2026-12-04T15:05:27.000Z"
-      },
-      "KO": {
-        "price": 95.52,
-        "prev": 94.8499984741211,
-        "chg": 0.71,
-        "prevDay": "2026-12-03",
-        "basis": "prev-close-bar",
-        "time": "2026-12-04T15:05:31.000Z"
-      },
-      "COST": {
-        "price": 1111.42,
-        "prev": 1095.260009765625,
-        "chg": 1.48,
-        "prevDay": "2026-12-03",
-        "basis": "prev-close-bar",
-        "time": "2026-12-04T15:05:27.000Z"
-      },
-      "WM": {
-        "price": 245.52,
-        "prev": 242.1199951171875,
-        "chg": 1.4,
-        "prevDay": "2026-12-03",
-        "basis": "prev-close-bar",
-        "time": "2026-12-04T15:05:29.000Z"
+        "time": "2026-12-04T15:15:56.000Z"
       },
       "LIN": {
-        "price": 530.605,
+        "price": 531.23,
         "prev": 528.1400146484375,
-        "chg": 0.47,
+        "chg": 0.59,
         "prevDay": "2026-12-03",
         "basis": "prev-close-bar",
-        "time": "2026-12-04T15:05:21.000Z"
+        "time": "2026-12-04T15:15:59.000Z"
       },
       "XOM": {
-        "price": 161.73,
+        "price": 161.59,
         "prev": 161.3699951171875,
-        "chg": 0.22,
+        "chg": 0.14,
         "prevDay": "2026-12-03",
         "basis": "prev-close-bar",
-        "time": "2026-12-04T15:05:32.000Z"
+        "time": "2026-12-04T15:15:58.000Z"
       },
       "NVDA": {
-        "price": 138.39,
+        "price": 137.75,
         "prev": 150.57000732421875,
-        "chg": -8.09,
+        "chg": -8.51,
         "prevDay": "2026-12-03",
         "basis": "prev-close-bar",
-        "time": "2026-12-04T15:05:32.000Z"
+        "time": "2026-12-04T15:15:59.000Z"
       }
     }
   },
@@ -436,11 +436,11 @@
     ],
     "us": [
       {
-        "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
+        "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
         "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
         "source": "CNBC",
-        "date": "Fri, 04 Dec 2026 14:39:57 GMT",
-        "ko": "11월 일자리 시장이 6,000개 감소하며 침체, 연준의 전망을 어둡게 함",
+        "date": "Fri, 04 Dec 2026 15:13:17 GMT",
+        "ko": "11월 고용 시장, '충격적인' 6,000명 감소로 급격히 위축되며 연준의 전망을 어둡게 하다",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -448,11 +448,11 @@
         "by": "rules"
       },
       {
-        "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
-        "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+        "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+        "link": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Fri, 04 Dec 2026 14:59:00 GMT",
-        "ko": "Nvidia의 주가가 하락한 가운데, 해당 기업이 분기 보고서 제출 기한을 놓칠 수 있다는 보도가 나옴",
+        "date": "Fri, 04 Dec 2026 15:03:00 GMT",
+        "ko": "OpenAI의 재정에 대한 새로운 의문이 제기되면서 Nvidia, Oracle 및 기타 AI 주가가 하락했습니다.",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -472,11 +472,11 @@
         "by": "rules"
       },
       {
-        "title": "There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem",
-        "link": "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories",
+        "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+        "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Fri, 04 Dec 2026 14:47:00 GMT",
-        "ko": "이제 주식 시장 랠리에 베팅할 수 있는 '매수' 신호가 충분하지만, 한 가지 문제가 있습니다.",
+        "date": "Fri, 04 Dec 2026 14:59:00 GMT",
+        "ko": "Nvidia의 주가가 하락한 가운데, 해당 기업이 분기 보고서 제출 기한을 놓칠 수 있다는 보도가 나옴",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -496,11 +496,11 @@
         "by": "rules"
       },
       {
-        "title": "A new memory stock could soon be headed to the U.S. market",
-        "link": "https://www.marketwatch.com/story/a-new-memory-stock-could-soon-be-headed-to-the-u-s-market-4d6e875e?mod=mw_rss_topstories",
+        "title": "There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem",
+        "link": "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Fri, 04 Dec 2026 14:29:00 GMT",
-        "ko": "새로운 메모리 주식이 곧 미국 시장에 상장될 수 있습니다.",
+        "date": "Fri, 04 Dec 2026 14:47:00 GMT",
+        "ko": "이제 주식 시장 랠리에 베팅할 수 있는 '매수' 신호가 충분하지만, 한 가지 문제가 있습니다.",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -511,8 +511,6 @@
   },
   "newsBy": "rules",
   "trCache": {
-    "Wholesale prices rose 0.3% in October, putting annual rate at 6.5%, the highest in nearly four years": "10월 도매물가 0.3% 상승, 연간 상승률 6.5%로 4년 만에 최고치 기록",
-    "14 dividend stocks selected for long-term growth": "장기 성장을 위해 선정된 14개의 배당주",
     "Nvidia’s stock is on a losing streak not seen in 14 years. What comes next?": "Nvidia의 주가는 14년 만에 최악의 하락세를 보이고 있습니다. 다음은 무엇일까요?",
     "How low does Nvidia’s stock need to go before it’s a screaming bargain?": "Nvidia 주가가 엄청난 저렴한 가격이 되려면 얼마나 더 내려가야 할까요?",
     "Washington’s efforts to block Beijing’s access to Nvidia chips could spark a ‘short-lived U.S.-China trade war’ that rattles markets": "워싱턴이 베이징의 엔비디아 칩 접근을 차단하려는 시도는 시장을 뒤흔드는 '단기적인 미-중 무역 전쟁'을 촉발할 수 있습니다.",
@@ -810,7 +808,9 @@
     "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed": "11월 일자리 시장이 6,000개 감소하며 침체, 연준의 전망을 어둡게 함",
     "A new memory stock could soon be headed to the U.S. market": "새로운 메모리 주식이 곧 미국 시장에 상장될 수 있습니다.",
     "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline": "Nvidia의 주가가 하락한 가운데, 해당 기업이 분기 보고서 제출 기한을 놓칠 수 있다는 보도가 나옴",
-    "There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem": "이제 주식 시장 랠리에 베팅할 수 있는 '매수' 신호가 충분하지만, 한 가지 문제가 있습니다."
+    "There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem": "이제 주식 시장 랠리에 베팅할 수 있는 '매수' 신호가 충분하지만, 한 가지 문제가 있습니다.",
+    "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed": "11월 고용 시장, '충격적인' 6,000명 감소로 급격히 위축되며 연준의 전망을 어둡게 하다",
+    "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances": "OpenAI의 재정에 대한 새로운 의문이 제기되면서 Nvidia, Oracle 및 기타 AI 주가가 하락했습니다."
   },
   "nvCache": {
     "https://www.mk.co.kr/news/economy/12175134": {
@@ -2969,7 +2969,7 @@
       "2026-12-01": 7409.41,
       "2026-12-02": 7401.26,
       "2026-12-03": 7405.98,
-      "2026-12-04": 7318.72
+      "2026-12-04": 7311.17
     },
     "^IXIC": {
       "2026-11-23": 24089.559,
@@ -2983,7 +2983,7 @@
       "2026-12-01": 24796.455,
       "2026-12-02": 24689.012,
       "2026-12-03": 24773.02,
-      "2026-12-04": 24199.88
+      "2026-12-04": 24143.729
     },
     "^VIX": {
       "2026-11-23": 26.62,
@@ -2997,7 +2997,7 @@
       "2026-12-01": 19.39,
       "2026-12-02": 18.38,
       "2026-12-03": 18.46,
-      "2026-12-04": 21.25
+      "2026-12-04": 20.62
     },
     "^TNX": {
       "2026-11-23": 4.918,
@@ -3011,7 +3011,7 @@
       "2026-12-01": 5.054,
       "2026-12-02": 5.076,
       "2026-12-03": 5.0759997,
-      "2026-12-04": 4.998
+      "2026-12-04": 5.016
     },
     "105560.KS": {
       "2026-11-24": 151400,
@@ -3207,7 +3207,7 @@
       "2026-12-01": 476.62,
       "2026-12-02": 476.54,
       "2026-12-03": 467.11,
-      "2026-12-04": 457.05
+      "2026-12-04": 455.47
     },
     "AAPL": {
       "2026-11-23": 349.08,
@@ -3221,7 +3221,7 @@
       "2026-12-01": 350.735,
       "2026-12-02": 350.95,
       "2026-12-03": 346.85,
-      "2026-12-04": 348.09
+      "2026-12-04": 347.59
     },
     "GOOGL": {
       "2026-11-23": 282.1,
@@ -3235,7 +3235,7 @@
       "2026-12-01": 300.432,
       "2026-12-02": 291.63,
       "2026-12-03": 291.71,
-      "2026-12-04": 286.29
+      "2026-12-04": 287.05
     },
     "BRK.B": {
       "2026-08-29": 505,
@@ -3256,7 +3256,7 @@
       "2026-12-01": 426.385,
       "2026-12-02": 433.11,
       "2026-12-03": 430.33,
-      "2026-12-04": 434.51
+      "2026-12-04": 434.91
     },
     "JNJ": {
       "2026-11-23": 270.05,
@@ -3270,7 +3270,7 @@
       "2026-12-01": 268.45,
       "2026-12-02": 267.53,
       "2026-12-03": 264.38,
-      "2026-12-04": 269.47
+      "2026-12-04": 269.85
     },
     "PG": {
       "2026-11-23": 169.6,
@@ -3284,7 +3284,7 @@
       "2026-12-01": 171.46,
       "2026-12-02": 174.32,
       "2026-12-03": 175.15,
-      "2026-12-04": 177.685
+      "2026-12-04": 177.7
     },
     "KO": {
       "2026-11-23": 95.88,
@@ -3298,7 +3298,7 @@
       "2026-12-01": 94.13,
       "2026-12-02": 94.58,
       "2026-12-03": 94.85,
-      "2026-12-04": 95.52
+      "2026-12-04": 95.69
     },
     "COST": {
       "2026-11-23": 1097.91,
@@ -3312,7 +3312,7 @@
       "2026-12-01": 1072.96,
       "2026-12-02": 1090.29,
       "2026-12-03": 1095.26,
-      "2026-12-04": 1111.42
+      "2026-12-04": 1113.15
     },
     "WM": {
       "2026-11-23": 240.59,
@@ -3326,7 +3326,7 @@
       "2026-12-01": 242.23,
       "2026-12-02": 244.45,
       "2026-12-03": 242.12,
-      "2026-12-04": 245.52
+      "2026-12-04": 245.64
     },
     "LIN": {
       "2026-11-23": 517,
@@ -3340,7 +3340,7 @@
       "2026-12-01": 523.15,
       "2026-12-02": 523.16,
       "2026-12-03": 528.14,
-      "2026-12-04": 530.605
+      "2026-12-04": 531.23
     },
     "XOM": {
       "2026-11-23": 156.9,
@@ -3354,7 +3354,7 @@
       "2026-12-01": 162.445,
       "2026-12-02": 163.06,
       "2026-12-03": 161.37,
-      "2026-12-04": 161.73
+      "2026-12-04": 161.59
     },
     "NVDA": {
       "2026-11-23": 165.05,
@@ -3368,7 +3368,7 @@
       "2026-12-01": 156.425,
       "2026-12-02": 151.72,
       "2026-12-03": 150.57,
-      "2026-12-04": 138.39
+      "2026-12-04": 137.75
     },
     "BRK-B": {
       "2026-11-23": 572.36,
@@ -3382,13 +3382,13 @@
       "2026-12-01": 576.9,
       "2026-12-02": 575.96,
       "2026-12-03": 574.46,
-      "2026-12-04": 581.36
+      "2026-12-04": 583.1
     }
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 invalid x-api-key (request_id: req_011ChgthuLyeNvhBDL8VWt5v, path: /v1/messages, type: authentication_error)",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChgthupkKjEeovbYMiQhq, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011Chgthv6N7oafYxsGJUfdz, path: /v1/messages, type: authentication_error)"
+    "regime-ai: 401 invalid x-api-key (request_id: req_011ChguW8yJkyvZ62EfufKD6, path: /v1/messages, type: authentication_error)",
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChguW9QLj3ZJbnFNrAjbQ, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChguW9kw4GgMiVBXLWd8x, path: /v1/messages, type: authentication_error)"
   ]
 }
