@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T13:31:48.907Z",
+  "asOf": "2026-12-04T13:42:17.285Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-04T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1314.98,
+      "price": 1315.12,
       "prev": 1325.5799560546875,
-      "chg": -0.8,
+      "chg": -0.79,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T13:31:37.000Z"
+      "time": "2026-12-04T13:41:57.000Z"
     },
     "^GSPC": {
       "price": 7405.98,
@@ -43,24 +43,24 @@
       "time": "2026-12-03T22:15:59.000Z"
     },
     "^VIX": {
-      "price": 20.04,
+      "price": 19.93,
       "prev": 18.459999084472656,
-      "chg": 8.56,
+      "chg": 7.96,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T13:16:31.000Z"
+      "time": "2026-12-04T13:27:01.000Z"
     },
     "^TNX": {
-      "price": 5.0759997,
+      "price": 5.0740004,
       "prev": 5.076000213623047,
-      "chg": 0,
+      "chg": -0.04,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-03T19:59:55.000Z"
+      "time": "2026-12-04T13:26:54.000Z"
     }
   },
   "fx": {
-    "low52": 1314.98,
+    "low52": 1315.12,
     "high52": 1554.48,
     "pct": 0
   },
@@ -80,11 +80,11 @@
       "chg3m": -9.97
     },
     "KRW=X": {
-      "last": 1314.98,
-      "low52": 1314.98,
+      "last": 1315.12,
+      "low52": 1315.12,
       "high52": 1554.48,
       "pct52": 0,
-      "chg3m": -1.81
+      "chg3m": -1.8
     },
     "^GSPC": {
       "last": 7405.98,
@@ -101,18 +101,18 @@
       "chg3m": -6.54
     },
     "^VIX": {
-      "last": 20.04,
+      "last": 19.93,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.293,
-      "chg3m": 21.75
+      "pct52": 0.288,
+      "chg3m": 21.08
     },
     "^TNX": {
-      "last": 5.08,
+      "last": 5.07,
       "low52": 3.96,
       "high52": 5.31,
-      "pct52": 0.826,
-      "chg3m": 6.1
+      "pct52": 0.823,
+      "chg3m": 5.53
     }
   },
   "regime": {
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 invalid x-api-key (request_id: req_011ChgmZFeHWPtFLpSaTAoaR, path: /v1/messages, type: authentication_error)"
+    "staleWhy": "401 invalid x-api-key (request_id: req_011ChgnMaJUrXyJ4j7SufWZp, path: /v1/messages, type: authentication_error)"
   },
   "stocks": {
     "kr": {
@@ -436,35 +436,35 @@
     ],
     "us": [
       {
+        "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
+        "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+        "source": "CNBC",
+        "date": "Fri, 04 Dec 2026 13:35:39 GMT",
+        "ko": "11월 미국 비농업 부문 고용이 예상치 못한 6,000명 감소, 실업률은 4% 기록",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
+        "link": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "date": "Fri, 04 Dec 2026 13:31:00 GMT",
+        "ko": "뱅크오브아메리카(Bank of America)의 한 전략가는 채권 수익률이 2008년 금융 위기와 일본의 부동산 폭락에 앞서 나타났던 경고 신호를 보내고 있다고 말합니다.",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
         "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
         "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
         "source": "CNBC",
         "date": "Fri, 04 Dec 2026 06:03:37 GMT",
         "ko": "인플레이션 위험이 높아짐에 따라 인도 중앙은행이 예상보다 큰 폭인 50베이시스포인트(bp)만큼 금리를 인상했습니다.",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
-        "link": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "date": "Fri, 04 Dec 2026 12:48:00 GMT",
-        "ko": "현재 주식시장에 다가오는 금리 인상 러시의 의미",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "The big November jobs report will be released Friday. Here's what to expect",
-        "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-        "source": "CNBC",
-        "date": "Thu, 03 Dec 2026 21:28:10 GMT",
-        "ko": "11월 고용 보고서가 금요일에 발표됩니다. 다음과 같은 내용을 기대할 수 있습니다.",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -484,11 +484,11 @@
         "by": "rules"
       },
       {
-        "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-        "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+        "title": "The big November jobs report will be released Friday. Here's what to expect",
+        "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
         "source": "CNBC",
-        "date": "Fri, 04 Dec 2026 13:25:44 GMT",
-        "ko": "트럼프 대통령, 연준 회의에 앞서 워시로부터 전화 통화를 받았다고 밝혀",
+        "date": "Thu, 03 Dec 2026 21:28:10 GMT",
+        "ko": "11월 고용 보고서가 금요일에 발표됩니다. 다음과 같은 내용을 기대할 수 있습니다.",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -511,8 +511,6 @@
   },
   "newsBy": "rules",
   "trCache": {
-    "Bond yields just saw their biggest surge since 2022 as expectations grow for more Fed rate hikes": "연준의 추가 금리 인상에 대한 기대가 커지면서 채권 수익률이 2022년 이후 가장 큰 폭으로 상승했습니다.",
-    "The Fed expected rate cuts this year. Now it’s bracing for another inflation fight": "연준은 올해 금리 인하를 예상했습니다. 이제 또 다른 인플레이션과의 싸움을 준비하고 있습니다.",
     "Earnings growth is set to peter out — but not the bull market, says Goldman Sachs. Here’s what the firm recommends.": "골드만삭스는 이익 성장은 둔화될 것으로 예상되지만, 강세장은 지속될 것이라고 밝혔습니다. 다음은 이 회사가 추천하는 내용입니다.",
     "Profit surprises are normalizing — and that may signal a healthier stock market, say Citi strategists": "Citi 전략가들은 이익 서프라이즈가 정상화되고 있으며, 이는 더 건전한 주식 시장을 시사할 수 있다고 말합니다.",
     "Nvidia has shed nearly $500 billion in market value this week. It’s still a $4 trillion AI behemoth.": "Nvidia는 이번 주에 시가총액이 약 5,000억 달러 감소했습니다. 그럼에도 불구하고 여전히 4조 달러 규모의 AI 거대 기업입니다.",
@@ -810,7 +808,9 @@
     "Cybersecurity stocks rallied on encryption warnings — but these analysts warn the revenue boost won’t follow": "암호화 경고에 힘입어 사이버 보안주가 상승했지만, 애널리스트들은 매출 증가가 뒤따르지 않을 것이라고 경고합니다.",
     "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now": "현재 주식시장에 다가오는 금리 인상 러시의 의미",
     "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.": "젠슨 황은 어려운 상황에 처해 있었습니다. 강력한 고용 지표가 월스트리트를 긴장시킬 수 있는 이유.",
-    "Micron’s stock tends to look cheapest right before a bust. Is this time different?": "Micron의 주가는 폭락 직전에 가장 저렴해 보이는 경향이 있습니다. 이번에는 다를까요?"
+    "Micron’s stock tends to look cheapest right before a bust. Is this time different?": "Micron의 주가는 폭락 직전에 가장 저렴해 보이는 경향이 있습니다. 이번에는 다를까요?",
+    "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%": "11월 미국 비농업 부문 고용이 예상치 못한 6,000명 감소, 실업률은 4% 기록",
+    "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist": "뱅크오브아메리카(Bank of America)의 한 전략가는 채권 수익률이 2008년 금융 위기와 일본의 부동산 폭락에 앞서 나타났던 경고 신호를 보내고 있다고 말합니다."
   },
   "nvCache": {
     "https://www.mk.co.kr/news/economy/12175134": {
@@ -2955,7 +2955,7 @@
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
       "2026-12-03": 1317.46,
-      "2026-12-04": 1314.98
+      "2026-12-04": 1315.12
     },
     "^GSPC": {
       "2026-11-23": 7237.17,
@@ -2997,7 +2997,7 @@
       "2026-12-01": 19.39,
       "2026-12-02": 18.38,
       "2026-12-03": 18.46,
-      "2026-12-04": 20.04
+      "2026-12-04": 19.93
     },
     "^TNX": {
       "2026-11-23": 4.918,
@@ -3011,7 +3011,7 @@
       "2026-12-01": 5.054,
       "2026-12-02": 5.076,
       "2026-12-03": 5.0759997,
-      "2026-12-04": 5.0759997
+      "2026-12-04": 5.0740004
     },
     "105560.KS": {
       "2026-11-23": 143700,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 invalid x-api-key (request_id: req_011ChgmZFeHWPtFLpSaTAoaR, path: /v1/messages, type: authentication_error)",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChgmZG6pXZSKoB92dVLco, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChgmZGW8sHuGfUVYyU4ZR, path: /v1/messages, type: authentication_error)"
+    "regime-ai: 401 invalid x-api-key (request_id: req_011ChgnMaJUrXyJ4j7SufWZp, path: /v1/messages, type: authentication_error)",
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChgnMasDZZt7oBrwJgNA4, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChgnMb8M8yeZ72cTvyEnf, path: /v1/messages, type: authentication_error)"
   ]
 }
