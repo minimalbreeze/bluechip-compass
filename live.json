@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T22:05:56.743Z",
+  "asOf": "2026-12-04T23:06:22.404Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -24,7 +24,7 @@
       "chg": -0.57,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T22:00:00.000Z"
+      "time": "2026-12-04T22:29:29.000Z"
     },
     "^GSPC": {
       "price": 7297.07,
@@ -40,7 +40,7 @@
       "chg": -2.37,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T22:05:48.000Z"
+      "time": "2026-12-04T22:15:59.000Z"
     },
     "^VIX": {
       "price": 21.67,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 invalid x-api-key (request_id: req_011ChhSmBFFmhccwYvWRoUoj, path: /v1/messages, type: authentication_error)"
+    "staleWhy": "401 invalid x-api-key (request_id: req_011ChhXNSZSYDbagYzkG8bAL, path: /v1/messages, type: authentication_error)"
   },
   "stocks": {
     "kr": {
@@ -368,6 +368,39 @@
   "news": {
     "kr": [
       {
+        "title": "[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나",
+        "link": "https://www.yna.co.kr/view/AKR20261205016000002",
+        "source": "연합뉴스",
+        "date": "Sat, 5 Dec 2026 07:57:12 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
+        "link": "https://www.hankyung.com/article/2026120509717",
+        "source": "한국경제",
+        "date": "Sat, 05 Dec 2026 07:08:25 +0900",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "company",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "증권맨이 최고란 말, 나온지 얼마됐다고…석 달 만에 증권사 순익 60% 뚝",
+        "link": "https://www.mk.co.kr/news/stock/12226639",
+        "source": "매일경제",
+        "date": "Fri, 04 Dec 2026 22:12:21 +09:00",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
         "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
         "link": "https://www.yna.co.kr/view/AKR20261205007500071",
         "source": "연합뉴스",
@@ -386,39 +419,6 @@
         "act": "none",
         "lasting": "temporary",
         "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "증권맨이 최고란 말, 나온지 얼마됐다고…석 달 만에 증권사 순익 60% 뚝",
-        "link": "https://www.mk.co.kr/news/stock/12226639",
-        "source": "매일경제",
-        "date": "Fri, 04 Dec 2026 22:12:21 +09:00",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "F&F \"센트로이드서 테일러메이드 주식양도 통지…우선매수 검토\"",
-        "link": "https://www.yna.co.kr/view/AKR20261204168700030",
-        "source": "연합뉴스",
-        "date": "Fri, 4 Dec 2026 19:40:10 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "\"고용 감소에도 12월 금리 올린다\"…두 차례 추가 인상 가능성은 약화 [Fed 워치]",
-        "link": "https://www.hankyung.com/article/202612050906i",
-        "source": "한국경제",
-        "date": "Sat, 05 Dec 2026 01:04:45 +0900",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -448,11 +448,10 @@
         "by": "rules"
       },
       {
-        "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
-        "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
+        "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+        "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Fri, 04 Dec 2026 21:45:00 GMT",
-        "ko": "한 펀드 매니저가 말하길, 이 3가지 주식은 번창하는 헬스케어 부문에서 유망한 투자 대상으로 보인다고 합니다.",
+        "date": "Fri, 04 Dec 2026 22:28:00 GMT",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -472,11 +471,11 @@
         "by": "rules"
       },
       {
-        "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
-        "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+        "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+        "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "date": "Fri, 04 Dec 2026 21:44:00 GMT",
-        "ko": "Nvidia의 주가가 하락한 가운데, 해당 기업이 분기 보고서 제출 기한을 놓칠 수 있다는 보도가 나옴",
+        "date": "Fri, 04 Dec 2026 21:45:00 GMT",
+        "ko": "한 펀드 매니저가 말하길, 이 3가지 주식은 번창하는 헬스케어 부문에서 유망한 투자 대상으로 보인다고 합니다.",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -3387,8 +3386,9 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 invalid x-api-key (request_id: req_011ChhSmBFFmhccwYvWRoUoj, path: /v1/messages, type: authentication_error)",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChhSmBoEo1ZfYbkqayS9B, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChhSmCBYqkwXGj7P5g37g, path: /v1/messages, type: authentication_error)"
+    "translate: HTTP 429",
+    "regime-ai: 401 invalid x-api-key (request_id: req_011ChhXNSZSYDbagYzkG8bAL, path: /v1/messages, type: authentication_error)",
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChhXNT3TgB4JKhs2zQx9t, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChhXNTUGHwKzJCEXbrqcx, path: /v1/messages, type: authentication_error)"
   ]
 }
