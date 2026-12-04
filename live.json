@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T10:52:11.474Z",
+  "asOf": "2026-12-04T11:52:35.710Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -8,7 +8,7 @@
       "chg": -5.01,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T06:32:50.000Z"
+      "time": "2026-12-04T11:05:40.000Z"
     },
     "^KQ11": {
       "price": 711.39,
@@ -16,15 +16,15 @@
       "chg": -5.92,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T06:33:00.000Z"
+      "time": "2026-12-04T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1322.69,
+      "price": 1321.1,
       "prev": 1325.5799560546875,
-      "chg": -0.22,
+      "chg": -0.34,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T10:52:02.000Z"
+      "time": "2026-12-04T11:52:20.000Z"
     },
     "^GSPC": {
       "price": 7405.98,
@@ -43,12 +43,12 @@
       "time": "2026-12-03T22:15:59.000Z"
     },
     "^VIX": {
-      "price": 20.47,
+      "price": 20.11,
       "prev": 18.459999084472656,
-      "chg": 10.89,
+      "chg": 8.94,
       "prevDay": "2026-12-03",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T10:37:01.000Z"
+      "time": "2026-12-04T11:37:16.000Z"
     },
     "^TNX": {
       "price": 5.0759997,
@@ -60,9 +60,9 @@
     }
   },
   "fx": {
-    "low52": 1321.76,
+    "low52": 1321.1,
     "high52": 1554.48,
-    "pct": 0.004
+    "pct": 0
   },
   "hist": {
     "^KS11": {
@@ -80,11 +80,11 @@
       "chg3m": -9.97
     },
     "KRW=X": {
-      "last": 1322.69,
-      "low52": 1321.76,
+      "last": 1321.1,
+      "low52": 1321.1,
       "high52": 1554.48,
-      "pct52": 0.004,
-      "chg3m": -1.23
+      "pct52": 0,
+      "chg3m": -1.35
     },
     "^GSPC": {
       "last": 7405.98,
@@ -101,11 +101,11 @@
       "chg3m": -6.54
     },
     "^VIX": {
-      "last": 20.47,
+      "last": 20.11,
       "low52": 13.47,
       "high52": 35.89,
-      "pct52": 0.312,
-      "chg3m": 24.36
+      "pct52": 0.296,
+      "chg3m": 22.17
     },
     "^TNX": {
       "last": 5.08,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 invalid x-api-key (request_id: req_011ChgZPG3vwARgT7uMCtnZk, path: /v1/messages, type: authentication_error)"
+    "staleWhy": "401 invalid x-api-key (request_id: req_011ChgdzRZbx4EbHjDHWS1i2, path: /v1/messages, type: authentication_error)"
   },
   "stocks": {
     "kr": {
@@ -390,13 +390,13 @@
         "by": "rules"
       },
       {
-        "title": "반도체 투심 급반전 … 오전에 3% 오르던 코스피, 오후엔 매도 사이드카",
-        "link": "https://www.mk.co.kr/news/stock/12226408",
+        "title": "버핏도 처음엔 ‘싼 주식’만 찾았다…우리가 몰랐던 ‘투자의 전설’ [버핏100]",
+        "link": "https://www.mk.co.kr/news/stock/12226575",
         "source": "매일경제",
-        "date": "Fri, 04 Dec 2026 17:41:04 +09:00",
+        "date": "Fri, 04 Dec 2026 20:41:13 +09:00",
         "act": "none",
         "lasting": "temporary",
-        "scope": "market",
+        "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -423,10 +423,10 @@
         "by": "rules"
       },
       {
-        "title": "바닥으로 떨어진 거래 … 코스닥은 '반의 반토막'",
-        "link": "https://www.mk.co.kr/news/stock/12226402",
+        "title": "반도체 투심 급반전 … 오전에 3% 오르던 코스피, 오후엔 매도 사이드카",
+        "link": "https://www.mk.co.kr/news/stock/12226408",
         "source": "매일경제",
-        "date": "Fri, 04 Dec 2026 17:39:56 +09:00",
+        "date": "Fri, 04 Dec 2026 17:41:04 +09:00",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -448,6 +448,30 @@
         "by": "rules"
       },
       {
+        "title": "Cybersecurity stocks rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
+        "link": "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "date": "Fri, 04 Dec 2026 11:26:00 GMT",
+        "ko": "암호화 경고에 힘입어 사이버 보안주가 상승했지만, 애널리스트들은 매출 증가가 뒤따르지 않을 것이라고 경고합니다.",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "company",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "The big November jobs report will be released Friday. Here's what to expect",
+        "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+        "source": "CNBC",
+        "date": "Thu, 03 Dec 2026 21:28:10 GMT",
+        "ko": "11월 고용 보고서가 금요일에 발표됩니다. 다음과 같은 내용을 기대할 수 있습니다.",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
         "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
         "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
         "source": "MarketWatch",
@@ -460,11 +484,11 @@
         "by": "rules"
       },
       {
-        "title": "The big November jobs report will be released Friday. Here's what to expect",
-        "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+        "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+        "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
         "source": "CNBC",
-        "date": "Thu, 03 Dec 2026 21:28:10 GMT",
-        "ko": "11월 고용 보고서가 금요일에 발표됩니다. 다음과 같은 내용을 기대할 수 있습니다.",
+        "date": "Thu, 03 Dec 2026 22:50:01 GMT",
+        "ko": "트럼프 대통령, 연준 회의에 앞서 워시로부터 전화 통화를 받았다고 밝혀",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -482,36 +506,11 @@
         "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
-      },
-      {
-        "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-        "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-        "source": "CNBC",
-        "date": "Thu, 03 Dec 2026 22:50:01 GMT",
-        "ko": "트럼프 대통령, 연준 회의에 앞서 워시로부터 전화 통화를 받았다고 밝혀",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-        "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "date": "Fri, 04 Dec 2026 00:17:00 GMT",
-        "ko": "Nvidia의 젠슨 황 CEO가 비판을 받고 있으며 AI 변동성이 커지고 있습니다. S&P 500이 실제로 얼마나 영향을 받고 있는지 알아보겠습니다.",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
       }
     ]
   },
   "newsBy": "rules",
   "trCache": {
-    "U.S. inflation is already bad enough. It might get worse.": "미국의 인플레이션은 이미 충분히 심각합니다. 상황이 더 악화될 수도 있습니다.",
     "Nvidia’s stock selloff may be just beginning, even after shedding 30% from its peak": "엔비디아 주식 매도세는 최고가 대비 30% 하락한 후에도 이제 막 시작되었을 수 있습니다.",
     "The 10 best stocks for a year-end momentum trade": "연말 모멘텀 거래를 위한 10대 우량주",
     "The S&P 500 is shrugging off Nvidia’s selloff this week. Here’s what’s keeping the rest of the market afloat.": "S&P 500 지수는 이번 주 엔비디아의 매도세를 딛고 일어서고 있습니다. 다음은 시장의 나머지 부분을 지탱하고 있는 요소입니다.",
@@ -810,7 +809,8 @@
     "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.": "Nvidia의 젠슨 황 CEO가 비판을 받고 있으며 AI 변동성이 커지고 있습니다. S&P 500이 실제로 얼마나 영향을 받고 있는지 알아보겠습니다.",
     "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise": "인플레이션 위험이 높아짐에 따라 인도 중앙은행이 예상보다 큰 폭인 50베이시스포인트(bp)만큼 금리를 인상했습니다.",
     "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut": "앤트로픽, 시장 데뷔 몇 주 만에 나스닥 100에 빠르게 편입",
-    "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor": "초기 AI 투자자가 말하는 '매력적인' 엔비디아 주식과 시장이 예상하는 붕괴로 향하지 않는 SK하이닉스"
+    "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor": "초기 AI 투자자가 말하는 '매력적인' 엔비디아 주식과 시장이 예상하는 붕괴로 향하지 않는 SK하이닉스",
+    "Cybersecurity stocks rallied on encryption warnings — but these analysts warn the revenue boost won’t follow": "암호화 경고에 힘입어 사이버 보안주가 상승했지만, 애널리스트들은 매출 증가가 뒤따르지 않을 것이라고 경고합니다."
   },
   "nvCache": {
     "https://www.mk.co.kr/news/economy/12175134": {
@@ -2955,7 +2955,7 @@
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
       "2026-12-03": 1317.46,
-      "2026-12-04": 1322.69
+      "2026-12-04": 1321.1
     },
     "^GSPC": {
       "2026-11-23": 7237.17,
@@ -2997,7 +2997,7 @@
       "2026-12-01": 19.39,
       "2026-12-02": 18.38,
       "2026-12-03": 18.46,
-      "2026-12-04": 20.47
+      "2026-12-04": 20.11
     },
     "^TNX": {
       "2026-11-23": 4.918,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 invalid x-api-key (request_id: req_011ChgZPG3vwARgT7uMCtnZk, path: /v1/messages, type: authentication_error)",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChgZPGXhLPSX53tZMjZtc, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChgZPGrYSaZQKrnrRq9eu, path: /v1/messages, type: authentication_error)"
+    "regime-ai: 401 invalid x-api-key (request_id: req_011ChgdzRZbx4EbHjDHWS1i2, path: /v1/messages, type: authentication_error)",
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChgdzRriJvg3DS9RjPmXx, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChgdzS6MewNFUJqRfUieG, path: /v1/messages, type: authentication_error)"
   ]
 }
