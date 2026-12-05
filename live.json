@@ -1,21 +1,21 @@
 {
-  "asOf": "2026-12-05T02:07:28.814Z",
+  "asOf": "2026-12-05T03:07:50.594Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
       "price": 5241.55,
-      "prev": 5241.55,
+      "prev": 5241.5498046875,
       "chg": 0,
       "prevDay": "2026-12-04",
-      "basis": "prev-close-memo",
+      "basis": "prev-close-bar",
       "time": "2026-12-04T11:05:40.000Z"
     },
     "^KQ11": {
       "price": 711.39,
-      "prev": 711.39,
+      "prev": 711.3900146484375,
       "chg": 0,
       "prevDay": "2026-12-04",
-      "basis": "prev-close-memo",
+      "basis": "prev-close-bar",
       "time": "2026-12-04T11:05:40.000Z"
     },
     "KRW=X": {
@@ -51,7 +51,7 @@
       "time": "2026-12-04T21:15:01.000Z"
     },
     "^TNX": {
-      "price": 5.0220003,
+      "price": 5.022,
       "prev": 5.076000213623047,
       "chg": -1.06,
       "prevDay": "2026-12-03",
@@ -66,18 +66,18 @@
   },
   "hist": {
     "^KS11": {
-      "last": 5518.27,
+      "last": 5241.55,
       "low52": 3994.51,
       "high52": 9114.55,
-      "pct52": 0.298,
-      "chg3m": -15.91
+      "pct52": 0.244,
+      "chg3m": -20.33
     },
     "^KQ11": {
-      "last": 756.13,
+      "last": 711.39,
       "low52": 635.45,
       "high52": 1226.18,
-      "pct52": 0.204,
-      "chg3m": -5.95
+      "pct52": 0.129,
+      "chg3m": -9.97
     },
     "KRW=X": {
       "last": 1316.39,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 invalid x-api-key (request_id: req_011ChhmBTUL3ejHWnTasTfPw, path: /v1/messages, type: authentication_error)"
+    "staleWhy": "401 invalid x-api-key (request_id: req_011ChhqnRkLg6ReskmqiqWnD, path: /v1/messages, type: authentication_error)"
   },
   "stocks": {
     "kr": {
@@ -379,10 +379,10 @@
         "by": "rules"
       },
       {
-        "title": "급락한 코스피에 산타 올까…26번 중 14번만 웃었다",
-        "link": "https://www.hankyung.com/article/2026120510077",
+        "title": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
+        "link": "https://www.hankyung.com/article/202612040847i",
         "source": "한국경제",
-        "date": "Sat, 05 Dec 2026 08:01:41 +0900",
+        "date": "Sat, 05 Dec 2026 11:00:05 +0900",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -390,10 +390,10 @@
         "by": "rules"
       },
       {
-        "title": "증권맨이 최고란 말, 나온지 얼마됐다고…석 달 만에 증권사 순익 60% 뚝",
-        "link": "https://www.mk.co.kr/news/stock/12226639",
+        "title": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능",
+        "link": "https://www.mk.co.kr/news/stock/12226831",
         "source": "매일경제",
-        "date": "Fri, 04 Dec 2026 22:12:21 +09:00",
+        "date": "Sat, 05 Dec 2026 11:30:56 +09:00",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -412,21 +412,21 @@
         "by": "rules"
       },
       {
-        "title": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
-        "link": "https://www.hankyung.com/article/2026120509717",
+        "title": "급락한 코스피에 산타 올까…26번 중 14번만 웃었다",
+        "link": "https://www.hankyung.com/article/2026120510077",
         "source": "한국경제",
-        "date": "Sat, 05 Dec 2026 07:08:25 +0900",
+        "date": "Sat, 05 Dec 2026 08:01:41 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": "company",
+        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
       {
-        "title": "버핏도 처음엔 ‘싼 주식’만 찾았다…우리가 몰랐던 ‘투자의 전설’ [버핏100]",
-        "link": "https://www.mk.co.kr/news/stock/12226575",
+        "title": "증권맨이 최고란 말, 나온지 얼마됐다고…석 달 만에 증권사 순익 60% 뚝",
+        "link": "https://www.mk.co.kr/news/stock/12226639",
         "source": "매일경제",
-        "date": "Fri, 04 Dec 2026 20:41:13 +09:00",
+        "date": "Fri, 04 Dec 2026 22:12:21 +09:00",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -3011,7 +3011,7 @@
       "2026-12-01": 5.054,
       "2026-12-02": 5.076,
       "2026-12-03": 5.0759997,
-      "2026-12-04": 5.0220003
+      "2026-12-04": 5.022
     },
     "105560.KS": {
       "2026-11-24": 151400,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 invalid x-api-key (request_id: req_011ChhmBTUL3ejHWnTasTfPw, path: /v1/messages, type: authentication_error)",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChhmBTqfB4Rrj8RjMZjnG, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChhmBU7XfnGDJZQYNibMY, path: /v1/messages, type: authentication_error)"
+    "regime-ai: 401 invalid x-api-key (request_id: req_011ChhqnRkLg6ReskmqiqWnD, path: /v1/messages, type: authentication_error)",
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChhqnSG6VGx6833eWEq2d, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChhqnShPmhT45YhBxkwGX, path: /v1/messages, type: authentication_error)"
   ]
 }
