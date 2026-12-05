@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05T03:07:50.594Z",
+  "asOf": "2026-12-05T04:08:12.552Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -19,12 +19,12 @@
       "time": "2026-12-04T11:05:40.000Z"
     },
     "KRW=X": {
-      "price": 1318.08,
+      "price": 1322.7,
       "prev": 1316.3900146484375,
-      "chg": 0.13,
+      "chg": 0.48,
       "prevDay": "2026-12-04",
       "basis": "prev-close-bar",
-      "time": "2026-12-04T22:29:29.000Z"
+      "time": "2026-12-05T03:30:37.000Z"
     },
     "^GSPC": {
       "price": 7297.07,
@@ -62,7 +62,7 @@
   "fx": {
     "low52": 1316.39,
     "high52": 1554.48,
-    "pct": 0
+    "pct": 0.027
   },
   "hist": {
     "^KS11": {
@@ -80,11 +80,11 @@
       "chg3m": -9.97
     },
     "KRW=X": {
-      "last": 1316.39,
+      "last": 1322.7,
       "low52": 1316.39,
       "high52": 1554.48,
-      "pct52": 0,
-      "chg3m": -1.7
+      "pct52": 0.027,
+      "chg3m": -1.23
     },
     "^GSPC": {
       "last": 7297.07,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 invalid x-api-key (request_id: req_011ChhqnRkLg6ReskmqiqWnD, path: /v1/messages, type: authentication_error)"
+    "staleWhy": "401 invalid x-api-key (request_id: req_011ChhvPRZ7ZnXpM35yCr85z, path: /v1/messages, type: authentication_error)"
   },
   "stocks": {
     "kr": {
@@ -2955,7 +2955,7 @@
       "2026-12-02": 1326.4,
       "2026-12-03": 1317.46,
       "2026-12-04": 1318.08,
-      "2026-12-05": 1318.08
+      "2026-12-05": 1322.7
     },
     "^GSPC": {
       "2026-11-23": 7237.17,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 invalid x-api-key (request_id: req_011ChhqnRkLg6ReskmqiqWnD, path: /v1/messages, type: authentication_error)",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChhqnSG6VGx6833eWEq2d, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChhqnShPmhT45YhBxkwGX, path: /v1/messages, type: authentication_error)"
+    "regime-ai: 401 invalid x-api-key (request_id: req_011ChhvPRZ7ZnXpM35yCr85z, path: /v1/messages, type: authentication_error)",
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChhvPRtxV5otArpNDaUJm, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChhvPSBa9eoFkfZ75fZz9, path: /v1/messages, type: authentication_error)"
   ]
 }
