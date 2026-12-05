@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05T17:39:02.823Z",
+  "asOf": "2026-12-05T18:39:26.587Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -472,18 +472,6 @@
         "by": "rules"
       },
       {
-        "title": "Why has the stock market’s most famous predictor failed?",
-        "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "date": "Sat, 05 Dec 2026 13:14:00 GMT",
-        "ko": "주식 시장에서 가장 유명한 예측가가 실패한 이유는 무엇일까요?",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
         "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
         "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
         "source": "CNBC",
@@ -501,6 +489,18 @@
         "source": "CNBC",
         "date": "Thu, 03 Dec 2026 21:28:10 GMT",
         "ko": "11월 고용 보고서가 금요일에 발표됩니다. 다음과 같은 내용을 기대할 수 있습니다.",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+        "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+        "source": "CNBC",
+        "date": "Fri, 04 Dec 2026 13:25:44 GMT",
+        "ko": "트럼프 대통령, 연준 회의에 앞서 워시로부터 전화 통화를 받았다고 밝혀",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -3387,7 +3387,7 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChizDeg6XjgRqdz3jKTN4, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChizDezhWXpoTyBSd7mxg, path: /v1/messages, type: authentication_error)"
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011Chj4pmrPQp8WSuFeiieHt, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011Chj4pnAVofrH4KvF5vJDY, path: /v1/messages, type: authentication_error)"
   ]
 }
