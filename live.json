@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T23:52:15.230Z",
+  "asOf": "2026-12-05T00:06:46.546Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -20,9 +20,9 @@
     },
     "KRW=X": {
       "price": 1318.08,
-      "prev": 1325.5799560546875,
-      "chg": -0.57,
-      "prevDay": "2026-12-03",
+      "prev": 1316.3900146484375,
+      "chg": 0.13,
+      "prevDay": "2026-12-04",
       "basis": "prev-close-bar",
       "time": "2026-12-04T22:29:29.000Z"
     },
@@ -60,7 +60,7 @@
     }
   },
   "fx": {
-    "low52": 1318.08,
+    "low52": 1316.39,
     "high52": 1554.48,
     "pct": 0
   },
@@ -80,11 +80,11 @@
       "chg3m": -5.95
     },
     "KRW=X": {
-      "last": 1318.08,
-      "low52": 1318.08,
+      "last": 1316.39,
+      "low52": 1316.39,
       "high52": 1554.48,
       "pct52": 0,
-      "chg3m": -1.58
+      "chg3m": -1.7
     },
     "^GSPC": {
       "last": 7297.07,
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 invalid x-api-key (request_id: req_011ChhasNM6CZWL7AN4kWjrL, path: /v1/messages, type: authentication_error)"
+    "staleWhy": "401 invalid x-api-key (request_id: req_011Chhbybe5o4j1tD2hxwA2S, path: /v1/messages, type: authentication_error)"
   },
   "stocks": {
     "kr": {
@@ -379,13 +379,13 @@
         "by": "rules"
       },
       {
-        "title": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
-        "link": "https://www.hankyung.com/article/2026120509717",
+        "title": "급락한 코스피에 산타 올까…26번 중 14번만 웃었다",
+        "link": "https://www.hankyung.com/article/2026120510077",
         "source": "한국경제",
-        "date": "Sat, 05 Dec 2026 07:08:25 +0900",
+        "date": "Sat, 05 Dec 2026 08:01:41 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": "company",
+        "scope": "market",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -412,13 +412,13 @@
         "by": "rules"
       },
       {
-        "title": "엔비디아 8% 급락…AI 수익성 우려에 나스닥 2.3% 하락 [월가 업&다운]",
-        "link": "https://www.hankyung.com/article/202612050956i",
+        "title": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
+        "link": "https://www.hankyung.com/article/2026120509717",
         "source": "한국경제",
-        "date": "Sat, 05 Dec 2026 06:23:31 +0900",
+        "date": "Sat, 05 Dec 2026 07:08:25 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "company",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -448,6 +448,30 @@
         "by": "rules"
       },
       {
+        "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+        "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "date": "Fri, 04 Dec 2026 23:55:00 GMT",
+        "ko": "곧 거의 하루 종일 주식을 거래할 수 있게 됩니다. 새로운 23/5 거래에 대해 알아두어야 할 사항.",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": null,
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
+        "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+        "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+        "source": "CNBC",
+        "date": "Fri, 04 Dec 2026 06:03:37 GMT",
+        "ko": "인플레이션 위험이 높아짐에 따라 인도 중앙은행이 예상보다 큰 폭인 50베이시스포인트(bp)만큼 금리를 인상했습니다.",
+        "act": "none",
+        "lasting": "temporary",
+        "scope": "market",
+        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
+        "by": "rules"
+      },
+      {
         "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
         "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
         "source": "MarketWatch",
@@ -460,11 +484,11 @@
         "by": "rules"
       },
       {
-        "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-        "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+        "title": "The big November jobs report will be released Friday. Here's what to expect",
+        "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
         "source": "CNBC",
-        "date": "Fri, 04 Dec 2026 06:03:37 GMT",
-        "ko": "인플레이션 위험이 높아짐에 따라 인도 중앙은행이 예상보다 큰 폭인 50베이시스포인트(bp)만큼 금리를 인상했습니다.",
+        "date": "Thu, 03 Dec 2026 21:28:10 GMT",
+        "ko": "11월 고용 보고서가 금요일에 발표됩니다. 다음과 같은 내용을 기대할 수 있습니다.",
         "act": "none",
         "lasting": "temporary",
         "scope": "market",
@@ -482,36 +506,11 @@
         "scope": null,
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
-      },
-      {
-        "title": "The big November jobs report will be released Friday. Here's what to expect",
-        "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-        "source": "CNBC",
-        "date": "Thu, 03 Dec 2026 21:28:10 GMT",
-        "ko": "11월 고용 보고서가 금요일에 발표됩니다. 다음과 같은 내용을 기대할 수 있습니다.",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": "market",
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
-      },
-      {
-        "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
-        "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "date": "Fri, 04 Dec 2026 21:45:00 GMT",
-        "ko": "한 펀드 매니저가 말하길, 이 3가지 주식은 번창하는 헬스케어 부문에서 유망한 투자 대상으로 보인다고 합니다.",
-        "act": "none",
-        "lasting": "temporary",
-        "scope": null,
-        "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
-        "by": "rules"
       }
     ]
   },
   "newsBy": "rules",
   "trCache": {
-    "Gold and silver are supposed to protect against inflation. So why are both metals tumbling instead?": "금과 은은 인플레이션으로부터 보호해 주는 것으로 알려져 있습니다. 그런데 왜 두 금속 모두 가격이 하락하고 있을까요?",
     "Will the Anthropic IPO create a disturbance in the broader U.S. equity market, like SpaceX did?": "Anthropic의 IPO가 SpaceX처럼 미국 주식 시장 전반에 혼란을 야기할까요?",
     "Nvidia is gearing up for one of Wall Street’s most anticipated earnings calls in years": "Nvidia, 수년 만에 월스트리트에서 가장 기대되는 실적 발표 준비 중",
     "Why this 40-year market veteran is making a lonely bet on a 40% stock-market crash — and $500 oil": "40년 경력의 시장 베테랑이 주식 시장 40% 폭락과 유가 500달러에 대해 단독으로 베팅하는 이유",
@@ -810,7 +809,8 @@
     "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says": "한 펀드 매니저가 말하길, 이 3가지 주식은 번창하는 헬스케어 부문에서 유망한 투자 대상으로 보인다고 합니다.",
     "Oracle shares sink toward their worst year since 2001 as debt fears mount": "부채 우려가 커지면서 오라클 주가가 2001년 이후 최악의 한 해를 향해 하락하고 있습니다.",
     "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors": "S&P 500 지수가 에너지 및 헬스케어 부문의 다음과 같은 주식을 추가하며 순위를 뒤흔들고 있습니다.",
-    "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols": "Nvidia의 분기보고서(10-Q) 제출이 '중대한 결함'으로 인해 지연되면서 Nvidia 주가가 추가 하락했습니다."
+    "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols": "Nvidia의 분기보고서(10-Q) 제출이 '중대한 결함'으로 인해 지연되면서 Nvidia 주가가 추가 하락했습니다.",
+    "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.": "곧 거의 하루 종일 주식을 거래할 수 있게 됩니다. 새로운 23/5 거래에 대해 알아두어야 할 사항."
   },
   "nvCache": {
     "https://www.mk.co.kr/news/economy/12175134": {
@@ -2944,7 +2944,6 @@
       "2026-12-05": 711.39
     },
     "KRW=X": {
-      "2026-11-23": 1341.35,
       "2026-11-24": 1340.92,
       "2026-11-25": 1343.99,
       "2026-11-26": 1344.47,
@@ -2955,7 +2954,8 @@
       "2026-12-01": 1326.94,
       "2026-12-02": 1326.4,
       "2026-12-03": 1317.46,
-      "2026-12-04": 1318.08
+      "2026-12-04": 1318.08,
+      "2026-12-05": 1318.08
     },
     "^GSPC": {
       "2026-11-23": 7237.17,
@@ -3387,8 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "regime-ai: 401 invalid x-api-key (request_id: req_011ChhasNM6CZWL7AN4kWjrL, path: /v1/messages, type: authentication_error)",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChhasNkQN5sbn6uipFFDU, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChhasP4W1YoQftjvBmbcb, path: /v1/messages, type: authentication_error)"
+    "regime-ai: 401 invalid x-api-key (request_id: req_011Chhbybe5o4j1tD2hxwA2S, path: /v1/messages, type: authentication_error)",
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChhbybzfHfhxm92XFwEwX, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChhbycH2i9BuxaNzTfKYz, path: /v1/messages, type: authentication_error)"
   ]
 }
