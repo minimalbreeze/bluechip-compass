@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05T20:40:10.625Z",
+  "asOf": "2026-12-05T21:40:32.782Z",
   "source": "Yahoo Finance chart API",
   "quotes": {
     "^KS11": {
@@ -149,7 +149,7 @@
       "geo": "calm"
     },
     "stale": true,
-    "staleWhy": "401 invalid x-api-key (request_id: req_011Chiq1pBTyNfiMXB6fzV9H, path: /v1/messages, type: authentication_error)"
+    "staleWhy": "401 invalid x-api-key (request_id: req_011ChjJdmBHddmzDiwyjSV1M, path: /v1/messages, type: authentication_error)"
   },
   "stocks": {
     "kr": {
@@ -368,13 +368,13 @@
   "news": {
     "kr": [
       {
-        "title": "전북외국인노동자지원센터 전국평가 1위…국비 6억 확보",
-        "link": "https://www.yna.co.kr/view/AKR20261205022200055",
+        "title": "잘나가던 K방산 '고비'…수주 급감·시총 약 100조원 감소",
+        "link": "https://www.yna.co.kr/view/AKR20261205034600003",
         "source": "연합뉴스",
-        "date": "Sat, 5 Dec 2026 09:20:48 +0900",
+        "date": "Sun, 6 Dec 2026 06:35:00 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": null,
+        "scope": "company",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -390,10 +390,10 @@
         "by": "rules"
       },
       {
-        "title": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능",
-        "link": "https://www.mk.co.kr/news/stock/12226831",
+        "title": "삼전닉스 담은 2배 ETF, 해외서 봇물…주가 변동성 더 커질라",
+        "link": "https://www.mk.co.kr/news/stock/12226958",
         "source": "매일경제",
-        "date": "Sat, 05 Dec 2026 11:30:56 +09:00",
+        "date": "Sun, 06 Dec 2026 05:55:51 +09:00",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -401,13 +401,13 @@
         "by": "rules"
       },
       {
-        "title": "[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나",
-        "link": "https://www.yna.co.kr/view/AKR20261205016000002",
+        "title": "증시 조정에 저축은행 실적 급랭…상위 10곳 3분기 순익 73%↓",
+        "link": "https://www.yna.co.kr/view/AKR20261205043100002",
         "source": "연합뉴스",
-        "date": "Sat, 5 Dec 2026 07:57:12 +0900",
+        "date": "Sun, 6 Dec 2026 06:33:01 +0900",
         "act": "none",
         "lasting": "temporary",
-        "scope": "market",
+        "scope": "company",
         "why": "실적·전망·등락처럼 이미 가격에 반영됐을 이야기로 보입니다.",
         "by": "rules"
       },
@@ -423,10 +423,10 @@
         "by": "rules"
       },
       {
-        "title": "증권맨이 최고란 말, 나온지 얼마됐다고…석 달 만에 증권사 순익 60% 뚝",
-        "link": "https://www.mk.co.kr/news/stock/12226639",
+        "title": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능",
+        "link": "https://www.mk.co.kr/news/stock/12226831",
         "source": "매일경제",
-        "date": "Fri, 04 Dec 2026 22:12:21 +09:00",
+        "date": "Sat, 05 Dec 2026 11:30:56 +09:00",
         "act": "none",
         "lasting": "temporary",
         "scope": null,
@@ -3387,7 +3387,8 @@
   },
   "failed": [
     "news/us/Yahoo Finance: HTTP 404",
-    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChjE2mDKohskHbbp8fzwo, path: /v1/messages, type: authentication_error)",
-    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChjE2mXRG9XWHBH32mjNo, path: /v1/messages, type: authentication_error)"
+    "regime-ai: 401 invalid x-api-key (request_id: req_011ChjJdmBHddmzDiwyjSV1M, path: /v1/messages, type: authentication_error)",
+    "news-ai/kr: 401 invalid x-api-key (request_id: req_011ChjJdmXsB94kru52T6xQH, path: /v1/messages, type: authentication_error)",
+    "news-ai/us: 401 invalid x-api-key (request_id: req_011ChjJdmoUwjjH5UqwDreo9, path: /v1/messages, type: authentication_error)"
   ]
 }
